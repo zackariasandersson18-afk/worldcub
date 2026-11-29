@@ -634,36 +634,6 @@
    "rate0": 40.0
   },
   {
-   "cond": "0x3b7a0ad01a117f70aa59d3115023ca164c45ae5374e5c1c39c71c6910039fe87",
-   "question": "US bank failure by January 31, 2027?",
-   "yes": "99239084129466902174891161319808399101105001856784685436627115462523682918989",
-   "no": "65034912530258220810166958928826680693533189255270988578583291807025502385967",
-   "rate": 50.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 50.0,
-   "end": "2027-02-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 50.0
-  },
-  {
-   "cond": "0xe3f57fc21fa08a928bde14f6ac6d40260bd4422636913231b2340a58adb0482b",
-   "question": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 40+ by January 31?",
-   "yes": "69030262324907331749749143244253351750860702258275785348219544828942837058952",
-   "no": "24548009524592401542712954931539060095690806143075910725862694206371937056351",
-   "rate": 40.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 40.0,
-   "end": "2027-02-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 40.0
-  },
-  {
    "cond": "0xc23fdf34eede9fb47841c4773c3937a56c1b6359b74da025979a32b9201e9afe",
    "question": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 32+ by January 31?",
    "yes": "78396210765134885642410883688522901595460511929398335779988791392734000827541",
@@ -797,6 +767,36 @@
    "end": "2027-01-01T04:59:00Z",
    "share0": 1.0,
    "rate0": 40.0
+  },
+  {
+   "cond": "0xca8b9fc3efae2ecf6b9203d996b909992cc1a1f0f30b2ff0bab32fd6d4c470d0",
+   "question": "Will the Bank of England increase the Bank Rate by 25 bps at the March meeting?",
+   "yes": "33659707194312763720118910217006758406112963232507216648391137970929175049598",
+   "no": "6044025565222299857802318609071629320451267662365938573243811989272263921559",
+   "rate": 126.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.1,
+   "est_reward_day": 126.0,
+   "end": "2027-03-18T23:59:00Z",
+   "share0": 1.0,
+   "rate0": 126.0
+  },
+  {
+   "cond": "0x21e33a6a1a67605c3156a151bd2e6dd7ca0ae07cad63aa12073758c51fe4f522",
+   "question": "Will Pep Guardiola's next job be Brazil?",
+   "yes": "88800571151431031939540536497799210124182193244389026272589698214403652332518",
+   "no": "95761277506295227429903922189784562406619689035315776238099750387395653366938",
+   "rate": 32.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.1,
+   "est_reward_day": 30.596518796083643,
+   "end": "2028-07-01T03:59:00Z",
+   "share0": 0.9561412123776138,
+   "rate0": 32.0
   }
  ],
  "positions": {
@@ -2072,7 +2072,7 @@
   "0x7a9a68c97682b82da841fa413f4764e86024c49e2c58a01b34cb5d3c5b9b2624": {
    "inv": 20.0,
    "cash": -8.85,
-   "mid": 0.415,
+   "mid": 0.45499999999999996,
    "share": 1.0,
    "reward": 87.751647885782,
    "fills": 1,
@@ -2716,7 +2716,7 @@
    "cash": -3.5494642900000013,
    "mid": 0.28500000000000003,
    "share": 1.0,
-   "reward": 103.61419527272791,
+   "reward": 103.62824937270604,
    "fills": 2,
    "q": "Will no next Israeli Minister of Interior be appointed by February 28, 2027?",
    "closed_at": 0.42
@@ -4522,7 +4522,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4835,
+   "mid": 0.484,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -12023,9 +12023,9 @@
   "0x6cf827720a643edb6480aa0ab04d0010f4e75fdf3a18bfe0be629649a0cba714": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.5549999999999999,
+   "mid": 0.5349999999999999,
    "share": 1.0,
-   "reward": 892.7422047851289,
+   "reward": 893.0232867846913,
    "fills": 0,
    "q": "Will the Ornn H200 Index hit $8.00 (HIGH) by December 31, 2026?"
   },
@@ -12051,9 +12051,9 @@
   "0x12e7e3aaed06c1ac55f082a0b4282d5f525cdb2106afb1972e9d861bdc7e1649": {
    "inv": 0.0,
    "cash": -0.34185,
-   "mid": 0.55,
+   "mid": 0.625,
    "share": 1.0,
-   "reward": 849.0090438654897,
+   "reward": 849.2623466825916,
    "fills": 1,
    "q": "Will the Ornn H200 Index hit $5.00 (LOW) by December 31, 2026?",
    "closed_at": 0.85
@@ -12379,7 +12379,7 @@
    "cash": 0.0,
    "mid": 0.42,
    "share": 1.0,
-   "reward": 39.12969767254451,
+   "reward": 39.298346872281954,
    "fills": 0,
    "q": "Will Trey McBride be the highest-scoring TE of the 2026-27 NFL season?"
   },
@@ -14672,9 +14672,9 @@
   "0x16da0ef6c2f804b49bdf6985d281d5f92551c0d2b5a465b2733f7e885d08ad99": {
    "inv": 0.0,
    "cash": -7.07,
-   "mid": 0.6335,
+   "mid": 0.602,
    "share": 1.0,
-   "reward": 227.09903036730407,
+   "reward": 227.24659841707435,
    "fills": 1,
    "q": "Will Diable play for JD Gaming in 2027?",
    "closed_at": 0.024
@@ -14718,9 +14718,9 @@
   "0xca8b9fc3efae2ecf6b9203d996b909992cc1a1f0f30b2ff0bab32fd6d4c470d0": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.45999999999999996,
-   "share": null,
-   "reward": 28.27078246823188,
+   "mid": 0.49,
+   "share": 0.06314312441534153,
+   "reward": 28.723031434297756,
    "fills": 0,
    "q": "Will the Bank of England increase the Bank Rate by 25 bps at the March meeting?"
   },
@@ -16023,7 +16023,7 @@
   "0x8ea966333094c05db58c2c5af2a21262aad3d3ea3ecae518fa671366978841d2": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.515,
+   "mid": 0.505,
    "share": 1.0,
    "reward": 101.06796161997823,
    "fills": 0,
@@ -17427,9 +17427,9 @@
   "0x9e875ae2400697e6e2ed17f1e1234a2419573dc1e8649a343fbc1cf2af9d7f7b": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.455,
+   "mid": 0.485,
    "share": 1.0,
-   "reward": 112.20987369914468,
+   "reward": 112.37903638415486,
    "fills": 0,
    "q": "Will Johnny Walker fight Curtis Blaydes next?"
   },
@@ -18039,7 +18039,7 @@
   "0xe43ebfb9c7af7e7560cf67dffd4431864a59f9876e0bc057bddb846bdb612d68": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.178,
+   "mid": 0.176,
    "share": 1.0,
    "reward": 76.87070843404608,
    "fills": 0,
@@ -18759,9 +18759,9 @@
   "0x56470b680e8a61b00f5a688cfede0525969568f0f56a3cfd4002d7b4dad06296": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.305,
-   "share": 1.0,
-   "reward": 16.620006628784413,
+   "mid": 0.365,
+   "share": 0.531932751949372,
+   "reward": 16.634809719790713,
    "fills": 0,
    "q": "Will the 30-year Treasury yield hit 5.50% before 2027?"
   },
@@ -20343,9 +20343,9 @@
   "0x52d3fe6349e30bb8dbca9c5485fa2a76dda92de75e7e17164473da99a01cafa8": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.405,
-   "share": 1.0,
-   "reward": 130.43368253057122,
+   "mid": 0.38,
+   "share": 0.2980599647266318,
+   "reward": 130.61213290246744,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Strait of Hormuz be 4+ on Decemb"
   },
@@ -21333,9 +21333,9 @@
   "0x6349295a923e22fdbb53bd3d40c064b36170b8664575c561e12d0fe9613e578b": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.7090000000000001,
+   "mid": 0.706,
    "share": 1.0,
-   "reward": 4.804973231960207,
+   "reward": 4.924433081774229,
    "fills": 0,
    "q": "Will Drew Mestemaker be the 2026 D1 Passing Yards Leader?"
   },
@@ -22044,9 +22044,9 @@
   "0xa3d8344e1fda781e5f4329c961235a262ab16d75aaacdc96b130637b18e4088a": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.275,
-   "share": 1.0,
-   "reward": 34.09324574410845,
+   "mid": 0.345,
+   "share": 0.6377358490566031,
+   "reward": 34.122552291453665,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Malacca Strait be 230+ on Decemb"
   },
@@ -22593,9 +22593,9 @@
   "0xcecf6edfd0f3a444d440003cfa8e09e8810fd10a1e89fbdf691e897a17d3b3f2": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.34049999999999997,
+   "mid": 0.297,
    "share": 1.0,
-   "reward": 6.501648453539676,
+   "reward": 6.522729603506857,
    "fills": 0,
    "q": "Will OpenAI\u2019s valuation be between $1.00T and $1.15T at the end of December 2026"
   },
@@ -23007,9 +23007,9 @@
   "0x21e33a6a1a67605c3156a151bd2e6dd7ca0ae07cad63aa12073758c51fe4f522": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.275,
-   "share": null,
-   "reward": 23.09479314575823,
+   "mid": 0.19,
+   "share": 0.8143125995270946,
+   "reward": 23.255626915766822,
    "fills": 0,
    "q": "Will Pep Guardiola's next job be Brazil?"
   },
@@ -23234,7 +23234,7 @@
    "cash": 0.0,
    "mid": 0.225,
    "share": 1.0,
-   "reward": 49.21038866967113,
+   "reward": 49.21390219466567,
    "fills": 0,
    "q": "AMD hit with a BIS export-control penalty by March 31, 2027?"
   },
@@ -24044,7 +24044,7 @@
    "cash": 0.0,
    "mid": 0.73,
    "share": 1.0,
-   "reward": 28.406085169764218,
+   "reward": 28.41662574474781,
    "fills": 0,
    "q": "Will Off Campus rank in Google\u2019s Top 5 Most Searched TV Shows of 2026?"
   },
@@ -24312,7 +24312,7 @@
   "0x10607f24543541a30a9f857fc854a93251638d08652c80bf94b201e626e4a5ff": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.246,
+   "mid": 0.244,
    "share": 1.0,
    "reward": 2.2525113925117033,
    "fills": 0,
@@ -24629,7 +24629,7 @@
    "cash": 0.0,
    "mid": 0.45199999999999996,
    "share": 1.0,
-   "reward": 37.638173041360844,
+   "reward": 37.88411979097794,
    "fills": 0,
    "q": "Will XANTARES record a 1v5 clutch at the PGL Major Singapore 2026?"
   },
@@ -24970,8 +24970,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.39,
-   "share": 0.10551262905006165,
-   "reward": 71.52744567643951,
+   "share": null,
+   "reward": 71.53013567061488,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 40+ b"
   },
@@ -25158,9 +25158,9 @@
   "0x5a14673c9b5ad4020541a6d427e6dcad0d8a050b55dfa130c19481f8cfad494b": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.525,
+   "mid": 0.495,
    "share": 1.0,
-   "reward": 12.600009938408299,
+   "reward": 12.787729601786413,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 34+ b"
   },
@@ -25176,9 +25176,9 @@
   "0xc23fdf34eede9fb47841c4773c3937a56c1b6359b74da025979a32b9201e9afe": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.485,
-   "share": 0.7511111111111132,
-   "reward": 32.25316329547996,
+   "mid": 0.46,
+   "share": 0.9548022598870056,
+   "reward": 32.42064590991991,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 32+ b"
   },
@@ -25286,7 +25286,7 @@
    "cash": 0.0,
    "mid": 0.495,
    "share": 1.0,
-   "reward": 22.543944780074845,
+   "reward": 22.55799888005297,
    "fills": 0,
    "q": "Will Zohran Mamdani say \"President\" or \"Trump\" during his next livestream?"
   },
@@ -25304,7 +25304,7 @@
    "cash": 0.0,
    "mid": 0.54,
    "share": 1.0,
-   "reward": 22.939819969783986,
+   "reward": 22.95387406976211,
    "fills": 0,
    "q": "Will Zohran Mamdani say \"Five Borough\" during his next livestream?"
   },
@@ -25329,9 +25329,9 @@
   "0x94b233209ddcd807a28e51828a2d6e2d916416a4ceaeabab6ea3cf33e7d97ff3": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.52,
+   "mid": 0.525,
    "share": 1.0,
-   "reward": 19.40811441879206,
+   "reward": 19.422168518770185,
    "fills": 0,
    "q": "Will Zohran Mamdani say \"Afford\" or \"Affordable\" or \"Affordability\" during his n"
   },
@@ -25536,9 +25536,9 @@
   "0x6af9176461bb5eae50f61428fa8a0cdd6ac81423f62f2211634fba2534aefa19": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.253,
+   "mid": 0.243,
    "share": 1.0,
-   "reward": 13.955389420785693,
+   "reward": 14.023063093455159,
    "fills": 0,
    "q": "Will Satanic have the most kills at BLAST Slam IX Playoffs?"
   },
@@ -25637,7 +25637,7 @@
    "cash": 0.0,
    "mid": 0.55,
    "share": 1.0,
-   "reward": 14.23049444589352,
+   "reward": 14.251575595860704,
    "fills": 0,
    "q": "Will Trump speak to Ali al-Zaidi by December 31?"
   },
@@ -25653,9 +25653,9 @@
   "0xf1fdd4cc9408c089de7e537e405e09c8835e38afdc36b9e4c3e5337985212ffa": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.675,
+   "mid": 0.685,
    "share": 1.0,
-   "reward": 14.199412051226826,
+   "reward": 14.218396891308627,
    "fills": 0,
    "q": "Will Trump speak to Jensen Huang by December 31?"
   },
@@ -25896,9 +25896,9 @@
   "0x158742b8b11b48c0959e7c6d5a6222273b2500fd404f92a5836c771c2918afc0": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.646,
+   "mid": 0.652,
    "share": 1.0,
-   "reward": 17.44789395779026,
+   "reward": 18.003030906926014,
    "fills": 0,
    "q": "Will Yair Golan be the next Israeli Minister of National Security?"
   },
@@ -25932,9 +25932,9 @@
   "0xd048dcc10550c39b05edb4906e9c567b60f50ea56579c8708004c81f163985e6": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.49,
+   "mid": 0.495,
    "share": 1.0,
-   "reward": 9.980497728001197,
+   "reward": 10.005092402962909,
    "fills": 0,
    "q": "Will Russia capture all of Bilohirya by January 31, 2027?"
   },
@@ -25997,7 +25997,7 @@
    "cash": 0.0,
    "mid": 0.42,
    "share": 1.0,
-   "reward": 3.5102413677562185,
+   "reward": 3.5313225177233996,
    "fills": 0,
    "q": "Will Trump meet with Elon Musk by December 31, 2026?"
   },
@@ -26015,16 +26015,16 @@
    "cash": 0.0,
    "mid": 0.365,
    "share": 1.0,
-   "reward": 3.4762374967640213,
+   "reward": 3.4973186467312023,
    "fills": 0,
    "q": "Will Trump meet with Jensen Huang by December 31, 2026?"
   },
   "0x54e49ee6a32ff53f5b0bba5bc55904936274495a3a5ba191f0f12d620a6545c2": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.45499999999999996,
+   "mid": 0.515,
    "share": 1.0,
-   "reward": 10.45627206228673,
+   "reward": 10.614602955499732,
    "fills": 0,
    "q": "Will There be 20-24 Knife Kills at PGL Major Singapore 2026?"
   },
@@ -26033,25 +26033,25 @@
    "cash": 0.0,
    "mid": 0.34,
    "share": 1.0,
-   "reward": 9.21834990613991,
+   "reward": 9.358890905921111,
    "fills": 0,
    "q": "Will Russia capture all of Lobkove by December 31, 2026?"
   },
   "0xd0019f82384946a6eabc07dcaf851fdd2c886b0878e3f2a2bc68792cb841172a": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.22000000000000003,
+   "mid": 0.21500000000000002,
    "share": 1.0,
-   "reward": 1.8315738621740452,
+   "reward": 1.8526550121412253,
    "fills": 0,
    "q": "Will Trump meet with Benjamin Netanyahu by December 31, 2026?"
   },
   "0xaecdb06a7b14922aad322f453704725a4da4a2d97050f5c0831cf723f9a3945f": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.27,
+   "mid": 0.26,
    "share": 1.0,
-   "reward": 1.8294903094459485,
+   "reward": 1.8505714594131286,
    "fills": 0,
    "q": "Will Trump meet with Sam Altman by December 31, 2026?"
   },
@@ -26104,8 +26104,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.545,
-   "share": 0.027015275619752827,
-   "reward": 8.360714721906223,
+   "share": null,
+   "reward": 8.361763270429956,
    "fills": 0,
    "q": "US bank failure by January 31, 2027?"
   }
@@ -118763,17 +118763,30 @@
    "w": 2993202
   },
   {
-   "ts": "2026-11-29T03:17:58.947454+00:00",
-   "dt_h": 0.151,
-   "reward_tick": 3.1677,
-   "reward_total": 63536.65,
-   "mm_value": -680.36,
-   "net": 62856.29,
-   "avg_share": 0.9443,
+   "ts": "2026-11-29T03:19:06.016615+00:00",
+   "dt_h": 0.17,
+   "reward_tick": 3.5492,
+   "reward_total": 63537.03,
+   "mm_value": -680.26,
+   "net": 62856.77,
+   "avg_share": 0.9416,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2993203
+  },
+  {
+   "ts": "2026-11-29T03:28:06.084574+00:00",
+   "dt_h": 0.153,
+   "reward_tick": 3.3603,
+   "reward_total": 63540.39,
+   "mm_value": -679.56,
+   "net": 62860.83,
+   "avg_share": 0.9289,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2993204
   }
  ],
  "fills": [
@@ -124709,8 +124722,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 63536.64855848074,
- "last_ts": 1795922278.9474545,
+ "reward_total": 63540.39033282774,
+ "last_ts": 1795922886.0845735,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -124721,19 +124734,19 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-11-29T03:17:58.947454+00:00",
-  "dt_h": 0.032,
+  "ts": "2026-11-29T03:28:06.084574+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Chicago Bears finish the 2026-27 NFL regular ",
-    "mid": 0.415,
+    "mid": 0.455,
     "share": 1.0,
     "earned": 0.0,
     "inv": 20.0
    },
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
-    "mid": 0.483,
+    "mid": 0.484,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -124748,14 +124761,14 @@
    },
    {
     "q": "Will Marine Le Pen hit 42% in any poll before the ",
-    "mid": 0.515,
+    "mid": 0.505,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Rui Costa be the next Brazilian Minister of D",
-    "mid": 0.178,
+    "mid": 0.176,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -124803,7 +124816,7 @@
     "q": "AMD hit with a BIS export-control penalty by March",
     "mid": 0.225,
     "share": 1.0,
-    "earned": 0.0007,
+    "earned": 0.0003,
     "inv": 0.0
    },
    {
@@ -124814,7 +124827,7 @@
     "q": "Will Off Campus rank in Google\u2019s Top 5 Most Search",
     "mid": 0.73,
     "share": 1.0,
-    "earned": 0.002,
+    "earned": 0.001,
     "inv": 0.0
    },
    {
@@ -124835,7 +124848,7 @@
    },
    {
     "q": "Will Croatia come in 3rd place at Eurovision 2027?",
-    "mid": 0.246,
+    "mid": 0.244,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -124844,237 +124857,223 @@
     "q": "Will Zohran Mamdani say \"Five Borough\" during his ",
     "mid": 0.54,
     "share": 1.0,
-    "earned": 0.0026,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Zohran Mamdani say \"President\" or \"Trump\" dur",
     "mid": 0.495,
     "share": 1.0,
-    "earned": 0.0026,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Zohran Mamdani say \"Afford\" or \"Affordable\" o",
-    "mid": 0.52,
+    "mid": 0.525,
     "share": 1.0,
-    "earned": 0.0026,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Trump speak to Ali al-Zaidi by December 31?",
     "mid": 0.55,
     "share": 1.0,
-    "earned": 0.004,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Trump speak to Jensen Huang by December 31?",
-    "mid": 0.675,
+    "mid": 0.685,
     "share": 1.0,
-    "earned": 0.004,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will XANTARES record a 1v5 clutch at the PGL Major",
     "mid": 0.452,
     "share": 1.0,
-    "earned": 0.0462,
+    "earned": 0.0243,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Bilohirya by January 31",
-    "mid": 0.49,
+    "mid": 0.495,
     "share": 1.0,
-    "earned": 0.0046,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will the 30-year Treasury yield hit 5.50% before 2",
-    "mid": 0.305,
+    "mid": 0.365,
+    "share": 0.5319,
+    "earned": 0.0011,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Satanic have the most kills at BLAST Slam IX ",
+    "mid": 0.243,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
    },
    {
-    "q": "Will Satanic have the most kills at BLAST Slam IX ",
-    "mid": 0.253,
-    "share": 1.0,
-    "earned": 0.0158,
-    "inv": 0.0
-   },
-   {
     "q": "Will Johnny Walker fight Curtis Blaydes next?",
-    "mid": 0.455,
+    "mid": 0.485,
     "share": 1.0,
-    "earned": 0.0396,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Trey McBride be the highest-scoring TE of the",
     "mid": 0.42,
     "share": 1.0,
-    "earned": 0.0317,
+    "earned": 0.0167,
     "inv": 0.0
    },
    {
     "q": "Will Diable play for JD Gaming in 2027?",
-    "mid": 0.633,
+    "mid": 0.602,
     "share": 1.0,
-    "earned": 0.0277,
+    "earned": 0.0146,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Elon Musk by December 31, 202",
     "mid": 0.42,
     "share": 1.0,
-    "earned": 0.004,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Jensen Huang by December 31, ",
     "mid": 0.365,
     "share": 1.0,
-    "earned": 0.004,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will There be 20-24 Knife Kills at PGL Major Singa",
-    "mid": 0.455,
+    "mid": 0.515,
     "share": 1.0,
-    "earned": 0.033,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Lobkove by December 31,",
     "mid": 0.34,
     "share": 1.0,
-    "earned": 0.0264,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Benjamin Netanyahu by Decembe",
-    "mid": 0.22,
+    "mid": 0.215,
     "share": 1.0,
-    "earned": 0.004,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Sam Altman by December 31, 20",
-    "mid": 0.27,
+    "mid": 0.26,
     "share": 1.0,
-    "earned": 0.004,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will the Ornn H200 Index hit $8.00 (HIGH) by Decem",
-    "mid": 0.555,
+    "mid": 0.535,
     "share": 1.0,
-    "earned": 0.0528,
-    "inv": 0.0
-   },
-   {
-    "q": "US bank failure by January 31, 2027?",
-    "mid": 0.545,
-    "share": 0.027,
-    "earned": 0.0013,
+    "earned": 0.0278,
     "inv": 0.0
    },
    {
     "q": "Will the 7-day average ship traffic through the Ba",
-    "mid": 0.39,
-    "share": 0.1055,
+    "mid": 0.46,
+    "share": 0.9548,
     "earned": 0.0,
-    "inv": 0.0
-   },
-   {
-    "q": "Will the 7-day average ship traffic through the Ba",
-    "mid": 0.485,
-    "share": 0.7511,
-    "earned": 0.0396,
     "inv": 0.0
    },
    {
     "q": "Will the 7-day average ship traffic through the St",
-    "mid": 0.405,
-    "share": 1.0,
-    "earned": 0.0528,
+    "mid": 0.38,
+    "share": 0.2981,
+    "earned": 0.0026,
     "inv": 0.0
    },
    {
     "q": "Will the 7-day average ship traffic through the Ma",
-    "mid": 0.275,
-    "share": 1.0,
-    "earned": 0.0,
+    "mid": 0.345,
+    "share": 0.6377,
+    "earned": 0.0011,
     "inv": 0.0
    },
    {
     "q": "Will the 7-day average ship traffic through the Ba",
-    "mid": 0.525,
+    "mid": 0.495,
     "share": 1.0,
-    "earned": 0.0528,
+    "earned": 0.0073,
     "inv": 0.0
    },
    {
     "q": "Will no next Israeli Minister of Interior be appoi",
     "mid": 0.285,
     "share": 1.0,
-    "earned": 0.0026,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Drew Mestemaker be the 2026 D1 Passing Yards ",
-    "mid": 0.709,
+    "mid": 0.706,
     "share": 1.0,
-    "earned": 0.0224,
+    "earned": 0.0118,
     "inv": 0.0
    },
    {
     "q": "Will OpenAI\u2019s valuation be between $1.00T and $1.1",
-    "mid": 0.34,
+    "mid": 0.297,
     "share": 1.0,
-    "earned": 0.004,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Yair Golan be the next Israeli Minister of Na",
-    "mid": 0.646,
+    "mid": 0.652,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0548,
     "inv": 0.0
    },
    {
     "q": "Will the Ornn H200 Index hit $5.00 (LOW) by Decemb",
-    "mid": 0.55,
+    "mid": 0.625,
     "share": 1.0,
-    "earned": 0.0528,
+    "earned": 0.0278,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the Bank of England increase the Bank Rate by",
+    "mid": 0.49,
+    "share": 0.0631,
+    "earned": 0.0055,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Pep Guardiola's next job be Brazil?",
+    "mid": 0.19,
+    "share": 0.8143,
+    "earned": 0.0181,
     "inv": 0.0
    }
   ],
-  "reward_tick": 0.5403,
-  "reward_total": 63536.65,
-  "mm_value": -680.36,
-  "net": 62856.29,
-  "avg_share": 0.9443,
+  "reward_tick": 0.2511,
+  "reward_total": 63540.39,
+  "mm_value": -679.56,
+  "net": 62860.83,
+  "avg_share": 0.9289,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-08T03:05:07.926606+00:00",
-   "swapped": 3,
-   "out": [
-    "Will the median home value in NYC be between $458,",
-    "Callum Turner announced as next James Bond?",
-    "Will no second mandate to form a government be giv"
-   ],
-   "in": [
-    "US x Iran Effective Ceasefire by December 31?",
-    "Will \u00c9douard Philippe win the fourth-most votes in",
-    "Will Google have the best AI model on LiveBench (C"
-   ]
-  },
   {
    "ts": "2026-11-08T04:05:08.241240+00:00",
    "swapped": 3,
@@ -134022,7 +134021,19 @@
     "Will Yair Golan be the next Israeli Minister of Na",
     "Will the Ornn H200 Index hit $5.00 (LOW) by Decemb"
    ]
+  },
+  {
+   "ts": "2026-11-29T03:20:06.390339+00:00",
+   "swapped": 2,
+   "out": [
+    "US bank failure by January 31, 2027?",
+    "Will the 7-day average ship traffic through the Ba"
+   ],
+   "in": [
+    "Will the Bank of England increase the Bank Rate by",
+    "Will Pep Guardiola's next job be Brazil?"
+   ]
   }
  ],
- "reviewed_at": 1795918769.774163
+ "reviewed_at": 1795922406.3903394
 }

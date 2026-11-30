@@ -709,21 +709,6 @@
    "rate0": 24.0
   },
   {
-   "cond": "0x9200ca2fe44fe5c867bbcee41e9437fd54acfc1706d5ceff52ae11921439c84c",
-   "question": "Will Jean Silva fight Lerone Murphy next?",
-   "yes": "8182284244573721811007104153480778118004340430993350515122130470706726063028",
-   "no": "105933205975541296524871505967739648377136626929662117637788525938052620538025",
-   "rate": 23.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 23.0,
-   "end": "2027-09-15T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 23.0
-  },
-  {
    "cond": "0xc9419c5c0b34211a4cc14a77d8d2af9f9718724a1f90eaf1da2d7f4bb4c9797a",
    "question": "Will a \u22645% Uranium Enrichment Cap (1+ Year) be in a US-Iran deal before 2028?",
    "yes": "85971154892198070154375174884011181659870899366996087467722009509620546892583",
@@ -737,21 +722,6 @@
    "end": "2028-01-01T04:59:00Z",
    "share0": 1.0,
    "rate0": 20.0
-  },
-  {
-   "cond": "0x64b772a4981d93f820e9b0d235048f228137bce594db995822eca75a3b87e116",
-   "question": "Will Lamine Yamal (Barcelona) record the most assists in the 2026-27 La Liga season?",
-   "yes": "65388548866260048597575224869754167958068491199975756037919223836753098211548",
-   "no": "68098057703017809607623437971928489581399726278911291434380754538958232478861",
-   "rate": 25.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 33.0,
-   "end": "2027-06-15T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 33.0
   },
   {
    "cond": "0x706769727eb9d4e2d734800358ad9821ba78d27eb8c2734279e7cb35de21b49a",
@@ -797,6 +767,36 @@
    "end": "2027-04-01T03:59:00Z",
    "share0": 1.0,
    "rate0": 20.0
+  },
+  {
+   "cond": "0xb795b9f41f91d1d89f8d6e41c8fef1f254b91571af55bc5a37d2aa5f244ca69e",
+   "question": "Will RSA-2048 be factored by December 31, 2027?",
+   "yes": "78384584416557060522889300223806507215941226873288431357508678137241623411602",
+   "no": "113270735871923179879775329631617934880593547321592047088133228126329591663433",
+   "rate": 200.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.7,
+   "est_reward_day": 200.0,
+   "end": "2028-01-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 200.0
+  },
+  {
+   "cond": "0xf1337181acbb843bae91b7782d6c5d528a92ac0b722fd1f25cb81ef871298e49",
+   "question": "Will no second mandate to form a government be given after the 2026 Israeli election?",
+   "yes": "109640935798251281292655845816432457126775522649931294532977730466367826867533",
+   "no": "41218275757036927872155732351619731002024883772180067660317667194027041068679",
+   "rate": 68.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 68.0,
+   "end": "2027-01-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 68.0
   }
  ],
  "positions": {
@@ -2072,7 +2072,7 @@
   "0x7a9a68c97682b82da841fa413f4764e86024c49e2c58a01b34cb5d3c5b9b2624": {
    "inv": 20.0,
    "cash": -8.85,
-   "mid": 0.485,
+   "mid": 0.47,
    "share": 1.0,
    "reward": 87.751647885782,
    "fills": 1,
@@ -4522,7 +4522,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4835,
+   "mid": 0.4845,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -8345,8 +8345,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.41500000000000004,
-   "share": 0.4576271186440693,
-   "reward": 77.84288178047728,
+   "share": null,
+   "reward": 77.86377928876627,
    "fills": 0,
    "q": "Will Jean Silva fight Lerone Murphy next?"
   },
@@ -12023,9 +12023,9 @@
   "0x6cf827720a643edb6480aa0ab04d0010f4e75fdf3a18bfe0be629649a0cba714": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.585,
-   "share": 0.1591636843096631,
-   "reward": 902.2795847702381,
+   "mid": 0.64,
+   "share": 1.0,
+   "reward": 902.2923697241586,
    "fills": 0,
    "q": "Will the Ornn H200 Index hit $8.00 (HIGH) by December 31, 2026?"
   },
@@ -12377,9 +12377,9 @@
   "0xab2ae047829911a120eba46dcfd7abbcdad3628717de5ad4033e2117834053cf": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.44000000000000006,
+   "mid": 0.365,
    "share": 1.0,
-   "reward": 60.95307249338715,
+   "reward": 61.14368227766796,
    "fills": 0,
    "q": "Will Trey McBride be the highest-scoring TE of the 2026-27 NFL season?"
   },
@@ -14672,9 +14672,9 @@
   "0x16da0ef6c2f804b49bdf6985d281d5f92551c0d2b5a465b2733f7e885d08ad99": {
    "inv": 0.0,
    "cash": -7.07,
-   "mid": 0.5825,
+   "mid": 0.611,
    "share": 1.0,
-   "reward": 244.84300939769105,
+   "reward": 244.9605963380524,
    "fills": 1,
    "q": "Will Diable play for JD Gaming in 2027?",
    "closed_at": 0.024
@@ -16023,7 +16023,7 @@
   "0x8ea966333094c05db58c2c5af2a21262aad3d3ea3ecae518fa671366978841d2": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.49,
+   "mid": 0.525,
    "share": 1.0,
    "reward": 101.06796161997823,
    "fills": 0,
@@ -16068,9 +16068,9 @@
   "0xf1337181acbb843bae91b7782d6c5d528a92ac0b722fd1f25cb81ef871298e49": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.705,
-   "share": null,
-   "reward": 110.70183822408913,
+   "mid": 0.645,
+   "share": 1.0,
+   "reward": 110.95262061047376,
    "fills": 0,
    "q": "Will no second mandate to form a government be given after the 2026 Israeli elec"
   },
@@ -18039,7 +18039,7 @@
   "0xe43ebfb9c7af7e7560cf67dffd4431864a59f9876e0bc057bddb846bdb612d68": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.208,
+   "mid": 0.19899999999999998,
    "share": 1.0,
    "reward": 76.87070843404608,
    "fills": 0,
@@ -23232,9 +23232,9 @@
   "0x0245582780dfd9375857cd5a40ee33b2747ec7539c7a42a6574acc80157aa4d6": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.22499999999999998,
+   "mid": 0.265,
    "share": 1.0,
-   "reward": 49.739928650755246,
+   "reward": 49.74321502634629,
    "fills": 0,
    "q": "AMD hit with a BIS export-control penalty by March 31, 2027?"
   },
@@ -23709,9 +23709,9 @@
   "0x7941c130d1134e732976990a28daaace6890d0b373455bcaec093e9a5fdd100f": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.20650000000000002,
+   "mid": 0.2755,
    "share": 1.0,
-   "reward": 4.121520519078677,
+   "reward": 4.239122502272675,
    "fills": 0,
    "q": "Will Yoram Cohen be the next Israeli Minister of Interior?"
   },
@@ -24044,7 +24044,7 @@
    "cash": 0.0,
    "mid": 0.765,
    "share": 1.0,
-   "reward": 30.01894165396461,
+   "reward": 30.029842777767303,
    "fills": 0,
    "q": "Will Off Campus rank in Google\u2019s Top 5 Most Searched TV Shows of 2026?"
   },
@@ -24312,7 +24312,7 @@
   "0x10607f24543541a30a9f857fc854a93251638d08652c80bf94b201e626e4a5ff": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.243,
+   "mid": 0.24150000000000002,
    "share": 1.0,
    "reward": 2.2525113925117033,
    "fills": 0,
@@ -25286,7 +25286,7 @@
    "cash": 0.0,
    "mid": 0.505,
    "share": 1.0,
-   "reward": 24.695809781577868,
+   "reward": 24.710344613314792,
    "fills": 0,
    "q": "Will Zohran Mamdani say \"President\" or \"Trump\" during his next livestream?"
   },
@@ -25304,7 +25304,7 @@
    "cash": 0.0,
    "mid": 0.505,
    "share": 1.0,
-   "reward": 25.073931723248894,
+   "reward": 25.088466554985818,
    "fills": 0,
    "q": "Will Zohran Mamdani say \"Five Borough\" during his next livestream?"
   },
@@ -25331,7 +25331,7 @@
    "cash": 0.0,
    "mid": 0.535,
    "share": 1.0,
-   "reward": 21.557308364070842,
+   "reward": 21.571843195807766,
    "fills": 0,
    "q": "Will Zohran Mamdani say \"Afford\" or \"Affordable\" or \"Affordability\" during his n"
   },
@@ -25635,9 +25635,9 @@
   "0xfcdd75f1b3e0c646d044096058096016b0d43ed9aad31dff3b8373c1b35c6a40": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.32,
+   "mid": 0.33,
    "share": 1.0,
-   "reward": 17.441612731855827,
+   "reward": 17.46341497946122,
    "fills": 0,
    "q": "Will Trump speak to Ali al-Zaidi by December 31?"
   },
@@ -25655,7 +25655,7 @@
    "cash": 0.0,
    "mid": 0.71,
    "share": 1.0,
-   "reward": 17.383435688510044,
+   "reward": 17.405237936115437,
    "fills": 0,
    "q": "Will Trump speak to Jensen Huang by December 31?"
   },
@@ -25689,9 +25689,9 @@
   "0x0622c788262989bf3403c60ee4b4e31357092db5de2e28148a6d93de1ef32ffa": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.2515,
+   "mid": 0.256,
    "share": 1.0,
-   "reward": 29.57124548328975,
+   "reward": 29.789267959343654,
    "fills": 0,
    "q": "Will There be 170-189 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -25932,9 +25932,9 @@
   "0xd048dcc10550c39b05edb4906e9c567b60f50ea56579c8708004c81f163985e6": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.44499999999999995,
+   "mid": 0.46,
    "share": 1.0,
-   "reward": 13.736557284456985,
+   "reward": 13.76199323999661,
    "fills": 0,
    "q": "Will Russia capture all of Bilohirya by January 31, 2027?"
   },
@@ -26015,7 +26015,7 @@
    "cash": 0.0,
    "mid": 0.395,
    "share": 1.0,
-   "reward": 6.704034999018469,
+   "reward": 6.72583724662386,
    "fills": 0,
    "q": "Will Trump meet with Jensen Huang by December 31, 2026?"
   },
@@ -26023,17 +26023,17 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.29500000000000004,
-   "share": 0.8734723220704536,
-   "reward": 31.57475428043204,
+   "share": 0.7833655705996141,
+   "reward": 31.687864484647363,
    "fills": 0,
    "q": "Will There be 20-24 Knife Kills at PGL Major Singapore 2026?"
   },
   "0x1176993dad272043baf2adc748c4707d07fd322f4bdf8a1ffff6391d2ce39cb8": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.35500000000000004,
+   "mid": 0.335,
    "share": 1.0,
-   "reward": 27.658163159575153,
+   "reward": 27.683599115114774,
    "fills": 0,
    "q": "Will Russia capture all of Lobkove by December 31, 2026?"
   },
@@ -26042,7 +26042,7 @@
    "cash": 0.0,
    "mid": 0.18,
    "share": 1.0,
-   "reward": 5.037514816623794,
+   "reward": 5.059317064229186,
    "fills": 0,
    "q": "Will Trump meet with Benjamin Netanyahu by December 31, 2026?"
   },
@@ -26051,7 +26051,7 @@
    "cash": 0.0,
    "mid": 0.325,
    "share": 1.0,
-   "reward": 5.0489607604565565,
+   "reward": 5.070763008061948,
    "fills": 0,
    "q": "Will Trump meet with Sam Altman by December 31, 2026?"
   },
@@ -26112,9 +26112,9 @@
   "0x6b273b02dab18d1cce889e7ed88e3032c5828ee3e1675c6a1e14f3437446dea1": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.455,
+   "mid": 0.49,
    "share": 1.0,
-   "reward": 14.070005310784893,
+   "reward": 14.15547813725417,
    "fills": 0,
    "q": "Will Cache be the most banned map at PGL Major Singapore 2026?"
   },
@@ -26157,9 +26157,9 @@
   "0x289e6de99db019aa0178c1d14094073ef4f8682318257728f392ff9c6a312045": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.455,
+   "mid": 0.45,
    "share": 1.0,
-   "reward": 8.330723575247386,
+   "reward": 8.35615953078701,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by January 31, 2027?"
   },
@@ -26168,7 +26168,7 @@
    "cash": 0.0,
    "mid": 0.415,
    "share": 1.0,
-   "reward": 8.29152006298028,
+   "reward": 8.316956018519905,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by December 31, 2026?"
   },
@@ -26177,7 +26177,7 @@
    "cash": 0.0,
    "mid": 0.51,
    "share": 1.0,
-   "reward": 8.316738790259873,
+   "reward": 8.342174745799497,
    "fills": 0,
    "q": "Will Russia capture all of Lobkove by March 31, 2027?"
   },
@@ -26193,9 +26193,9 @@
   "0x46d696224e2173dfaa0a339b56e92fa89d7d9acd61e923fe9bbadb904edc7718": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.274,
+   "mid": 0.377,
    "share": 1.0,
-   "reward": 11.75284030005336,
+   "reward": 11.923404736300867,
    "fills": 0,
    "q": "Will Meirav Ben-Ari be the next Israeli Minister of Interior?"
   },
@@ -26213,7 +26213,7 @@
    "cash": 0.0,
    "mid": 0.685,
    "share": 1.0,
-   "reward": 14.949962440941615,
+   "reward": 15.240659075680147,
    "fills": 0,
    "q": "Will There be 0-169 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -26238,9 +26238,9 @@
   "0xa9cef9f0ed4135f3d39589cef5b083457a9aed740122271d0f62dfc5977e9154": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.2805,
+   "mid": 0.2615,
    "share": 1.0,
-   "reward": 5.723547741447886,
+   "reward": 5.803489316000983,
    "fills": 0,
    "q": "Will saadzin have the most AWP kills at PGL Major Singapore 2026?"
   },
@@ -26256,18 +26256,18 @@
   "0x6c37b5861076c4c65b28ca15c2c460886f78997424834b4f6d0bdc086589395c": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.123,
+   "mid": 0.13699999999999998,
    "share": 1.0,
-   "reward": 1.5539188516167572,
+   "reward": 1.6130546344099215,
    "fills": 0,
    "q": "Will the Bank of Korea increase the base rate by 50+ bps at the April meeting?"
   },
   "0x64b772a4981d93f820e9b0d235048f228137bce594db995822eca75a3b87e116": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.846,
-   "share": 0.06536779547900644,
-   "reward": 1.6692473610453784,
+   "mid": 0.843,
+   "share": null,
+   "reward": 1.6724118006768183,
    "fills": 0,
    "q": "Will Lamine Yamal (Barcelona) record the most assists in the 2026-27 La Liga sea"
   },
@@ -26283,18 +26283,18 @@
   "0xc9419c5c0b34211a4cc14a77d8d2af9f9718724a1f90eaf1da2d7f4bb4c9797a": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.495,
+   "mid": 0.47,
    "share": 1.0,
-   "reward": 1.5819106210713039,
+   "reward": 1.7272589384405712,
    "fills": 0,
    "q": "Will a \u22645% Uranium Enrichment Cap (1+ Year) be in a US-Iran deal before 2028?"
   },
   "0x706769727eb9d4e2d734800358ad9821ba78d27eb8c2734279e7cb35de21b49a": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.3815,
+   "mid": 0.39699999999999996,
    "share": 1.0,
-   "reward": 0.7067840941360704,
+   "reward": 0.8973938784168826,
    "fills": 0,
    "q": "Will There be 10-14 Knife Kills at PGL Major Singapore 2026?"
   },
@@ -26303,7 +26303,7 @@
    "cash": 0.0,
    "mid": 0.23,
    "share": 1.0,
-   "reward": 0.7622600042709594,
+   "reward": 0.9076083216402261,
    "fills": 0,
    "q": "Will a US-Iran deal before 2028 include Surrender of Iranian Enriched Uranium?"
   },
@@ -26312,9 +26312,18 @@
    "cash": 0.0,
    "mid": 0.485,
    "share": 1.0,
-   "reward": 0.7622600042709594,
+   "reward": 0.9076083216402261,
    "fills": 0,
    "q": "Will Trump hug another head of state by March 31, 2027?"
+  },
+  "0xb795b9f41f91d1d89f8d6e41c8fef1f254b91571af55bc5a37d2aa5f244ca69e": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.21,
+   "share": 1.0,
+   "reward": 0.7375952540724366,
+   "fills": 0,
+   "q": "Will RSA-2048 be factored by December 31, 2027?"
   }
  },
  "history": [
@@ -121011,17 +121020,30 @@
    "w": 2993359
   },
   {
-   "ts": "2026-11-30T05:28:19.324049+00:00",
-   "dt_h": 0.153,
-   "reward_tick": 2.2706,
-   "reward_total": 63968.8,
-   "mm_value": -678.96,
-   "net": 63289.85,
-   "avg_share": 0.9357,
+   "ts": "2026-11-30T05:29:28.977381+00:00",
+   "dt_h": 0.173,
+   "reward_tick": 2.5593,
+   "reward_total": 63969.09,
+   "mm_value": -679.66,
+   "net": 63289.44,
+   "avg_share": 0.9557,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2993360
+  },
+  {
+   "ts": "2026-11-30T05:38:47.228780+00:00",
+   "dt_h": 0.158,
+   "reward_tick": 3.0999,
+   "reward_total": 63972.19,
+   "mm_value": -679.26,
+   "net": 63292.94,
+   "avg_share": 0.9943,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2993361
   }
  ],
  "fills": [
@@ -126957,8 +126979,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 63968.804845034356,
- "last_ts": 1796016499.324049,
+ "reward_total": 63972.19344996627,
+ "last_ts": 1796017127.22878,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -126969,19 +126991,19 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-11-30T05:28:19.324049+00:00",
-  "dt_h": 0.034,
+  "ts": "2026-11-30T05:38:47.228780+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Chicago Bears finish the 2026-27 NFL regular ",
-    "mid": 0.485,
+    "mid": 0.47,
     "share": 1.0,
     "earned": 0.0,
     "inv": 20.0
    },
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
-    "mid": 0.483,
+    "mid": 0.484,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -126996,14 +127018,14 @@
    },
    {
     "q": "Will Marine Le Pen hit 42% in any poll before the ",
-    "mid": 0.49,
+    "mid": 0.525,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Rui Costa be the next Brazilian Minister of D",
-    "mid": 0.208,
+    "mid": 0.199,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -127049,9 +127071,9 @@
    },
    {
     "q": "AMD hit with a BIS export-control penalty by March",
-    "mid": 0.225,
+    "mid": 0.265,
     "share": 1.0,
-    "earned": 0.0007,
+    "earned": 0.0003,
     "inv": 0.0
    },
    {
@@ -127062,7 +127084,7 @@
     "q": "Will Off Campus rank in Google\u2019s Top 5 Most Search",
     "mid": 0.765,
     "share": 1.0,
-    "earned": 0.0021,
+    "earned": 0.001,
     "inv": 0.0
    },
    {
@@ -127083,7 +127105,7 @@
    },
    {
     "q": "Will Croatia come in 3rd place at Eurovision 2027?",
-    "mid": 0.243,
+    "mid": 0.242,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -127092,243 +127114,223 @@
     "q": "Will Zohran Mamdani say \"Five Borough\" during his ",
     "mid": 0.505,
     "share": 1.0,
-    "earned": 0.0028,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Zohran Mamdani say \"President\" or \"Trump\" dur",
     "mid": 0.505,
     "share": 1.0,
-    "earned": 0.0028,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Zohran Mamdani say \"Afford\" or \"Affordable\" o",
     "mid": 0.535,
     "share": 1.0,
-    "earned": 0.0028,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Trump speak to Ali al-Zaidi by December 31?",
-    "mid": 0.32,
+    "mid": 0.33,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Trump speak to Jensen Huang by December 31?",
     "mid": 0.71,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Bilohirya by January 31",
-    "mid": 0.445,
+    "mid": 0.46,
     "share": 1.0,
-    "earned": 0.0049,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Trey McBride be the highest-scoring TE of the",
-    "mid": 0.44,
+    "mid": 0.365,
     "share": 1.0,
-    "earned": 0.0409,
+    "earned": 0.0201,
     "inv": 0.0
    },
    {
     "q": "Will Diable play for JD Gaming in 2027?",
-    "mid": 0.583,
+    "mid": 0.611,
     "share": 1.0,
-    "earned": 0.0282,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Jensen Huang by December 31, ",
     "mid": 0.395,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will There be 20-24 Knife Kills at PGL Major Singa",
     "mid": 0.295,
-    "share": 0.8735,
-    "earned": 0.0234,
+    "share": 0.7834,
+    "earned": 0.0103,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Lobkove by December 31,",
-    "mid": 0.355,
+    "mid": 0.335,
     "share": 1.0,
-    "earned": 0.0049,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Benjamin Netanyahu by Decembe",
     "mid": 0.18,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Sam Altman by December 31, 20",
     "mid": 0.325,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Cache be the most banned map at PGL Major Sin",
-    "mid": 0.455,
+    "mid": 0.49,
     "share": 1.0,
-    "earned": 0.0183,
+    "earned": 0.009,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by January 31, ",
-    "mid": 0.455,
+    "mid": 0.45,
     "share": 1.0,
-    "earned": 0.0049,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by December 31,",
     "mid": 0.415,
     "share": 1.0,
-    "earned": 0.0049,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Lobkove by March 31, 20",
     "mid": 0.51,
     "share": 1.0,
-    "earned": 0.0049,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will the Ornn H200 Index hit $8.00 (HIGH) by Decem",
-    "mid": 0.585,
-    "share": 0.1592,
-    "earned": 0.0007,
+    "mid": 0.64,
+    "share": 1.0,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Meirav Ben-Ari be the next Israeli Minister o",
-    "mid": 0.274,
+    "mid": 0.377,
     "share": 1.0,
-    "earned": 0.0409,
+    "earned": 0.0201,
     "inv": 0.0
    },
    {
     "q": "Will There be 0-169 HE Grenade Kills at PGL Major ",
     "mid": 0.685,
     "share": 1.0,
-    "earned": 0.0564,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will saadzin have the most AWP kills at PGL Major ",
-    "mid": 0.281,
+    "mid": 0.262,
     "share": 1.0,
-    "earned": 0.0155,
+    "earned": 0.0076,
     "inv": 0.0
    },
    {
     "q": "Will There be 170-189 HE Grenade Kills at PGL Majo",
-    "mid": 0.252,
+    "mid": 0.256,
     "share": 1.0,
-    "earned": 0.0423,
+    "earned": 0.0208,
     "inv": 0.0
    },
    {
     "q": "Will Yoram Cohen be the next Israeli Minister of I",
-    "mid": 0.207,
+    "mid": 0.276,
     "share": 1.0,
-    "earned": 0.0282,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will the Bank of Korea increase the base rate by 5",
-    "mid": 0.123,
+    "mid": 0.137,
     "share": 1.0,
-    "earned": 0.0127,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Jean Silva fight Lerone Murphy next?",
-    "mid": 0.415,
-    "share": 0.4576,
-    "earned": 0.0148,
+    "earned": 0.0062,
     "inv": 0.0
    },
    {
     "q": "Will a \u22645% Uranium Enrichment Cap (1+ Year) be in ",
-    "mid": 0.495,
+    "mid": 0.47,
     "share": 1.0,
-    "earned": 0.0282,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Lamine Yamal (Barcelona) record the most assi",
-    "mid": 0.846,
-    "share": 0.0654,
-    "earned": 0.0,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will There be 10-14 Knife Kills at PGL Major Singa",
-    "mid": 0.382,
+    "mid": 0.397,
     "share": 1.0,
-    "earned": 0.0409,
+    "earned": 0.0201,
     "inv": 0.0
    },
    {
     "q": "Will a US-Iran deal before 2028 include Surrender ",
     "mid": 0.23,
     "share": 1.0,
-    "earned": 0.0282,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will Trump hug another head of state by March 31, ",
     "mid": 0.485,
     "share": 1.0,
-    "earned": 0.0282,
+    "earned": 0.0139,
+    "inv": 0.0
+   },
+   {
+    "q": "Will RSA-2048 be factored by December 31, 2027?",
+    "mid": 0.21,
+    "share": 1.0,
+    "earned": 0.1387,
+    "inv": 0.0
+   },
+   {
+    "q": "Will no second mandate to form a government be giv",
+    "mid": 0.645,
+    "share": 1.0,
+    "earned": 0.0472,
     "inv": 0.0
    }
   ],
-  "reward_tick": 0.5045,
-  "reward_total": 63968.8,
-  "mm_value": -678.96,
-  "net": 63289.85,
-  "avg_share": 0.9357,
+  "reward_tick": 0.4135,
+  "reward_total": 63972.19,
+  "mm_value": -679.26,
+  "net": 63292.94,
+  "avg_share": 0.9943,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-09T05:14:19.208122+00:00",
-   "swapped": 6,
-   "out": [
-    "Will Google be the second-best AI Agent Lab at the",
-    "Will the Swiss National Bank make no change to the",
-    "Will the median home value in NYC be less than $44",
-    "Will the Bank of Israel make no change to the Bank",
-    "Will the Bank of Korea increase the base rate by 2",
-    "Will the Ornn B200 Index hit $5.50 (LOW) by Decemb"
-   ],
-   "in": [
-    "Will the 10-year Japanese government bond yield on",
-    "Will Marved play for KR\u00dc Esports in 2027?",
-    "Will Morena win the most seats in the 2027 Tamauli",
-    "Will the Ornn H100 Index hit $2.00 (LOW) by Decemb",
-    "Will Claude Fable's output price be at or below $4",
-    "Will Victor Wembanyama win the 2026-27 NBA Defensi"
-   ]
-  },
   {
    "ts": "2026-11-09T06:14:23.443158+00:00",
    "swapped": 4,
@@ -136294,7 +136296,19 @@
     "Will a US-Iran deal before 2028 include Surrender ",
     "Will Trump hug another head of state by March 31, "
    ]
+  },
+  {
+   "ts": "2026-11-30T05:33:28.587630+00:00",
+   "swapped": 2,
+   "out": [
+    "Will Lamine Yamal (Barcelona) record the most assi",
+    "Will Jean Silva fight Lerone Murphy next?"
+   ],
+   "in": [
+    "Will RSA-2048 be factored by December 31, 2027?",
+    "Will no second mandate to form a government be giv"
+   ]
   }
  ],
- "reviewed_at": 1796013206.3608305
+ "reviewed_at": 1796016808.5876303
 }

@@ -533,7 +533,7 @@
    "question": "Will Cache be the most banned map at PGL Major Singapore 2026?",
    "yes": "99448297019726879743849289656226160846138333575084536701696880865933988815786",
    "no": "25444041493294651259566267947570990118685704912383659432524227621605816050455",
-   "rate": 14.0,
+   "rate": 13.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
@@ -593,7 +593,7 @@
    "question": "Will Meirav Ben-Ari be the next Israeli Minister of Interior?",
    "yes": "110806452977257886144782638463788770802788591732344379884558568632463417736648",
    "no": "47662762580876639953972282310858836369579368290927396246172344267475719302560",
-   "rate": 22.0,
+   "rate": 18.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -608,7 +608,7 @@
    "question": "Will There be 0-169 HE Grenade Kills at PGL Major Singapore 2026?",
    "yes": "3482071600953241496040823645948168276190002225636170451938369439870927445505",
    "no": "45917308897061127702912333044132224062426556027238108418237472219331948926899",
-   "rate": 40.0,
+   "rate": 41.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
@@ -638,7 +638,7 @@
    "question": "Will There be 170-189 HE Grenade Kills at PGL Major Singapore 2026?",
    "yes": "6905509477308777355854639142847465158905671921497804410740267767697516634584",
    "no": "73438389689824785960764026361378211525683922283511642166540223134686821720148",
-   "rate": 30.0,
+   "rate": 29.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
@@ -653,7 +653,7 @@
    "question": "Will Yoram Cohen be the next Israeli Minister of Interior?",
    "yes": "42724825800385890570962109669385664588124636488396051226676929190745972140896",
    "no": "20686813615849159853071385651029642990823548588229605703805872455797544913794",
-   "rate": 27.0,
+   "rate": 28.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -668,7 +668,7 @@
    "question": "Will There be 10-14 Knife Kills at PGL Major Singapore 2026?",
    "yes": "53021496449038559711319791910986629390185180801147816012420398715662933086150",
    "no": "7911294473605832934297627645012954256719668145473163817966361961095758473629",
-   "rate": 29.0,
+   "rate": 28.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
@@ -713,7 +713,7 @@
    "question": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 40+ by January 31?",
    "yes": "69030262324907331749749143244253351750860702258275785348219544828942837058952",
    "no": "24548009524592401542712954931539060095690806143075910725862694206371937056351",
-   "rate": 5.0,
+   "rate": 40.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -728,7 +728,7 @@
    "question": "Will the 7-day average ship traffic through the Malacca Strait be 230+ on January 31?",
    "yes": "1370507390791995166050700802918482665183072095236669378324599977904106920104",
    "no": "32711235166252666791539243141901452690721698415850585635989047293005563192839",
-   "rate": 5.0,
+   "rate": 40.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -739,26 +739,11 @@
    "rate0": 40.0
   },
   {
-   "cond": "0x26e88e5a32d71200a82edad1fb79fb1cb73028e35cadc1c6a96ad1669c415617",
-   "question": "Will Dust II be the most played map at PGL Major Singapore 2026?",
-   "yes": "63266152959821228671527195924747527091612888811277403534892417349848718849636",
-   "no": "81352414626969568204001159724081783092118245127651377855332991279795089867036",
-   "rate": 32.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 34.0,
-   "end": "2027-01-13T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 34.0
-  },
-  {
    "cond": "0xec609af22bd67e66abc3ac66fb2add8e98c4c541acb3597b7802cc0fa93ff675",
    "question": "Will Mirage be the most played map at PGL Major Singapore 2026?",
    "yes": "90334520998579212261110274069402662517648452179804922440462585241477366812665",
    "no": "63983758073911155798480360324444222199323536738267351715922429055143317841274",
-   "rate": 32.0,
+   "rate": 31.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
@@ -769,34 +754,49 @@
    "rate0": 30.0
   },
   {
-   "cond": "0xf5f29307dd097874dc2433cae51b821bf82ccec3dedcd50dbb61c4633a693ed7",
-   "question": "Will the 7-day average ship traffic through the Strait of Hormuz reach 6+ by January 31?",
-   "yes": "108538784739132056202590466989662021735497794877968587411427692866829472383802",
-   "no": "31869991670542395472859948832311885407499697030238024891014161236931458641119",
+   "cond": "0x74205c1e7253a4ea8f74a18a600f37959af00b6f244e60194557bf5f1269fd2f",
+   "question": "Will the 7-day average ship traffic through the Suez Canal be 42+ on January 31?",
+   "yes": "21232242142700314577193931680042836549550511870028880699312618865068671511406",
+   "no": "56949759988271286423430016469918231490691677298244336883317447110198367760791",
    "rate": 40.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
-   "collateral": 18.7,
-   "est_reward_day": 25.00616522811342,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 40.0,
    "end": "2027-02-01T04:59:00Z",
-   "share0": 0.6251541307028355,
+   "share0": 1.0,
    "rate0": 40.0
   },
   {
-   "cond": "0x317e5bffc436c1cbf9e975dd75e87b53e9f397b445d8588efe0db95a2e8950c8",
-   "question": "Will ThunderTalk Gaming win LPL 2027 Split 1?",
-   "yes": "89733955299668095047110291302947539377849593450816496944821995304475663632086",
-   "no": "106695749969930264932396850865824257846330811770325419390099757146445865106215",
-   "rate": 0.0,
+   "cond": "0x0376d627e96d7c38c7deaa309196745a6d18f615ca5f9f6e416b809ce04b32b1",
+   "question": "Will the 7-day average ship traffic through the Suez Canal be 44+ on January 31?",
+   "yes": "36422189964736502644041109474656344260443868858571430786731687120935260564511",
+   "no": "47101284860636051127792335214847139501259749340482141078963525383506878902218",
+   "rate": 40.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 40.0,
+   "end": "2027-02-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 40.0
+  },
+  {
+   "cond": "0x70804b9931d63497e00ff1c4268e7cd7a70d61ffb3c340556d859ac8d52050d1",
+   "question": "Will the Bank of Russia make no change to the key rate at the April meeting?",
+   "yes": "34307819675629750033945509309744969810648283611416362473940519793108314511592",
+   "no": "40986953706891863795352704502907131849111486545765840540557402899436434589883",
+   "rate": 28.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
-   "collateral": 19.099999999999998,
-   "est_reward_day": 23.0,
-   "end": "2027-04-08T03:59:00Z",
+   "collateral": 19.1,
+   "est_reward_day": 33.0,
+   "end": "2027-04-30T23:59:00Z",
    "share0": 1.0,
-   "rate0": 23.0
+   "rate0": 33.0
   }
  ],
  "positions": {
@@ -2072,7 +2072,7 @@
   "0x7a9a68c97682b82da841fa413f4764e86024c49e2c58a01b34cb5d3c5b9b2624": {
    "inv": 20.0,
    "cash": -8.85,
-   "mid": 0.39,
+   "mid": 0.435,
    "share": 1.0,
    "reward": 87.751647885782,
    "fills": 1,
@@ -4128,7 +4128,7 @@
   "0xfafaa706aa77ca7becd5741282e7455659580cbfe62a3881d5020b4b453d5753": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.34,
+   "mid": 0.315,
    "share": 1.0,
    "reward": 9.29485488192705,
    "fills": 0,
@@ -4522,7 +4522,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4815,
+   "mid": 0.482,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -12379,7 +12379,7 @@
    "cash": 0.0,
    "mid": 0.44000000000000006,
    "share": 1.0,
-   "reward": 64.48379500050689,
+   "reward": 64.72066641454799,
    "fills": 0,
    "q": "Will Trey McBride be the highest-scoring TE of the 2026-27 NFL season?"
   },
@@ -14672,9 +14672,9 @@
   "0x16da0ef6c2f804b49bdf6985d281d5f92551c0d2b5a465b2733f7e885d08ad99": {
    "inv": 0.0,
    "cash": -7.07,
-   "mid": 0.33899999999999997,
-   "share": 0.837815473727763,
-   "reward": 246.55210307752773,
+   "mid": 0.30000000000000004,
+   "share": 1.0,
+   "reward": 246.64921907351103,
    "fills": 1,
    "q": "Will Diable play for JD Gaming in 2027?",
    "closed_at": 0.024
@@ -16023,7 +16023,7 @@
   "0x8ea966333094c05db58c2c5af2a21262aad3d3ea3ecae518fa671366978841d2": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.54,
+   "mid": 0.53,
    "share": 1.0,
    "reward": 101.06796161997823,
    "fills": 0,
@@ -23232,9 +23232,9 @@
   "0x0245582780dfd9375857cd5a40ee33b2747ec7539c7a42a6574acc80157aa4d6": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.265,
+   "mid": 0.235,
    "share": 1.0,
-   "reward": 49.800672833356536,
+   "reward": 49.80475682325379,
    "fills": 0,
    "q": "AMD hit with a BIS export-control penalty by March 31, 2027?"
   },
@@ -23709,9 +23709,9 @@
   "0x7941c130d1134e732976990a28daaace6890d0b373455bcaec093e9a5fdd100f": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.245,
+   "mid": 0.2435,
    "share": 1.0,
-   "reward": 6.549433647380952,
+   "reward": 6.771622405659837,
    "fills": 0,
    "q": "Will Yoram Cohen be the next Israeli Minister of Interior?"
   },
@@ -24042,9 +24042,9 @@
   "0xa67f19e4233f692da262b7eec89ef323be4b7f31de20c87a55a30e8d1bdb9f6c": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.7749999999999999,
+   "mid": 0.765,
    "share": 1.0,
-   "reward": 30.210549723718934,
+   "reward": 30.22280169341071,
    "fills": 0,
    "q": "Will Off Campus rank in Google\u2019s Top 5 Most Searched TV Shows of 2026?"
   },
@@ -24312,7 +24312,7 @@
   "0x10607f24543541a30a9f857fc854a93251638d08652c80bf94b201e626e4a5ff": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.244,
+   "mid": 0.24150000000000002,
    "share": 1.0,
    "reward": 2.2525113925117033,
    "fills": 0,
@@ -24897,9 +24897,9 @@
   "0x74205c1e7253a4ea8f74a18a600f37959af00b6f244e60194557bf5f1269fd2f": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.635,
-   "share": null,
-   "reward": 33.130679058091495,
+   "mid": 0.575,
+   "share": 1.0,
+   "reward": 33.37405494424037,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Suez Canal be 42+ on January 31?"
   },
@@ -24933,9 +24933,9 @@
   "0xf5f29307dd097874dc2433cae51b821bf82ccec3dedcd50dbb61c4633a693ed7": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.35,
-   "share": 0.16950852557673,
-   "reward": 33.76961683302651,
+   "mid": 0.345,
+   "share": null,
+   "reward": 33.77111385677256,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Strait of Hormuz reach 6+ by Jan"
   },
@@ -24969,9 +24969,9 @@
   "0xe3f57fc21fa08a928bde14f6ac6d40260bd4422636913231b2340a58adb0482b": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.305,
-   "share": 0.613059250302297,
-   "reward": 87.45612103542591,
+   "mid": 0.265,
+   "share": 1.0,
+   "reward": 87.52997913496462,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 40+ b"
   },
@@ -25113,9 +25113,9 @@
   "0x7e7fc984165039c2b262b66fe4328234b4bd1804f71b3d1ff4036aa144d2d33b": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.335,
-   "share": 0.6251541307028355,
-   "reward": 29.682468324132085,
+   "mid": 0.32999999999999996,
+   "share": 0.14559426582583743,
+   "reward": 29.70215959705549,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 36+ b"
   },
@@ -25185,9 +25185,9 @@
   "0x963b93b9bcd43755c48831023eaa67dbabee151b9ee8a1f631c7edb2324892ea": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.505,
+   "mid": 0.5,
    "share": 1.0,
-   "reward": 7.590558860888999,
+   "reward": 7.689264393801302,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Malacca Strait be 230+ on Januar"
   },
@@ -25286,7 +25286,7 @@
    "cash": 0.0,
    "mid": 0.505,
    "share": 1.0,
-   "reward": 24.95128720791696,
+   "reward": 24.967623167506005,
    "fills": 0,
    "q": "Will Zohran Mamdani say \"President\" or \"Trump\" during his next livestream?"
   },
@@ -25304,7 +25304,7 @@
    "cash": 0.0,
    "mid": 0.505,
    "share": 1.0,
-   "reward": 25.329409149587985,
+   "reward": 25.34574510917703,
    "fills": 0,
    "q": "Will Zohran Mamdani say \"Five Borough\" during his next livestream?"
   },
@@ -25331,7 +25331,7 @@
    "cash": 0.0,
    "mid": 0.54,
    "share": 1.0,
-   "reward": 21.812785790409933,
+   "reward": 21.82912174999898,
    "fills": 0,
    "q": "Will Zohran Mamdani say \"Afford\" or \"Affordable\" or \"Affordability\" during his n"
   },
@@ -25455,9 +25455,9 @@
   "0x0376d627e96d7c38c7deaa309196745a6d18f615ca5f9f6e416b809ce04b32b1": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.5800000000000001,
-   "share": null,
-   "reward": 4.547074226835811,
+   "mid": 0.56,
+   "share": 1.0,
+   "reward": 4.790450112984688,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Suez Canal be 44+ on January 31?"
   },
@@ -25501,17 +25501,17 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.43,
-   "share": 0.2691029900332224,
-   "reward": 14.422112943750129,
+   "share": null,
+   "reward": 14.434076281580264,
    "fills": 0,
    "q": "Will Dust II be the most played map at PGL Major Singapore 2026?"
   },
   "0xec609af22bd67e66abc3ac66fb2add8e98c4c541acb3597b7802cc0fa93ff675": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4,
+   "mid": 0.39,
    "share": 1.0,
-   "reward": 25.705039911622396,
+   "reward": 25.964761961220184,
    "fills": 0,
    "q": "Will Mirage be the most played map at PGL Major Singapore 2026?"
   },
@@ -25637,7 +25637,7 @@
    "cash": 0.0,
    "mid": 0.35000000000000003,
    "share": 1.0,
-   "reward": 17.824828871364446,
+   "reward": 17.84933281074801,
    "fills": 0,
    "q": "Will Trump speak to Ali al-Zaidi by December 31?"
   },
@@ -25653,9 +25653,9 @@
   "0xf1fdd4cc9408c089de7e537e405e09c8835e38afdc36b9e4c3e5337985212ffa": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.7050000000000001,
+   "mid": 0.7150000000000001,
    "share": 1.0,
-   "reward": 17.762050753851238,
+   "reward": 17.7865546932348,
    "fills": 0,
    "q": "Will Trump speak to Jensen Huang by December 31?"
   },
@@ -25689,9 +25689,9 @@
   "0x0622c788262989bf3403c60ee4b4e31357092db5de2e28148a6d93de1ef32ffa": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.25,
+   "mid": 0.249,
    "share": 1.0,
-   "reward": 33.403406878375975,
+   "reward": 33.646792968384716,
    "fills": 0,
    "q": "Will There be 170-189 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -25923,9 +25923,9 @@
   "0x70804b9931d63497e00ff1c4268e7cd7a70d61ffb3c340556d859ac8d52050d1": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.37,
-   "share": null,
-   "reward": 0.7053280168851978,
+   "mid": 0.33999999999999997,
+   "share": 1.0,
+   "reward": 0.8290871456925173,
    "fills": 0,
    "q": "Will the Bank of Russia make no change to the key rate at the April meeting?"
   },
@@ -25934,7 +25934,7 @@
    "cash": 0.0,
    "mid": 0.45999999999999996,
    "share": 1.0,
-   "reward": 14.18364278055037,
+   "reward": 14.212230709831191,
    "fills": 0,
    "q": "Will Russia capture all of Bilohirya by January 31, 2027?"
   },
@@ -26013,9 +26013,9 @@
   "0xacbf0646e778be3fc5fa682fffcb6bdacb1f6a4527274dd6b90bfa675f55f103": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.395,
+   "mid": 0.4,
    "share": 1.0,
-   "reward": 7.08725113852709,
+   "reward": 7.111755077910648,
    "fills": 0,
    "q": "Will Trump meet with Jensen Huang by December 31, 2026?"
   },
@@ -26024,7 +26024,7 @@
    "cash": 0.0,
    "mid": 0.265,
    "share": 1.0,
-   "reward": 33.77284247646254,
+   "reward": 33.9198661127639,
    "fills": 0,
    "q": "Will There be 20-24 Knife Kills at PGL Major Singapore 2026?"
   },
@@ -26040,18 +26040,18 @@
   "0xd0019f82384946a6eabc07dcaf851fdd2c886b0878e3f2a2bc68792cb841172a": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.18,
+   "mid": 0.20500000000000002,
    "share": 1.0,
-   "reward": 5.420730956132416,
+   "reward": 5.4452348955159735,
    "fills": 0,
    "q": "Will Trump meet with Benjamin Netanyahu by December 31, 2026?"
   },
   "0xaecdb06a7b14922aad322f453704725a4da4a2d97050f5c0831cf723f9a3945f": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.34500000000000003,
+   "mid": 0.335,
    "share": 1.0,
-   "reward": 5.432176899965178,
+   "reward": 5.456680839348736,
    "fills": 0,
    "q": "Will Trump meet with Sam Altman by December 31, 2026?"
   },
@@ -26112,9 +26112,9 @@
   "0x6b273b02dab18d1cce889e7ed88e3032c5828ee3e1675c6a1e14f3437446dea1": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.47,
+   "mid": 0.475,
    "share": 1.0,
-   "reward": 15.712959435510424,
+   "reward": 15.825657848806854,
    "fills": 0,
    "q": "Will Cache be the most banned map at PGL Major Singapore 2026?"
   },
@@ -26159,7 +26159,7 @@
    "cash": 0.0,
    "mid": 0.44,
    "share": 1.0,
-   "reward": 8.777809071340771,
+   "reward": 8.806397000621592,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by January 31, 2027?"
   },
@@ -26168,7 +26168,7 @@
    "cash": 0.0,
    "mid": 0.40499999999999997,
    "share": 1.0,
-   "reward": 8.738605559073665,
+   "reward": 8.767193488354486,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by December 31, 2026?"
   },
@@ -26177,7 +26177,7 @@
    "cash": 0.0,
    "mid": 0.52,
    "share": 1.0,
-   "reward": 8.763824286353257,
+   "reward": 8.792412215634078,
    "fills": 0,
    "q": "Will Russia capture all of Lobkove by March 31, 2027?"
   },
@@ -26193,9 +26193,9 @@
   "0x46d696224e2173dfaa0a339b56e92fa89d7d9acd61e923fe9bbadb904edc7718": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.221,
+   "mid": 0.257,
    "share": 1.0,
-   "reward": 15.117922052434757,
+   "reward": 15.275772248691437,
    "fills": 0,
    "q": "Will Meirav Ben-Ari be the next Israeli Minister of Interior?"
   },
@@ -26211,9 +26211,9 @@
   "0xa7eca903e0ef4fdf663244851e63c46925b73a6fca58bf34e154ba362462565f": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.685,
+   "mid": 0.665,
    "share": 1.0,
-   "reward": 20.05951096772317,
+   "reward": 20.387883463330816,
    "fills": 0,
    "q": "Will There be 0-169 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -26238,9 +26238,9 @@
   "0xa9cef9f0ed4135f3d39589cef5b083457a9aed740122271d0f62dfc5977e9154": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.2405,
+   "mid": 0.2435,
    "share": 1.0,
-   "reward": 7.248386535677645,
+   "reward": 7.338234313417364,
    "fills": 0,
    "q": "Will saadzin have the most AWP kills at PGL Major Singapore 2026?"
   },
@@ -26292,9 +26292,9 @@
   "0x706769727eb9d4e2d734800358ad9821ba78d27eb8c2734279e7cb35de21b49a": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.38649999999999995,
+   "mid": 0.377,
    "share": 1.0,
-   "reward": 3.4121487520911096,
+   "reward": 3.560713156530704,
    "fills": 0,
    "q": "Will There be 10-14 Knife Kills at PGL Major Singapore 2026?"
   },
@@ -26312,7 +26312,7 @@
    "cash": 0.0,
    "mid": 0.51,
    "share": 1.0,
-   "reward": 3.317034267661749,
+   "reward": 3.480393863552148,
    "fills": 0,
    "q": "Will Trump hug another head of state by March 31, 2027?"
   },
@@ -26328,8 +26328,8 @@
   "0x317e5bffc436c1cbf9e975dd75e87b53e9f397b445d8588efe0db95a2e8950c8": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.0245,
-   "share": 0.15412728122647262,
+   "mid": 0.0195,
+   "share": null,
    "reward": 0.1681799236215927,
    "fills": 0,
    "q": "Will ThunderTalk Gaming win LPL 2027 Split 1?"
@@ -121276,17 +121276,30 @@
    "w": 2993378
   },
   {
-   "ts": "2026-11-30T08:32:15.948867+00:00",
-   "dt_h": 0.051,
-   "reward_tick": 0.6527,
-   "reward_total": 64021.22,
-   "mm_value": -680.86,
-   "net": 63340.37,
-   "avg_share": 0.9123,
+   "ts": "2026-11-30T08:39:38.612891+00:00",
+   "dt_h": 0.176,
+   "reward_tick": 2.6371,
+   "reward_total": 64023.21,
+   "mm_value": -680.26,
+   "net": 63342.95,
+   "avg_share": 0.9887,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2993379
+  },
+  {
+   "ts": "2026-11-30T08:44:01.662321+00:00",
+   "dt_h": 0.074,
+   "reward_tick": 1.3411,
+   "reward_total": 64024.55,
+   "mm_value": -679.96,
+   "net": 63344.59,
+   "avg_share": 0.9775,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2993380
   }
  ],
  "fills": [
@@ -127222,8 +127235,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 64021.22175785448,
- "last_ts": 1796027535.9488668,
+ "reward_total": 64024.54720010238,
+ "last_ts": 1796028241.662321,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -127234,19 +127247,19 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-11-30T08:32:15.948867+00:00",
-  "dt_h": 0.017,
+  "ts": "2026-11-30T08:44:01.662321+00:00",
+  "dt_h": 0.04,
   "markets": [
    {
     "q": "Will Chicago Bears finish the 2026-27 NFL regular ",
-    "mid": 0.39,
+    "mid": 0.435,
     "share": 1.0,
     "earned": 0.0,
     "inv": 20.0
    },
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
-    "mid": 0.481,
+    "mid": 0.482,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -127261,7 +127274,7 @@
    },
    {
     "q": "Will Marine Le Pen hit 42% in any poll before the ",
-    "mid": 0.54,
+    "mid": 0.53,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -127307,16 +127320,16 @@
    },
    {
     "q": "Will Dune: Part Three win Best Sound at the 99th A",
-    "mid": 0.34,
+    "mid": 0.315,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "AMD hit with a BIS export-control penalty by March",
-    "mid": 0.265,
+    "mid": 0.235,
     "share": 1.0,
-    "earned": 0.0003,
+    "earned": 0.0008,
     "inv": 0.0
    },
    {
@@ -127325,9 +127338,9 @@
    },
    {
     "q": "Will Off Campus rank in Google\u2019s Top 5 Most Search",
-    "mid": 0.775,
+    "mid": 0.765,
     "share": 1.0,
-    "earned": 0.001,
+    "earned": 0.0025,
     "inv": 0.0
    },
    {
@@ -127348,7 +127361,7 @@
    },
    {
     "q": "Will Croatia come in 3rd place at Eurovision 2027?",
-    "mid": 0.244,
+    "mid": 0.242,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -127357,235 +127370,223 @@
     "q": "Will Zohran Mamdani say \"Five Borough\" during his ",
     "mid": 0.505,
     "share": 1.0,
-    "earned": 0.0014,
+    "earned": 0.0033,
     "inv": 0.0
    },
    {
     "q": "Will Zohran Mamdani say \"President\" or \"Trump\" dur",
     "mid": 0.505,
     "share": 1.0,
-    "earned": 0.0014,
+    "earned": 0.0033,
     "inv": 0.0
    },
    {
     "q": "Will Zohran Mamdani say \"Afford\" or \"Affordable\" o",
     "mid": 0.54,
     "share": 1.0,
-    "earned": 0.0014,
+    "earned": 0.0033,
     "inv": 0.0
    },
    {
     "q": "Will Trump speak to Ali al-Zaidi by December 31?",
     "mid": 0.35,
     "share": 1.0,
-    "earned": 0.0021,
+    "earned": 0.005,
     "inv": 0.0
    },
    {
     "q": "Will Trump speak to Jensen Huang by December 31?",
-    "mid": 0.705,
+    "mid": 0.715,
     "share": 1.0,
-    "earned": 0.0021,
+    "earned": 0.005,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Bilohirya by January 31",
     "mid": 0.46,
     "share": 1.0,
-    "earned": 0.0024,
+    "earned": 0.0058,
     "inv": 0.0
    },
    {
     "q": "Will Trey McBride be the highest-scoring TE of the",
     "mid": 0.44,
     "share": 1.0,
-    "earned": 0.02,
+    "earned": 0.0479,
     "inv": 0.0
    },
    {
     "q": "Will Diable play for JD Gaming in 2027?",
-    "mid": 0.339,
-    "share": 0.8378,
-    "earned": 0.0075,
+    "mid": 0.3,
+    "share": 1.0,
+    "earned": 0.0215,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Jensen Huang by December 31, ",
-    "mid": 0.395,
+    "mid": 0.4,
     "share": 1.0,
-    "earned": 0.0021,
+    "earned": 0.005,
     "inv": 0.0
    },
    {
     "q": "Will There be 20-24 Knife Kills at PGL Major Singa",
     "mid": 0.265,
     "share": 1.0,
-    "earned": 0.0124,
+    "earned": 0.0298,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Benjamin Netanyahu by Decembe",
-    "mid": 0.18,
+    "mid": 0.205,
     "share": 1.0,
-    "earned": 0.0021,
+    "earned": 0.005,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Sam Altman by December 31, 20",
-    "mid": 0.345,
+    "mid": 0.335,
     "share": 1.0,
-    "earned": 0.0021,
+    "earned": 0.005,
     "inv": 0.0
    },
    {
     "q": "Will Cache be the most banned map at PGL Major Sin",
-    "mid": 0.47,
+    "mid": 0.475,
     "share": 1.0,
-    "earned": 0.0097,
+    "earned": 0.0215,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by January 31, ",
     "mid": 0.44,
     "share": 1.0,
-    "earned": 0.0024,
+    "earned": 0.0058,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by December 31,",
     "mid": 0.405,
     "share": 1.0,
-    "earned": 0.0024,
+    "earned": 0.0058,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Lobkove by March 31, 20",
     "mid": 0.52,
     "share": 1.0,
-    "earned": 0.0024,
+    "earned": 0.0058,
     "inv": 0.0
    },
    {
     "q": "Will Meirav Ben-Ari be the next Israeli Minister o",
-    "mid": 0.221,
+    "mid": 0.257,
     "share": 1.0,
-    "earned": 0.0152,
+    "earned": 0.0298,
     "inv": 0.0
    },
    {
     "q": "Will There be 0-169 HE Grenade Kills at PGL Major ",
-    "mid": 0.685,
+    "mid": 0.665,
     "share": 1.0,
-    "earned": 0.0276,
+    "earned": 0.0678,
     "inv": 0.0
    },
    {
     "q": "Will saadzin have the most AWP kills at PGL Major ",
-    "mid": 0.24,
+    "mid": 0.243,
     "share": 1.0,
-    "earned": 0.0076,
+    "earned": 0.0182,
     "inv": 0.0
    },
    {
     "q": "Will There be 170-189 HE Grenade Kills at PGL Majo",
-    "mid": 0.25,
+    "mid": 0.249,
     "share": 1.0,
-    "earned": 0.0207,
+    "earned": 0.0479,
     "inv": 0.0
    },
    {
     "q": "Will Yoram Cohen be the next Israeli Minister of I",
-    "mid": 0.245,
+    "mid": 0.243,
     "share": 1.0,
-    "earned": 0.0186,
+    "earned": 0.0463,
     "inv": 0.0
    },
    {
     "q": "Will There be 10-14 Knife Kills at PGL Major Singa",
-    "mid": 0.386,
+    "mid": 0.377,
     "share": 1.0,
-    "earned": 0.02,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Trump hug another head of state by March 31, ",
     "mid": 0.51,
     "share": 1.0,
-    "earned": 0.0138,
+    "earned": 0.0331,
     "inv": 0.0
    },
    {
     "q": "Will the 7-day average ship traffic through the Ba",
-    "mid": 0.335,
-    "share": 0.6252,
-    "earned": 0.0022,
+    "mid": 0.33,
+    "share": 0.1456,
+    "earned": 0.0012,
     "inv": 0.0
    },
    {
     "q": "Will the 7-day average ship traffic through the Ba",
-    "mid": 0.305,
-    "share": 0.6131,
-    "earned": 0.002,
+    "mid": 0.265,
+    "share": 1.0,
+    "earned": 0.0661,
     "inv": 0.0
    },
    {
     "q": "Will the 7-day average ship traffic through the Ma",
-    "mid": 0.505,
+    "mid": 0.5,
     "share": 1.0,
-    "earned": 0.0035,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Dust II be the most played map at PGL Major S",
-    "mid": 0.43,
-    "share": 0.2691,
-    "earned": 0.0059,
+    "earned": 0.0661,
     "inv": 0.0
    },
    {
     "q": "Will Mirage be the most played map at PGL Major Si",
-    "mid": 0.4,
+    "mid": 0.39,
     "share": 1.0,
-    "earned": 0.0221,
+    "earned": 0.0513,
     "inv": 0.0
    },
    {
-    "q": "Will the 7-day average ship traffic through the St",
-    "mid": 0.35,
-    "share": 0.1695,
-    "earned": 0.0047,
+    "q": "Will the 7-day average ship traffic through the Su",
+    "mid": 0.575,
+    "share": 1.0,
+    "earned": 0.0661,
     "inv": 0.0
    },
    {
-    "q": "Will ThunderTalk Gaming win LPL 2027 Split 1?",
-    "mid": 0.025,
-    "share": 0.1541,
-    "earned": 0.0,
+    "q": "Will the 7-day average ship traffic through the Su",
+    "mid": 0.56,
+    "share": 1.0,
+    "earned": 0.0661,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the Bank of Russia make no change to the key ",
+    "mid": 0.34,
+    "share": 1.0,
+    "earned": 0.0463,
     "inv": 0.0
    }
   ],
-  "reward_tick": 0.2391,
-  "reward_total": 64021.22,
-  "mm_value": -680.86,
-  "net": 63340.37,
-  "avg_share": 0.9123,
+  "reward_tick": 0.7882,
+  "reward_total": 64024.55,
+  "mm_value": -679.96,
+  "net": 63344.59,
+  "avg_share": 0.9775,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-09T08:15:47.157992+00:00",
-   "swapped": 2,
-   "out": [
-    "Will Call of Duty: Modern Warfare 4 win Best Multi",
-    "Will the highest score achieved by a SpaceXAI Grok"
-   ],
-   "in": [
-    "Will the median home value in NYC be between $458,",
-    "Will the median home value in NYC be less than $44"
-   ]
-  },
   {
    "ts": "2026-11-09T09:16:08.999488+00:00",
    "swapped": 2,
@@ -136555,7 +136556,21 @@
     "Will the 7-day average ship traffic through the St",
     "Will ThunderTalk Gaming win LPL 2027 Split 1?"
    ]
+  },
+  {
+   "ts": "2026-11-30T08:35:15.970407+00:00",
+   "swapped": 3,
+   "out": [
+    "Will ThunderTalk Gaming win LPL 2027 Split 1?",
+    "Will the 7-day average ship traffic through the St",
+    "Will Dust II be the most played map at PGL Major S"
+   ],
+   "in": [
+    "Will the 7-day average ship traffic through the Su",
+    "Will the 7-day average ship traffic through the Su",
+    "Will the Bank of Russia make no change to the key "
+   ]
   }
  ],
- "reviewed_at": 1796024091.521684
+ "reviewed_at": 1796027715.970407
 }

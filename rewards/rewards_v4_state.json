@@ -724,21 +724,6 @@
    "rate0": 20.0
   },
   {
-   "cond": "0xbcbc5c1aa0ad5c8c41c4e899e82090e7e80c31689eeae920949f7cdc7e50415f",
-   "question": "Will the Belgian government fall by June 30, 2027?",
-   "yes": "4572225617237058462085401350172399980010129320920409652373933717716356602954",
-   "no": "93851913605412392144207423367184778912344249051434889983727516727551083522238",
-   "rate": 100.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 100.0,
-   "end": "2027-07-01T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 100.0
-  },
-  {
    "cond": "0xe3f57fc21fa08a928bde14f6ac6d40260bd4422636913231b2340a58adb0482b",
    "question": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 40+ by January 31?",
    "yes": "69030262324907331749749143244253351750860702258275785348219544828942837058952",
@@ -748,21 +733,6 @@
    "min_size": 20.0,
    "d": 0.0325,
    "collateral": 18.7,
-   "est_reward_day": 40.0,
-   "end": "2027-02-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 40.0
-  },
-  {
-   "cond": "0x5a14673c9b5ad4020541a6d427e6dcad0d8a050b55dfa130c19481f8cfad494b",
-   "question": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 34+ by January 31?",
-   "yes": "25033326478514574858467996642187799443235323545743123435514186214520698497320",
-   "no": "36486390152764070583892576614437660723196689968804240284790184876587771719111",
-   "rate": 5.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
    "est_reward_day": 40.0,
    "end": "2027-02-01T04:59:00Z",
    "share0": 1.0,
@@ -784,19 +754,49 @@
    "rate0": 36.0
   },
   {
-   "cond": "0xcdaa0a113fd97c4ca4b05d7d388970bb7888be88056b8ebc05020375f730be4a",
-   "question": "Will at least 10 ships transit the Strait of Hormuz on any day by December 31, 2026?",
-   "yes": "79644709893941788425475285596348634935778880491421121670344723382247245085529",
-   "no": "112993796204278459071598906810191095627053760143172628006664204845414436040950",
-   "rate": 5.0,
+   "cond": "0x6808b35d1beddee1d37cf5999929a8c7866ac70a811c5dfba4d37e2f870361bf",
+   "question": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait be 30+ on December 31?",
+   "yes": "85816629718025268428147794699438805487669719350293802623119544134335689861592",
+   "no": "97383395474684843548547262815829371700410525229054392975544932925792674875730",
+   "rate": 40.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
-   "collateral": 18.7,
-   "est_reward_day": 33.63184079601992,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 40.0,
    "end": "2027-01-01T04:59:00Z",
-   "share0": 0.840796019900498,
+   "share0": 1.0,
    "rate0": 40.0
+  },
+  {
+   "cond": "0x8c91d20f1e8fefcec50e045f572084e7a825f402fd87895b9288dc2e2a24cd6a",
+   "question": "Will the 7-day average ship traffic through the Suez Canal be 44+ on December 31?",
+   "yes": "51526892375486428252030790423644296016730811767310528720502776182503180304585",
+   "no": "13684392025570395823187460567756406323986645463852339194617115591095981483581",
+   "rate": 40.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 40.0,
+   "end": "2027-01-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 40.0
+  },
+  {
+   "cond": "0x32b2b3fc44252bd852bd18966ab5d2f73b3b6d136d09f11eaf95e73b508cdd51",
+   "question": "Will JD Gaming win the LPL 2027 season?",
+   "yes": "63594935422410807043089049274584993769750075742644590260854808169737231136878",
+   "no": "47341952339902174127404309301569232211398231547902122100665690978792202751783",
+   "rate": 27.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.099999999999998,
+   "est_reward_day": 27.0,
+   "end": "2028-01-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 27.0
   }
  ],
  "positions": {
@@ -2072,7 +2072,7 @@
   "0x7a9a68c97682b82da841fa413f4764e86024c49e2c58a01b34cb5d3c5b9b2624": {
    "inv": 20.0,
    "cash": -8.85,
-   "mid": 0.445,
+   "mid": 0.47,
    "share": 1.0,
    "reward": 87.751647885782,
    "fills": 1,
@@ -4522,7 +4522,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4835,
+   "mid": 0.482,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -12377,9 +12377,9 @@
   "0xab2ae047829911a120eba46dcfd7abbcdad3628717de5ad4033e2117834053cf": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.43500000000000005,
+   "mid": 0.405,
    "share": 1.0,
-   "reward": 68.62411189264627,
+   "reward": 68.77417523286314,
    "fills": 0,
    "q": "Will Trey McBride be the highest-scoring TE of the 2026-27 NFL season?"
   },
@@ -14672,9 +14672,9 @@
   "0x16da0ef6c2f804b49bdf6985d281d5f92551c0d2b5a465b2733f7e885d08ad99": {
    "inv": 0.0,
    "cash": -7.07,
-   "mid": 0.277,
-   "share": 0.837815473727763,
-   "reward": 247.73168684067133,
+   "mid": 0.2415,
+   "share": 1.0,
+   "reward": 247.79891540206714,
    "fills": 1,
    "q": "Will Diable play for JD Gaming in 2027?",
    "closed_at": 0.024
@@ -18039,7 +18039,7 @@
   "0xe43ebfb9c7af7e7560cf67dffd4431864a59f9876e0bc057bddb846bdb612d68": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.2015,
+   "mid": 0.1995,
    "share": 1.0,
    "reward": 76.87070843404608,
    "fills": 0,
@@ -20433,8 +20433,8 @@
   "0x6808b35d1beddee1d37cf5999929a8c7866ac70a811c5dfba4d37e2f870361bf": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.16999999999999998,
-   "share": null,
+   "mid": 0.23500000000000001,
+   "share": 1.0,
    "reward": 39.01714520670458,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait be 30+ on D"
@@ -20730,8 +20730,8 @@
   "0x8c91d20f1e8fefcec50e045f572084e7a825f402fd87895b9288dc2e2a24cd6a": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.405,
-   "share": null,
+   "mid": 0.495,
+   "share": 1.0,
    "reward": 117.3201896652277,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Suez Canal be 44+ on December 31"
@@ -22388,7 +22388,7 @@
    "cash": 0.0,
    "mid": 0.4795,
    "share": 1.0,
-   "reward": 52.909228434829224,
+   "reward": 53.07838587535915,
    "fills": 0,
    "q": "Will Diable play for Bilibili Gaming in 2027?"
   },
@@ -23232,9 +23232,9 @@
   "0x0245582780dfd9375857cd5a40ee33b2747ec7539c7a42a6574acc80157aa4d6": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.245,
+   "mid": 0.27,
    "share": 1.0,
-   "reward": 49.88022116294059,
+   "reward": 49.883398261139206,
    "fills": 0,
    "q": "AMD hit with a BIS export-control penalty by March 31, 2027?"
   },
@@ -24044,7 +24044,7 @@
    "cash": 0.0,
    "mid": 0.765,
    "share": 1.0,
-   "reward": 30.45550746348355,
+   "reward": 30.466079803516678,
    "fills": 0,
    "q": "Will Off Campus rank in Google\u2019s Top 5 Most Searched TV Shows of 2026?"
   },
@@ -24312,7 +24312,7 @@
   "0x10607f24543541a30a9f857fc854a93251638d08652c80bf94b201e626e4a5ff": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.246,
+   "mid": 0.243,
    "share": 1.0,
    "reward": 2.2525113925117033,
    "fills": 0,
@@ -24969,9 +24969,9 @@
   "0xe3f57fc21fa08a928bde14f6ac6d40260bd4422636913231b2340a58adb0482b": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.33,
-   "share": 0.8407960199004975,
-   "reward": 89.15544801918284,
+   "mid": 0.295,
+   "share": 1.0,
+   "reward": 89.41569967503686,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 40+ b"
   },
@@ -25015,8 +25015,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.245,
-   "share": 0.2604006163328206,
-   "reward": 26.21017742123961,
+   "share": null,
+   "reward": 26.220514471111542,
    "fills": 0,
    "q": "Will at least 10 ships transit the Strait of Hormuz on any day by December 31, 2"
   },
@@ -25158,9 +25158,9 @@
   "0x5a14673c9b5ad4020541a6d427e6dcad0d8a050b55dfa130c19481f8cfad494b": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.475,
-   "share": 0.03903153748228571,
-   "reward": 16.502831733131938,
+   "mid": 0.43,
+   "share": null,
+   "reward": 16.50376693652058,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 34+ b"
   },
@@ -25286,7 +25286,7 @@
    "cash": 0.0,
    "mid": 0.505,
    "share": 1.0,
-   "reward": 25.277897527603105,
+   "reward": 25.2919939809806,
    "fills": 0,
    "q": "Will Zohran Mamdani say \"President\" or \"Trump\" during his next livestream?"
   },
@@ -25304,7 +25304,7 @@
    "cash": 0.0,
    "mid": 0.505,
    "share": 1.0,
-   "reward": 25.65601946927413,
+   "reward": 25.670115922651625,
    "fills": 0,
    "q": "Will Zohran Mamdani say \"Five Borough\" during his next livestream?"
   },
@@ -25331,7 +25331,7 @@
    "cash": 0.0,
    "mid": 0.5599999999999999,
    "share": 1.0,
-   "reward": 22.13939611009608,
+   "reward": 22.153492563473574,
    "fills": 0,
    "q": "Will Zohran Mamdani say \"Afford\" or \"Affordable\" or \"Affordability\" during his n"
   },
@@ -25637,7 +25637,7 @@
    "cash": 0.0,
    "mid": 0.315,
    "share": 1.0,
-   "reward": 18.314744350893708,
+   "reward": 18.335889030959947,
    "fills": 0,
    "q": "Will Trump speak to Ali al-Zaidi by December 31?"
   },
@@ -25655,7 +25655,7 @@
    "cash": 0.0,
    "mid": 0.6950000000000001,
    "share": 1.0,
-   "reward": 18.249878802120218,
+   "reward": 18.271023482186457,
    "fills": 0,
    "q": "Will Trump speak to Jensen Huang by December 31?"
   },
@@ -25664,7 +25664,7 @@
    "cash": 0.0,
    "mid": 0.17,
    "share": 1.0,
-   "reward": 18.710310927608433,
+   "reward": 18.85127546138337,
    "fills": 0,
    "q": "Will s1mple retire from professional Counter-Strike in 2026?"
   },
@@ -25691,7 +25691,7 @@
    "cash": 0.0,
    "mid": 0.4565,
    "share": 1.0,
-   "reward": 38.1187991298515,
+   "reward": 38.44301755753387,
    "fills": 0,
    "q": "Will There be 170-189 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -25934,7 +25934,7 @@
    "cash": 0.0,
    "mid": 0.45999999999999996,
    "share": 1.0,
-   "reward": 14.755210840001137,
+   "reward": 14.779879633411753,
    "fills": 0,
    "q": "Will Russia capture all of Bilohirya by January 31, 2027?"
   },
@@ -26013,9 +26013,9 @@
   "0xacbf0646e778be3fc5fa682fffcb6bdacb1f6a4527274dd6b90bfa675f55f103": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.395,
+   "mid": 0.4,
    "share": 1.0,
-   "reward": 7.57716661805632,
+   "reward": 7.598311298122561,
    "fills": 0,
    "q": "Will Trump meet with Jensen Huang by December 31, 2026?"
   },
@@ -26024,7 +26024,7 @@
    "cash": 0.0,
    "mid": 0.185,
    "share": 1.0,
-   "reward": 35.95500142314261,
+   "reward": 36.01843546334135,
    "fills": 0,
    "q": "Will There be 20-24 Knife Kills at PGL Major Singapore 2026?"
   },
@@ -26049,9 +26049,9 @@
   "0xaecdb06a7b14922aad322f453704725a4da4a2d97050f5c0831cf723f9a3945f": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.315,
+   "mid": 0.32,
    "share": 1.0,
-   "reward": 5.9200234720414535,
+   "reward": 5.941168152107695,
    "fills": 0,
    "q": "Will Trump meet with Sam Altman by December 31, 2026?"
   },
@@ -26112,9 +26112,9 @@
   "0x6b273b02dab18d1cce889e7ed88e3032c5828ee3e1675c6a1e14f3437446dea1": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.475,
+   "mid": 0.485,
    "share": 1.0,
-   "reward": 17.87550786569992,
+   "reward": 17.96446255798419,
    "fills": 0,
    "q": "Will Cache be the most banned map at PGL Major Singapore 2026?"
   },
@@ -26159,7 +26159,7 @@
    "cash": 0.0,
    "mid": 0.435,
    "share": 1.0,
-   "reward": 9.349377130791538,
+   "reward": 9.374045924202154,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by January 31, 2027?"
   },
@@ -26168,7 +26168,7 @@
    "cash": 0.0,
    "mid": 0.39499999999999996,
    "share": 1.0,
-   "reward": 9.301710476964981,
+   "reward": 9.326379270375597,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by December 31, 2026?"
   },
@@ -26177,7 +26177,7 @@
    "cash": 0.0,
    "mid": 0.515,
    "share": 1.0,
-   "reward": 9.335392345804024,
+   "reward": 9.36006113921464,
    "fills": 0,
    "q": "Will Russia capture all of Lobkove by March 31, 2027?"
   },
@@ -26193,9 +26193,9 @@
   "0x46d696224e2173dfaa0a339b56e92fa89d7d9acd61e923fe9bbadb904edc7718": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.1165,
+   "mid": 0.122,
    "share": 1.0,
-   "reward": 17.52161359324084,
+   "reward": 17.74029147392482,
    "fills": 0,
    "q": "Will Meirav Ben-Ari be the next Israeli Minister of Interior?"
   },
@@ -26213,7 +26213,7 @@
    "cash": 0.0,
    "mid": 0.265,
    "share": 1.0,
-   "reward": 22.83133216654357,
+   "reward": 23.000489607073497,
    "fills": 0,
    "q": "Will There be 0-169 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -26240,7 +26240,7 @@
    "cash": 0.0,
    "mid": 0.23399999999999999,
    "share": 1.0,
-   "reward": 9.078199638856782,
+   "reward": 9.169826585810492,
    "fills": 0,
    "q": "Will saadzin have the most AWP kills at PGL Major Singapore 2026?"
   },
@@ -26292,9 +26292,9 @@
   "0x706769727eb9d4e2d734800358ad9821ba78d27eb8c2734279e7cb35de21b49a": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4515,
+   "mid": 0.45,
    "share": 1.0,
-   "reward": 7.339001527254786,
+   "reward": 7.515207194473462,
    "fills": 0,
    "q": "Will There be 10-14 Knife Kills at PGL Major Singapore 2026?"
   },
@@ -26310,9 +26310,9 @@
   "0xbd9c80ff0bb43756d1366295d7582a5843a1309c15f719221726f35ad926ec26": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.615,
-   "share": 0.8407960199004958,
-   "reward": 6.461444296093025,
+   "mid": 0.535,
+   "share": 1.0,
+   "reward": 6.560400095861576,
    "fills": 0,
    "q": "Will Trump hug another head of state by March 31, 2027?"
   },
@@ -26339,7 +26339,7 @@
    "cash": 0.0,
    "mid": 0.35000000000000003,
    "share": 1.0,
-   "reward": 2.3788710942974793,
+   "reward": 2.5198356280724195,
    "fills": 0,
    "q": "Will any Uranium Enrichment % Cap (1+ Year) be in a US-Iran deal before 2028?"
   },
@@ -26348,16 +26348,16 @@
    "cash": 0.0,
    "mid": 0.385,
    "share": 1.0,
-   "reward": 2.3788710942974793,
+   "reward": 2.5198356280724195,
    "fills": 0,
    "q": "Will Dilution of Iranian Uranium be in a US-Iran deal before 2028?"
   },
   "0x5db399b97a080936ffc3434fb23041a61ed3e17f14ec53108e2bc9f45310e915": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.27,
+   "mid": 0.32,
    "share": 1.0,
-   "reward": 1.9689640817818812,
+   "reward": 2.107850526604386,
    "fills": 0,
    "q": "Will karrigan retire after the PGL Major Singapore 2026?"
   },
@@ -26382,11 +26382,20 @@
   "0xbcbc5c1aa0ad5c8c41c4e899e82090e7e80c31689eeae920949f7cdc7e50415f": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.405,
-   "share": 0.15450722252696972,
-   "reward": 1.7839804580671315,
+   "mid": 0.4,
+   "share": null,
+   "reward": 1.8172705445916006,
    "fills": 0,
    "q": "Will the Belgian government fall by June 30, 2027?"
+  },
+  "0x32b2b3fc44252bd852bd18966ab5d2f73b3b6d136d09f11eaf95e73b508cdd51": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.27999999999999997,
+   "share": 1.0,
+   "reward": 0.0,
+   "fills": 0,
+   "q": "Will JD Gaming win the LPL 2027 season?"
   }
  },
  "history": [
@@ -121629,17 +121638,30 @@
    "w": 2993401
   },
   {
-   "ts": "2026-11-30T12:27:25.514677+00:00",
-   "dt_h": 0.127,
-   "reward_tick": 2.0616,
-   "reward_total": 64080.96,
+   "ts": "2026-11-30T12:29:34.551267+00:00",
+   "dt_h": 0.163,
+   "reward_tick": 2.6063,
+   "reward_total": 64081.51,
    "mm_value": -679.76,
-   "net": 63401.21,
-   "avg_share": 0.9204,
+   "net": 63401.75,
+   "avg_share": 0.9169,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2993402
+  },
+  {
+   "ts": "2026-11-30T12:37:34.481463+00:00",
+   "dt_h": 0.136,
+   "reward_tick": 2.1789,
+   "reward_total": 64083.68,
+   "mm_value": -679.26,
+   "net": 63404.43,
+   "avg_share": 1.0,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2993403
   }
  ],
  "fills": [
@@ -127575,8 +127597,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 64080.96100733776,
- "last_ts": 1796041645.5146773,
+ "reward_total": 64083.684574309285,
+ "last_ts": 1796042254.4814632,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -127587,19 +127609,19 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-11-30T12:27:25.514677+00:00",
-  "dt_h": 0.042,
+  "ts": "2026-11-30T12:37:34.481463+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Chicago Bears finish the 2026-27 NFL regular ",
-    "mid": 0.445,
+    "mid": 0.47,
     "share": 1.0,
     "earned": 0.0,
     "inv": 20.0
    },
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
-    "mid": 0.483,
+    "mid": 0.482,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -127621,7 +127643,7 @@
    },
    {
     "q": "Will Rui Costa be the next Brazilian Minister of D",
-    "mid": 0.202,
+    "mid": 0.2,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -127667,9 +127689,9 @@
    },
    {
     "q": "AMD hit with a BIS export-control penalty by March",
-    "mid": 0.245,
+    "mid": 0.27,
     "share": 1.0,
-    "earned": 0.0009,
+    "earned": 0.0003,
     "inv": 0.0
    },
    {
@@ -127680,7 +127702,7 @@
     "q": "Will Off Campus rank in Google\u2019s Top 5 Most Search",
     "mid": 0.765,
     "share": 1.0,
-    "earned": 0.0026,
+    "earned": 0.001,
     "inv": 0.0
    },
    {
@@ -127701,7 +127723,7 @@
    },
    {
     "q": "Will Croatia come in 3rd place at Eurovision 2027?",
-    "mid": 0.246,
+    "mid": 0.243,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -127710,229 +127732,223 @@
     "q": "Will Zohran Mamdani say \"Five Borough\" during his ",
     "mid": 0.505,
     "share": 1.0,
-    "earned": 0.0035,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Zohran Mamdani say \"President\" or \"Trump\" dur",
     "mid": 0.505,
     "share": 1.0,
-    "earned": 0.0035,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Zohran Mamdani say \"Afford\" or \"Affordable\" o",
     "mid": 0.56,
     "share": 1.0,
-    "earned": 0.0035,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Trump speak to Ali al-Zaidi by December 31?",
     "mid": 0.315,
     "share": 1.0,
-    "earned": 0.0053,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Trump speak to Jensen Huang by December 31?",
     "mid": 0.695,
     "share": 1.0,
-    "earned": 0.0053,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Bilohirya by January 31",
     "mid": 0.46,
     "share": 1.0,
-    "earned": 0.0062,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Trey McBride be the highest-scoring TE of the",
-    "mid": 0.435,
+    "mid": 0.405,
     "share": 1.0,
-    "earned": 0.0475,
+    "earned": 0.0187,
     "inv": 0.0
    },
    {
     "q": "Will Diable play for JD Gaming in 2027?",
-    "mid": 0.277,
-    "share": 0.8378,
-    "earned": 0.0,
+    "mid": 0.241,
+    "share": 1.0,
+    "earned": 0.0076,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Jensen Huang by December 31, ",
-    "mid": 0.395,
+    "mid": 0.4,
     "share": 1.0,
-    "earned": 0.0053,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will There be 20-24 Knife Kills at PGL Major Singa",
     "mid": 0.185,
     "share": 1.0,
-    "earned": 0.0158,
+    "earned": 0.0062,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Sam Altman by December 31, 20",
-    "mid": 0.315,
+    "mid": 0.32,
     "share": 1.0,
-    "earned": 0.0053,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Cache be the most banned map at PGL Major Sin",
-    "mid": 0.475,
+    "mid": 0.485,
     "share": 1.0,
-    "earned": 0.0247,
+    "earned": 0.0097,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by January 31, ",
     "mid": 0.435,
     "share": 1.0,
-    "earned": 0.0062,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by December 31,",
     "mid": 0.395,
     "share": 1.0,
-    "earned": 0.0062,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Lobkove by March 31, 20",
     "mid": 0.515,
     "share": 1.0,
-    "earned": 0.0062,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Meirav Ben-Ari be the next Israeli Minister o",
-    "mid": 0.117,
+    "mid": 0.122,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0243,
     "inv": 0.0
    },
    {
     "q": "Will saadzin have the most AWP kills at PGL Major ",
     "mid": 0.234,
     "share": 1.0,
-    "earned": 0.0229,
+    "earned": 0.009,
     "inv": 0.0
    },
    {
     "q": "Will There be 170-189 HE Grenade Kills at PGL Majo",
     "mid": 0.457,
     "share": 1.0,
-    "earned": 0.081,
+    "earned": 0.0319,
     "inv": 0.0
    },
    {
     "q": "Will There be 10-14 Knife Kills at PGL Major Singa",
-    "mid": 0.452,
+    "mid": 0.45,
     "share": 1.0,
-    "earned": 0.044,
+    "earned": 0.0173,
     "inv": 0.0
    },
    {
     "q": "Will Trump hug another head of state by March 31, ",
-    "mid": 0.615,
-    "share": 0.8408,
-    "earned": 0.0,
+    "mid": 0.535,
+    "share": 1.0,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will Diable play for Bilibili Gaming in 2027?",
     "mid": 0.479,
     "share": 1.0,
-    "earned": 0.0423,
+    "earned": 0.0166,
     "inv": 0.0
    },
    {
     "q": "Will any Uranium Enrichment % Cap (1+ Year) be in ",
     "mid": 0.35,
     "share": 1.0,
-    "earned": 0.0352,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will Dilution of Iranian Uranium be in a US-Iran d",
     "mid": 0.385,
     "share": 1.0,
-    "earned": 0.0352,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will s1mple retire from professional Counter-Strik",
     "mid": 0.17,
     "share": 1.0,
-    "earned": 0.0352,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will karrigan retire after the PGL Major Singapore",
-    "mid": 0.27,
+    "mid": 0.32,
     "share": 1.0,
-    "earned": 0.0352,
-    "inv": 0.0
-   },
-   {
-    "q": "Will the Belgian government fall by June 30, 2027?",
-    "mid": 0.405,
-    "share": 0.1545,
-    "earned": 0.0272,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will the 7-day average ship traffic through the Ba",
-    "mid": 0.33,
-    "share": 0.8408,
-    "earned": 0.0,
-    "inv": 0.0
-   },
-   {
-    "q": "Will the 7-day average ship traffic through the Ba",
-    "mid": 0.475,
-    "share": 0.039,
-    "earned": 0.0003,
+    "mid": 0.295,
+    "share": 1.0,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will There be 0-169 HE Grenade Kills at PGL Major ",
     "mid": 0.265,
     "share": 1.0,
-    "earned": 0.0423,
+    "earned": 0.0166,
     "inv": 0.0
    },
    {
-    "q": "Will at least 10 ships transit the Strait of Hormu",
-    "mid": 0.245,
-    "share": 0.2604,
-    "earned": 0.0023,
+    "q": "Will the 7-day average ship traffic through the Ba",
+    "mid": 0.235,
+    "share": 1.0,
+    "earned": 0.0,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the 7-day average ship traffic through the Su",
+    "mid": 0.495,
+    "share": 1.0,
+    "earned": 0.0,
+    "inv": 0.0
+   },
+   {
+    "q": "Will JD Gaming win the LPL 2027 season?",
+    "mid": 0.28,
+    "share": 1.0,
+    "earned": 0.0,
     "inv": 0.0
    }
   ],
-  "reward_tick": 0.551,
-  "reward_total": 64080.96,
-  "mm_value": -679.76,
-  "net": 63401.21,
-  "avg_share": 0.9204,
+  "reward_tick": 0.2785,
+  "reward_total": 64083.68,
+  "mm_value": -679.26,
+  "net": 63404.43,
+  "avg_share": 1.0,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-09T12:18:05.379948+00:00",
-   "swapped": 0,
-   "out": [],
-   "in": []
-  },
   {
    "ts": "2026-11-09T13:18:07.554322+00:00",
    "swapped": 2,
@@ -136922,7 +136938,21 @@
     "Will There be 0-169 HE Grenade Kills at PGL Major ",
     "Will at least 10 ships transit the Strait of Hormu"
    ]
+  },
+  {
+   "ts": "2026-11-30T12:37:34.481463+00:00",
+   "swapped": 3,
+   "out": [
+    "Will the 7-day average ship traffic through the Ba",
+    "Will the Belgian government fall by June 30, 2027?",
+    "Will at least 10 ships transit the Strait of Hormu"
+   ],
+   "in": [
+    "Will the 7-day average ship traffic through the Ba",
+    "Will the 7-day average ship traffic through the Su",
+    "Will JD Gaming win the LPL 2027 season?"
+   ]
   }
  ],
- "reviewed_at": 1796038610.696468
+ "reviewed_at": 1796042254.4814632
 }

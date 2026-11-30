@@ -709,21 +709,6 @@
    "rate0": 27.0
   },
   {
-   "cond": "0x24fa46f0c0717ad9cde115c6ff4aa592cd5b24ee26b05cc3ac2f9c27a88d3272",
-   "question": "Will Bilibili Gaming win LPL 2027 Split 1?",
-   "yes": "53605372625293742052332691742744643153100018182993477437657964348720818145209",
-   "no": "17396428717860873760858692570176334259884073553639543972038780188016449987294",
-   "rate": 46.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 54.0,
-   "end": "2027-04-08T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 54.0
-  },
-  {
    "cond": "0x5c5b2f0e777ee92122c819ac96c16f38c4c94c843ab8de31f95be88d324ff7c9",
    "question": "Will RSA-2048 be factored by December 31, 2028?",
    "yes": "95916585603067835523623786992185684644261109595098803694342901511962853831368",
@@ -737,36 +722,6 @@
    "end": "2029-01-01T04:59:00Z",
    "share0": 1.0,
    "rate0": 200.0
-  },
-  {
-   "cond": "0x7502bc2b4f9e3acf321a4a9f4e49b4b5bc16eb50806b5d5547b46fc0e81995a1",
-   "question": "Will the median home value in Miami be between $851,000 and $870,000 on December 31?",
-   "yes": "10586749311300173330573458225122570475048456321366063677447919520045672094597",
-   "no": "58245321437983411448484161977272186821888458012120716560086572653740903784278",
-   "rate": 69.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.099999999999998,
-   "est_reward_day": 82.0,
-   "end": "2027-01-11T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 82.0
-  },
-  {
-   "cond": "0x848ddece36493bd0aabcaee1deb48b75b37cf59bbbe18b77da7537872bca50f3",
-   "question": "Will at least 8 ships transit the Strait of Hormuz on any day by December 31, 2026?",
-   "yes": "110261495115322801212106235850042682546821231871480096887625219252213247191075",
-   "no": "13227324275943792950620045206759875926862832450650092632740549853992757112957",
-   "rate": 40.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 40.0,
-   "end": "2027-01-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 40.0
   },
   {
    "cond": "0x6cf827720a643edb6480aa0ab04d0010f4e75fdf3a18bfe0be629649a0cba714",
@@ -797,6 +752,51 @@
    "end": "2027-01-13T04:59:00Z",
    "share0": 1.0,
    "rate0": 34.0
+  },
+  {
+   "cond": "0xd5734dd2e09b67f3193f5c2d642f40a459a7923d979ed8dd9d50b5aa79e5437c",
+   "question": "Will the median home value in the US be between $403,000 and $407,000 on December 31?",
+   "yes": "99507712795652164179050193447669039181881719656945884181977166199531438030224",
+   "no": "58442307756839191199378229988220899897985293114785450542144170199125058321635",
+   "rate": 115.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.099999999999998,
+   "est_reward_day": 115.0,
+   "end": "2027-01-11T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 115.0
+  },
+  {
+   "cond": "0xb4bd0440399a198b700190832d6083de7c21b43868cd2915ecac3266786ff412",
+   "question": "Will the median home value in the US be less than $403,000 on December 31?",
+   "yes": "74871819720031070490081631699298401493606107010380697452744685113810767954407",
+   "no": "83655952924456408598406475855758990740676026561682320385483009896736902824544",
+   "rate": 61.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.1,
+   "est_reward_day": 61.0,
+   "end": "2027-01-11T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 61.0
+  },
+  {
+   "cond": "0x2c37524d0f90b629f17e2c6219f646703e2151452f1a7973e8e03932e9a14a7c",
+   "question": "Will the Bank of Korea make no change to the base rate at the April meeting?",
+   "yes": "32134332983060679787353472881583707695580193386200393167666731336861777326407",
+   "no": "1347304826805013363995220510749144382079628648993584548413489920709963863036",
+   "rate": 57.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.1,
+   "est_reward_day": 57.0,
+   "end": "2027-04-09T23:59:00Z",
+   "share0": 1.0,
+   "rate0": 57.0
   }
  ],
  "positions": {
@@ -905,9 +905,9 @@
   "0xd5734dd2e09b67f3193f5c2d642f40a459a7923d979ed8dd9d50b5aa79e5437c": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.385,
-   "share": null,
-   "reward": 21.185686883211574,
+   "mid": 0.48,
+   "share": 1.0,
+   "reward": 21.931662570828525,
    "fills": 0,
    "q": "Will the median home value in the US be between $403,000 and $407,000 on Decembe"
   },
@@ -1212,9 +1212,9 @@
   "0xb4bd0440399a198b700190832d6083de7c21b43868cd2915ecac3266786ff412": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.35250000000000004,
-   "share": null,
-   "reward": 4.808724363794782,
+   "mid": 0.312,
+   "share": 0.8312125441260968,
+   "reward": 5.1375262692035015,
    "fills": 0,
    "q": "Will the median home value in the US be less than $403,000 on December 31?"
   },
@@ -2072,7 +2072,7 @@
   "0x7a9a68c97682b82da841fa413f4764e86024c49e2c58a01b34cb5d3c5b9b2624": {
    "inv": 20.0,
    "cash": -8.85,
-   "mid": 0.45,
+   "mid": 0.455,
    "share": 1.0,
    "reward": 87.751647885782,
    "fills": 1,
@@ -4522,7 +4522,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.485,
+   "mid": 0.479,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -12023,9 +12023,9 @@
   "0x6cf827720a643edb6480aa0ab04d0010f4e75fdf3a18bfe0be629649a0cba714": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.6000000000000001,
-   "share": 0.8182962652119209,
-   "reward": 903.8299763624019,
+   "mid": 0.5900000000000001,
+   "share": 0.3415935642963995,
+   "reward": 903.9717919671425,
    "fills": 0,
    "q": "Will the Ornn H200 Index hit $8.00 (HIGH) by December 31, 2026?"
   },
@@ -12379,7 +12379,7 @@
    "cash": 0.0,
    "mid": 0.395,
    "share": 1.0,
-   "reward": 72.71061363240264,
+   "reward": 72.87605601281109,
    "fills": 0,
    "q": "Will Trey McBride be the highest-scoring TE of the 2026-27 NFL season?"
   },
@@ -18039,7 +18039,7 @@
   "0xe43ebfb9c7af7e7560cf67dffd4431864a59f9876e0bc057bddb846bdb612d68": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.1945,
+   "mid": 0.191,
    "share": 1.0,
    "reward": 76.87070843404608,
    "fills": 0,
@@ -20559,9 +20559,9 @@
   "0x2c37524d0f90b629f17e2c6219f646703e2151452f1a7973e8e03932e9a14a7c": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.39,
-   "share": null,
-   "reward": 15.454869775429165,
+   "mid": 0.47,
+   "share": 0.6279069767441859,
+   "reward": 15.787567688863541,
    "fills": 0,
    "q": "Will the Bank of Korea make no change to the base rate at the April meeting?"
   },
@@ -23234,7 +23234,7 @@
    "cash": 0.0,
    "mid": 0.22499999999999998,
    "share": 1.0,
-   "reward": 49.96620529307254,
+   "reward": 49.96985383165235,
    "fills": 0,
    "q": "AMD hit with a BIS export-control penalty by March 31, 2027?"
   },
@@ -24044,7 +24044,7 @@
    "cash": 0.0,
    "mid": 0.765,
    "share": 1.0,
-   "reward": 30.719721459152193,
+   "reward": 30.730667074891652,
    "fills": 0,
    "q": "Will Off Campus rank in Google\u2019s Top 5 Most Searched TV Shows of 2026?"
   },
@@ -24312,7 +24312,7 @@
   "0x10607f24543541a30a9f857fc854a93251638d08652c80bf94b201e626e4a5ff": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.246,
+   "mid": 0.244,
    "share": 1.0,
    "reward": 2.2525113925117033,
    "fills": 0,
@@ -25286,7 +25286,7 @@
    "cash": 0.0,
    "mid": 0.505,
    "share": 1.0,
-   "reward": 25.630182855161255,
+   "reward": 25.644777009480535,
    "fills": 0,
    "q": "Will Zohran Mamdani say \"President\" or \"Trump\" during his next livestream?"
   },
@@ -25304,7 +25304,7 @@
    "cash": 0.0,
    "mid": 0.505,
    "share": 1.0,
-   "reward": 26.00830479683228,
+   "reward": 26.02289895115156,
    "fills": 0,
    "q": "Will Zohran Mamdani say \"Five Borough\" during his next livestream?"
   },
@@ -25331,7 +25331,7 @@
    "cash": 0.0,
    "mid": 0.5599999999999999,
    "share": 1.0,
-   "reward": 22.49168143765423,
+   "reward": 22.50627559197351,
    "fills": 0,
    "q": "Will Zohran Mamdani say \"Afford\" or \"Affordable\" or \"Affordability\" during his n"
   },
@@ -25502,7 +25502,7 @@
    "cash": 0.0,
    "mid": 0.375,
    "share": 1.0,
-   "reward": 16.209598926009946,
+   "reward": 16.435808317958752,
    "fills": 0,
    "q": "Will Dust II be the most played map at PGL Major Singapore 2026?"
   },
@@ -25591,8 +25591,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.53,
-   "share": 0.15040047463660672,
-   "reward": 7.164141460208879,
+   "share": null,
+   "reward": 7.164809439920736,
    "fills": 0,
    "q": "Will at least 8 ships transit the Strait of Hormuz on any day by December 31, 20"
   },
@@ -25635,9 +25635,9 @@
   "0xfcdd75f1b3e0c646d044096058096016b0d43ed9aad31dff3b8373c1b35c6a40": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.33,
+   "mid": 0.325,
    "share": 1.0,
-   "reward": 18.84317234223097,
+   "reward": 18.865063573709886,
    "fills": 0,
    "q": "Will Trump speak to Ali al-Zaidi by December 31?"
   },
@@ -25653,9 +25653,9 @@
   "0xf1fdd4cc9408c089de7e537e405e09c8835e38afdc36b9e4c3e5337985212ffa": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.685,
+   "mid": 0.675,
    "share": 1.0,
-   "reward": 18.77830679345748,
+   "reward": 18.800198024936396,
    "fills": 0,
    "q": "Will Trump speak to Jensen Huang by December 31?"
   },
@@ -25664,7 +25664,7 @@
    "cash": 0.0,
    "mid": 0.155,
    "share": 1.0,
-   "reward": 22.233164203190043,
+   "reward": 22.37910574638282,
    "fills": 0,
    "q": "Will s1mple retire from professional Counter-Strike in 2026?"
   },
@@ -25689,9 +25689,9 @@
   "0x0622c788262989bf3403c60ee4b4e31357092db5de2e28148a6d93de1ef32ffa": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.423,
+   "mid": 0.416,
    "share": 1.0,
-   "reward": 45.07600523529514,
+   "reward": 45.3314029358825,
    "fills": 0,
    "q": "Will There be 170-189 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -25934,7 +25934,7 @@
    "cash": 0.0,
    "mid": 0.45499999999999996,
    "share": 1.0,
-   "reward": 15.37171016322793,
+   "reward": 15.397249933286664,
    "fills": 0,
    "q": "Will Russia capture all of Bilohirya by January 31, 2027?"
   },
@@ -25969,8 +25969,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.292,
-   "share": 0.011149562265432504,
-   "reward": 1.051224559320075,
+   "share": null,
+   "reward": 1.0512989841710367,
    "fills": 0,
    "q": "Will the median home value in Miami be between $851,000 and $870,000 on December"
   },
@@ -26015,7 +26015,7 @@
    "cash": 0.0,
    "mid": 0.4,
    "share": 1.0,
-   "reward": 8.105594609393561,
+   "reward": 8.127485840872477,
    "fills": 0,
    "q": "Will Trump meet with Jensen Huang by December 31, 2026?"
   },
@@ -26024,7 +26024,7 @@
    "cash": 0.0,
    "mid": 0.185,
    "share": 1.0,
-   "reward": 37.485267242012796,
+   "reward": 37.55094093644955,
    "fills": 0,
    "q": "Will There be 20-24 Knife Kills at PGL Major Singapore 2026?"
   },
@@ -26049,9 +26049,9 @@
   "0xaecdb06a7b14922aad322f453704725a4da4a2d97050f5c0831cf723f9a3945f": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.325,
+   "mid": 0.32,
    "share": 1.0,
-   "reward": 6.4484514633787,
+   "reward": 6.470342694857616,
    "fills": 0,
    "q": "Will Trump meet with Sam Altman by December 31, 2026?"
   },
@@ -26112,9 +26112,9 @@
   "0x6b273b02dab18d1cce889e7ed88e3032c5828ee3e1675c6a1e14f3437446dea1": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.47,
+   "mid": 0.495,
    "share": 1.0,
-   "reward": 20.035856967739495,
+   "reward": 20.13071897081479,
    "fills": 0,
    "q": "Will Cache be the most banned map at PGL Major Singapore 2026?"
   },
@@ -26157,9 +26157,9 @@
   "0x289e6de99db019aa0178c1d14094073ef4f8682318257728f392ff9c6a312045": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.465,
+   "mid": 0.395,
    "share": 1.0,
-   "reward": 9.921575092126924,
+   "reward": 9.944691641558373,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by January 31, 2027?"
   },
@@ -26168,16 +26168,16 @@
    "cash": 0.0,
    "mid": 0.395,
    "share": 1.0,
-   "reward": 9.915783963729108,
+   "reward": 9.941323733787844,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by December 31, 2026?"
   },
   "0x281b46e94032429941e1ab9479f11fe483e3d171818fc8bd6c4c59563e663bc3": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.555,
+   "mid": 0.56,
    "share": 1.0,
-   "reward": 9.939865334097432,
+   "reward": 9.965405104156167,
    "fills": 0,
    "q": "Will Russia capture all of Lobkove by March 31, 2027?"
   },
@@ -26213,7 +26213,7 @@
    "cash": 0.0,
    "mid": 0.45999999999999996,
    "share": 0.9041120354798875,
-   "reward": 26.801078385665047,
+   "reward": 26.998999644180696,
    "fills": 0,
    "q": "Will There be 0-169 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -26238,9 +26238,9 @@
   "0xa9cef9f0ed4135f3d39589cef5b083457a9aed740122271d0f62dfc5977e9154": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.1815,
+   "mid": 0.1855,
    "share": 1.0,
-   "reward": 10.956192918069382,
+   "reward": 11.021866612506129,
    "fills": 0,
    "q": "Will saadzin have the most AWP kills at PGL Major Singapore 2026?"
   },
@@ -26292,9 +26292,9 @@
   "0x706769727eb9d4e2d734800358ad9821ba78d27eb8c2734279e7cb35de21b49a": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.448,
+   "mid": 0.445,
    "share": 1.0,
-   "reward": 11.596222228049134,
+   "reward": 11.778649157040103,
    "fills": 0,
    "q": "Will There be 10-14 Knife Kills at PGL Major Singapore 2026?"
   },
@@ -26312,7 +26312,7 @@
    "cash": 0.0,
    "mid": 0.53,
    "share": 1.0,
-   "reward": 9.885508871375906,
+   "reward": 10.03145041456868,
    "fills": 0,
    "q": "Will Trump hug another head of state by March 31, 2027?"
   },
@@ -26337,9 +26337,9 @@
   "0x22ce9502b616ee22f2cabd2d51e126301070ec07688580678d9ca8ca2c9251d8": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.34500000000000003,
+   "mid": 0.34,
    "share": 1.0,
-   "reward": 5.901724369879116,
+   "reward": 6.04766591307189,
    "fills": 0,
    "q": "Will any Uranium Enrichment % Cap (1+ Year) be in a US-Iran deal before 2028?"
   },
@@ -26348,7 +26348,7 @@
    "cash": 0.0,
    "mid": 0.39,
    "share": 1.0,
-   "reward": 5.901724369879116,
+   "reward": 6.04766591307189,
    "fills": 0,
    "q": "Will Dilution of Iranian Uranium be in a US-Iran deal before 2028?"
   },
@@ -26357,7 +26357,7 @@
    "cash": 0.0,
    "mid": 0.28500000000000003,
    "share": 1.0,
-   "reward": 5.09806623354002,
+   "reward": 5.244007776732794,
    "fills": 0,
    "q": "Will karrigan retire after the PGL Major Singapore 2026?"
   },
@@ -26393,7 +26393,7 @@
    "cash": 0.0,
    "mid": 0.22000000000000003,
    "share": 1.0,
-   "reward": 2.0706795644457454,
+   "reward": 2.1801357218403266,
    "fills": 0,
    "q": "Will JD Gaming win the LPL 2027 season?"
   },
@@ -26401,8 +26401,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.275,
-   "share": 0.00011826073395449758,
-   "reward": 5.8827751835789295,
+   "share": null,
+   "reward": 5.882775823436884,
    "fills": 0,
    "q": "Will Bilibili Gaming win LPL 2027 Split 1?"
   },
@@ -26411,7 +26411,7 @@
    "cash": 0.0,
    "mid": 0.495,
    "share": 1.0,
-   "reward": 16.24821525078594,
+   "reward": 17.707630682713692,
    "fills": 0,
    "q": "Will RSA-2048 be factored by December 31, 2028?"
   }
@@ -121994,17 +121994,30 @@
    "w": 2993427
   },
   {
-   "ts": "2026-11-30T16:41:04.240828+00:00",
-   "dt_h": 0.033,
-   "reward_tick": 0.7251,
-   "reward_total": 64163.82,
-   "mm_value": -679.66,
-   "net": 63484.16,
-   "avg_share": 0.918,
+   "ts": "2026-11-30T16:49:35.181580+00:00",
+   "dt_h": 0.177,
+   "reward_tick": 5.0499,
+   "reward_total": 64168.14,
+   "mm_value": -679.46,
+   "net": 63488.69,
+   "avg_share": 0.9684,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2993428
+  },
+  {
+   "ts": "2026-11-30T16:51:34.708294+00:00",
+   "dt_h": 0.034,
+   "reward_tick": 1.0232,
+   "reward_total": 64169.17,
+   "mm_value": -679.56,
+   "net": 63489.61,
+   "avg_share": 0.9659,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2993429
   }
  ],
  "fills": [
@@ -127940,8 +127953,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 64163.82023420811,
- "last_ts": 1796056864.2408278,
+ "reward_total": 64169.16813212422,
+ "last_ts": 1796057494.7082944,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -127952,19 +127965,19 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-11-30T16:41:04.240828+00:00",
-  "dt_h": 0.033,
+  "ts": "2026-11-30T16:51:34.708294+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Chicago Bears finish the 2026-27 NFL regular ",
-    "mid": 0.45,
+    "mid": 0.455,
     "share": 1.0,
     "earned": 0.0,
     "inv": 20.0
    },
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
-    "mid": 0.485,
+    "mid": 0.479,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -127986,7 +127999,7 @@
    },
    {
     "q": "Will Rui Costa be the next Brazilian Minister of D",
-    "mid": 0.195,
+    "mid": 0.191,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -128034,7 +128047,7 @@
     "q": "AMD hit with a BIS export-control penalty by March",
     "mid": 0.225,
     "share": 1.0,
-    "earned": 0.0007,
+    "earned": 0.0003,
     "inv": 0.0
    },
    {
@@ -128045,7 +128058,7 @@
     "q": "Will Off Campus rank in Google\u2019s Top 5 Most Search",
     "mid": 0.765,
     "share": 1.0,
-    "earned": 0.002,
+    "earned": 0.001,
     "inv": 0.0
    },
    {
@@ -128066,7 +128079,7 @@
    },
    {
     "q": "Will Croatia come in 3rd place at Eurovision 2027?",
-    "mid": 0.246,
+    "mid": 0.244,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -128075,235 +128088,223 @@
     "q": "Will Zohran Mamdani say \"Five Borough\" during his ",
     "mid": 0.505,
     "share": 1.0,
-    "earned": 0.0027,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Zohran Mamdani say \"President\" or \"Trump\" dur",
     "mid": 0.505,
     "share": 1.0,
-    "earned": 0.0027,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Zohran Mamdani say \"Afford\" or \"Affordable\" o",
     "mid": 0.56,
     "share": 1.0,
-    "earned": 0.0027,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Trump speak to Ali al-Zaidi by December 31?",
-    "mid": 0.33,
+    "mid": 0.325,
     "share": 1.0,
-    "earned": 0.0041,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Trump speak to Jensen Huang by December 31?",
-    "mid": 0.685,
+    "mid": 0.675,
     "share": 1.0,
-    "earned": 0.0041,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Bilohirya by January 31",
     "mid": 0.455,
     "share": 1.0,
-    "earned": 0.0047,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Trey McBride be the highest-scoring TE of the",
     "mid": 0.395,
     "share": 1.0,
-    "earned": 0.038,
+    "earned": 0.0193,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Jensen Huang by December 31, ",
     "mid": 0.4,
     "share": 1.0,
-    "earned": 0.0041,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will There be 20-24 Knife Kills at PGL Major Singa",
     "mid": 0.185,
     "share": 1.0,
-    "earned": 0.0122,
+    "earned": 0.0062,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Sam Altman by December 31, 20",
-    "mid": 0.325,
+    "mid": 0.32,
     "share": 1.0,
-    "earned": 0.0041,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Cache be the most banned map at PGL Major Sin",
-    "mid": 0.47,
+    "mid": 0.495,
     "share": 1.0,
-    "earned": 0.0176,
+    "earned": 0.009,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by January 31, ",
-    "mid": 0.465,
+    "mid": 0.395,
     "share": 1.0,
-    "earned": 0.0047,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by December 31,",
     "mid": 0.395,
     "share": 1.0,
-    "earned": 0.0047,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Lobkove by March 31, 20",
-    "mid": 0.555,
+    "mid": 0.56,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will saadzin have the most AWP kills at PGL Major ",
-    "mid": 0.181,
+    "mid": 0.185,
     "share": 1.0,
-    "earned": 0.0122,
+    "earned": 0.0062,
     "inv": 0.0
    },
    {
     "q": "Will There be 170-189 HE Grenade Kills at PGL Majo",
-    "mid": 0.423,
+    "mid": 0.416,
     "share": 1.0,
-    "earned": 0.0475,
+    "earned": 0.0242,
     "inv": 0.0
    },
    {
     "q": "Will There be 10-14 Knife Kills at PGL Major Singa",
-    "mid": 0.448,
+    "mid": 0.445,
     "share": 1.0,
-    "earned": 0.0339,
+    "earned": 0.0173,
     "inv": 0.0
    },
    {
     "q": "Will Trump hug another head of state by March 31, ",
     "mid": 0.53,
     "share": 1.0,
-    "earned": 0.0271,
+    "earned": 0.0138,
     "inv": 0.0
    },
    {
     "q": "Will any Uranium Enrichment % Cap (1+ Year) be in ",
-    "mid": 0.345,
+    "mid": 0.34,
     "share": 1.0,
-    "earned": 0.0271,
+    "earned": 0.0138,
     "inv": 0.0
    },
    {
     "q": "Will Dilution of Iranian Uranium be in a US-Iran d",
     "mid": 0.39,
     "share": 1.0,
-    "earned": 0.0271,
+    "earned": 0.0138,
     "inv": 0.0
    },
    {
     "q": "Will s1mple retire from professional Counter-Strik",
     "mid": 0.155,
     "share": 1.0,
-    "earned": 0.0271,
+    "earned": 0.0138,
     "inv": 0.0
    },
    {
     "q": "Will karrigan retire after the PGL Major Singapore",
     "mid": 0.285,
     "share": 1.0,
-    "earned": 0.0271,
+    "earned": 0.0138,
     "inv": 0.0
    },
    {
     "q": "Will There be 0-169 HE Grenade Kills at PGL Major ",
     "mid": 0.46,
     "share": 0.9041,
-    "earned": 0.0,
+    "earned": 0.0187,
     "inv": 0.0
    },
    {
     "q": "Will JD Gaming win the LPL 2027 season?",
     "mid": 0.22,
     "share": 1.0,
-    "earned": 0.0203,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Bilibili Gaming win LPL 2027 Split 1?",
-    "mid": 0.275,
-    "share": 0.0001,
-    "earned": 0.0,
+    "earned": 0.0104,
     "inv": 0.0
    },
    {
     "q": "Will RSA-2048 be factored by December 31, 2028?",
     "mid": 0.495,
     "share": 1.0,
-    "earned": 0.2713,
-    "inv": 0.0
-   },
-   {
-    "q": "Will the median home value in Miami be between $85",
-    "mid": 0.292,
-    "share": 0.0111,
-    "earned": 0.0004,
-    "inv": 0.0
-   },
-   {
-    "q": "Will at least 8 ships transit the Strait of Hormuz",
-    "mid": 0.53,
-    "share": 0.1504,
-    "earned": 0.0082,
+    "earned": 0.1382,
     "inv": 0.0
    },
    {
     "q": "Will the Ornn H200 Index hit $8.00 (HIGH) by Decem",
-    "mid": 0.6,
-    "share": 0.8183,
-    "earned": 0.0444,
+    "mid": 0.59,
+    "share": 0.3416,
+    "earned": 0.0094,
     "inv": 0.0
    },
    {
     "q": "Will Dust II be the most played map at PGL Major S",
     "mid": 0.375,
     "share": 1.0,
-    "earned": 0.042,
+    "earned": 0.0214,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the median home value in the US be between $4",
+    "mid": 0.48,
+    "share": 1.0,
+    "earned": 0.0795,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the median home value in the US be less than ",
+    "mid": 0.312,
+    "share": 0.8312,
+    "earned": 0.0334,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the Bank of Korea make no change to the base ",
+    "mid": 0.47,
+    "share": 0.6279,
+    "earned": 0.0247,
     "inv": 0.0
    }
   ],
-  "reward_tick": 0.7251,
-  "reward_total": 64163.82,
-  "mm_value": -679.66,
-  "net": 63484.16,
-  "avg_share": 0.918,
+  "reward_tick": 0.5106,
+  "reward_total": 64169.17,
+  "mm_value": -679.56,
+  "net": 63489.61,
+  "avg_share": 0.9659,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-09T16:19:46.736475+00:00",
-   "swapped": 2,
-   "out": [
-    "Will the median home value in NYC be between $445,",
-    "Will Mexico\u2019s 2026 Annual Inflation be between 4.0"
-   ],
-   "in": [
-    "Will Kimi K3.1 Pro debut at a score of at least 14",
-    "Will Kimi K3.1 Pro debut at a score of at least 14"
-   ]
-  },
   {
    "ts": "2026-11-09T17:20:20.005923+00:00",
    "swapped": 2,
@@ -137281,7 +137282,21 @@
     "Will the Ornn H200 Index hit $8.00 (HIGH) by Decem",
     "Will Dust II be the most played map at PGL Major S"
    ]
+  },
+  {
+   "ts": "2026-11-30T16:42:14.253517+00:00",
+   "swapped": 3,
+   "out": [
+    "Will Bilibili Gaming win LPL 2027 Split 1?",
+    "Will the median home value in Miami be between $85",
+    "Will at least 8 ships transit the Strait of Hormuz"
+   ],
+   "in": [
+    "Will the median home value in the US be between $4",
+    "Will the median home value in the US be less than ",
+    "Will the Bank of Korea make no change to the base "
+   ]
   }
  ],
- "reviewed_at": 1796053286.489274
+ "reviewed_at": 1796056934.253517
 }

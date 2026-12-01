@@ -694,21 +694,6 @@
    "rate0": 40.0
   },
   {
-   "cond": "0x4e76c30c679337fbaa8724dfa0efd63f6cac6feeb1f1e99ae74aefd450854829",
-   "question": "Will Sudan win AFCON 2027 qualifying Group J?",
-   "yes": "84792900737311910048692197218260935886708255837250325129647101978679433566769",
-   "no": "32708008268491425356449302916564229570347173151956118980334674658556494054260",
-   "rate": 0.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 39.0,
-   "end": "2027-03-31T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 39.0
-  },
-  {
    "cond": "0x27871907b670f2a3480275abde3f8aff63f5e55a8ba6976d8b7e0f4188af2dbf",
    "question": "Will Aurora go 0-3 in Stage 3 of the PGL Major Singapore 2026?",
    "yes": "21308467098937235410357852598221908339831836581825079411386476807794873688859",
@@ -784,10 +769,10 @@
    "rate0": 50.0
   },
   {
-   "cond": "0x018e37557428436cc737f188cfbd235a4e000000000000000000000000000000",
-   "question": "Will a major exchange delist WLFI by March 31, 2027?",
-   "yes": "703587031659126378773466479348348983639598489518560941073431121962712694784",
-   "no": "703587031659126378773466479348348983639598489518560941073431121962712694785",
+   "cond": "0x0149a494f302b0f91e35e852007019f34e000000000000000000000000000000",
+   "question": "Will Kraken delist WLFI by March 31, 2027?",
+   "yes": "582428586377062847761673625056853765986950547080483185356038170694329040896",
+   "no": "582428586377062847761673625056853765986950547080483185356038170694329040897",
    "rate": 50.0,
    "v": 6.5,
    "min_size": 20.0,
@@ -797,6 +782,21 @@
    "end": "2027-04-01T04:00:00Z",
    "share0": 1.0,
    "rate0": 50.0
+  },
+  {
+   "cond": "0x98d60b024f30f06c80e1eebb49db7b9bb12895ee0b4c252a2e384c42deaeac9a",
+   "question": "Will the 7-day average ship traffic through the Panama Canal be 27+ on December 31?",
+   "yes": "39631502914071015786528103384058769984673279217438117987053384898122850837753",
+   "no": "112481832201177433554737368176642863263139336951584975911588948184257583845535",
+   "rate": 40.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 40.0,
+   "end": "2027-01-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 40.0
   }
  ],
  "positions": {
@@ -2072,7 +2072,7 @@
   "0x7a9a68c97682b82da841fa413f4764e86024c49e2c58a01b34cb5d3c5b9b2624": {
    "inv": 20.0,
    "cash": -8.85,
-   "mid": 0.48,
+   "mid": 0.47,
    "share": 1.0,
    "reward": 87.751647885782,
    "fills": 1,
@@ -4522,7 +4522,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.478,
+   "mid": 0.4775,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -18039,7 +18039,7 @@
   "0xe43ebfb9c7af7e7560cf67dffd4431864a59f9876e0bc057bddb846bdb612d68": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.149,
+   "mid": 0.1475,
    "share": 1.0,
    "reward": 76.87070843404608,
    "fills": 0,
@@ -20415,9 +20415,9 @@
   "0x98d60b024f30f06c80e1eebb49db7b9bb12895ee0b4c252a2e384c42deaeac9a": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.69,
-   "share": null,
-   "reward": 73.94807314484409,
+   "mid": 0.575,
+   "share": 1.0,
+   "reward": 74.22576864138999,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Panama Canal be 27+ on December "
   },
@@ -23232,9 +23232,9 @@
   "0x0245582780dfd9375857cd5a40ee33b2747ec7539c7a42a6574acc80157aa4d6": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.235,
+   "mid": 0.22499999999999998,
    "share": 1.0,
-   "reward": 50.401777220281446,
+   "reward": 50.40533956483419,
    "fills": 0,
    "q": "AMD hit with a BIS export-control penalty by March 31, 2027?"
   },
@@ -24044,7 +24044,7 @@
    "cash": 0.0,
    "mid": 0.76,
    "share": 1.0,
-   "reward": 32.04752005456412,
+   "reward": 32.058207088222346,
    "fills": 0,
    "q": "Will Off Campus rank in Google\u2019s Top 5 Most Searched TV Shows of 2026?"
   },
@@ -24312,7 +24312,7 @@
   "0x10607f24543541a30a9f857fc854a93251638d08652c80bf94b201e626e4a5ff": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.2455,
+   "mid": 0.244,
    "share": 1.0,
    "reward": 2.2525113925117033,
    "fills": 0,
@@ -25133,7 +25133,7 @@
    "cash": 0.0,
    "mid": 0.22999999999999998,
    "share": 1.0,
-   "reward": 10.663535219851275,
+   "reward": 10.948522784070644,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Panama Canal be 29+ on January 3"
   },
@@ -25176,9 +25176,9 @@
   "0xc23fdf34eede9fb47841c4773c3937a56c1b6359b74da025979a32b9201e9afe": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.44999999999999996,
+   "mid": 0.47,
    "share": 1.0,
-   "reward": 38.19444283952719,
+   "reward": 38.47943040374655,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 32+ b"
   },
@@ -25275,9 +25275,9 @@
   "0x6a1861cd942747d401f2a87ec87ab0b2d36180951d252a0c9da5a466fe51ff6b": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.555,
+   "mid": 0.58,
    "share": 1.0,
-   "reward": 11.36656812848824,
+   "reward": 11.651555692707609,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Strait of Hormuz reach 4+ by Jan"
   },
@@ -25286,7 +25286,7 @@
    "cash": 0.0,
    "mid": 0.505,
    "share": 1.0,
-   "reward": 27.389244850911485,
+   "reward": 27.403494229122455,
    "fills": 0,
    "q": "Will Zohran Mamdani say \"President\" or \"Trump\" during his next livestream?"
   },
@@ -25304,7 +25304,7 @@
    "cash": 0.0,
    "mid": 0.51,
    "share": 1.0,
-   "reward": 27.757984183436996,
+   "reward": 27.772233561647965,
    "fills": 0,
    "q": "Will Zohran Mamdani say \"Five Borough\" during his next livestream?"
   },
@@ -25329,9 +25329,9 @@
   "0x94b233209ddcd807a28e51828a2d6e2d916416a4ceaeabab6ea3cf33e7d97ff3": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.57,
+   "mid": 0.565,
    "share": 1.0,
-   "reward": 24.262079564870117,
+   "reward": 24.276328943081086,
    "fills": 0,
    "q": "Will Zohran Mamdani say \"Afford\" or \"Affordable\" or \"Affordability\" during his n"
   },
@@ -25637,7 +25637,7 @@
    "cash": 0.0,
    "mid": 0.35000000000000003,
    "share": 1.0,
-   "reward": 21.455378141519212,
+   "reward": 21.476752208835663,
    "fills": 0,
    "q": "Will Trump speak to Ali al-Zaidi by December 31?"
   },
@@ -25655,7 +25655,7 @@
    "cash": 0.0,
    "mid": 0.595,
    "share": 1.0,
-   "reward": 21.423496703996825,
+   "reward": 21.444870771313276,
    "fills": 0,
    "q": "Will Trump speak to Jensen Huang by December 31?"
   },
@@ -25932,9 +25932,9 @@
   "0xd048dcc10550c39b05edb4906e9c567b60f50ea56579c8708004c81f163985e6": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.39,
+   "mid": 0.39999999999999997,
    "share": 1.0,
-   "reward": 18.440932774418183,
+   "reward": 18.46586918628737,
    "fills": 0,
    "q": "Will Russia capture all of Bilohirya by January 31, 2027?"
   },
@@ -26015,7 +26015,7 @@
    "cash": 0.0,
    "mid": 0.44,
    "share": 1.0,
-   "reward": 10.759107073286048,
+   "reward": 10.7804811406025,
    "fills": 0,
    "q": "Will Trump meet with Jensen Huang by December 31, 2026?"
   },
@@ -26051,7 +26051,7 @@
    "cash": 0.0,
    "mid": 0.52,
    "share": 1.0,
-   "reward": 9.046086494903335,
+   "reward": 9.067460562219788,
    "fills": 0,
    "q": "Will Trump meet with Sam Altman by December 31, 2026?"
   },
@@ -26159,16 +26159,16 @@
    "cash": 0.0,
    "mid": 0.46,
    "share": 1.0,
-   "reward": 13.002779188643187,
+   "reward": 13.02771560051238,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by January 31, 2027?"
   },
   "0x1678e14f1b435578807e493830fad7bb8954d27f0d0ac5325262ec9f8550faca": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.345,
+   "mid": 0.38,
    "share": 1.0,
-   "reward": 13.00911264350708,
+   "reward": 13.034049055376274,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by December 31, 2026?"
   },
@@ -26177,7 +26177,7 @@
    "cash": 0.0,
    "mid": 0.54,
    "share": 1.0,
-   "reward": 13.013408069795492,
+   "reward": 13.038344481664685,
    "fills": 0,
    "q": "Will Russia capture all of Lobkove by March 31, 2027?"
   },
@@ -26339,7 +26339,7 @@
    "cash": 0.0,
    "mid": 0.355,
    "share": 1.0,
-   "reward": 14.293654587583415,
+   "reward": 14.315028654899868,
    "fills": 0,
    "q": "Will any Uranium Enrichment % Cap (1+ Year) be in a US-Iran deal before 2028?"
   },
@@ -26501,7 +26501,7 @@
    "cash": 0.0,
    "mid": 0.42,
    "share": 1.0,
-   "reward": 4.075746136293472,
+   "reward": 4.111369581820892,
    "fills": 0,
    "q": "Will a 6.0+ magnitude earthquake occur in Philippines this month?"
   },
@@ -26517,9 +26517,9 @@
   "0x4e70b4637a68baa4cedbbd0c7ba3d7e5f209f9eaca217252e3f55d53fd2701d5": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.135,
-   "share": 0.6279069767441868,
-   "reward": 33.6744425959496,
+   "mid": 0.13,
+   "share": 0.1882687641201576,
+   "reward": 33.83702293566226,
    "fills": 0,
    "q": "Pedro S\u00e1nchez out as PM of Spain by January 7, 2027?"
   },
@@ -26535,18 +26535,18 @@
   "0x3167d918e66ffe5b531b89fdc4e4a4dbea34447b38cd8321b850b18a75c8e76b": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.41000000000000003,
+   "mid": 0.33,
    "share": 1.0,
-   "reward": 19.89615326764965,
+   "reward": 20.13934992119676,
    "fills": 0,
    "q": "Pedro S\u00e1nchez out as PM of Spain by January 22, 2027?"
   },
   "0x4faeaa7f344b052abee1d115bb507b1a2d0fda2f9b0c1e04465bf7693ed3e419": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.885,
+   "mid": 0.855,
    "share": 1.0,
-   "reward": 8.80585852159877,
+   "reward": 9.127182602655418,
    "fills": 0,
    "q": "Pedro S\u00e1nchez out as PM of Spain by February 28, 2027?"
   },
@@ -26699,7 +26699,7 @@
    "cash": 0.0,
    "mid": 0.25,
    "share": 1.0,
-   "reward": 22.664385937235508,
+   "reward": 23.02062039250972,
    "fills": 0,
    "q": "Will Coinbase delist WLFI by March 31, 2027?"
   },
@@ -26724,9 +26724,9 @@
   "0x0149a494f302b0f91e35e852007019f34e000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.31,
-   "share": null,
-   "reward": 14.142111652718583,
+   "mid": 0.525,
+   "share": 1.0,
+   "reward": 14.489231023400956,
    "fills": 0,
    "q": "Will Kraken delist WLFI by March 31, 2027?"
   },
@@ -26744,16 +26744,16 @@
    "cash": 0.0,
    "mid": 0.29,
    "share": 1.0,
-   "reward": 20.90873400232308,
+   "reward": 21.26496845759729,
    "fills": 0,
    "q": "Will a major exchange delist USD1 by March 31, 2027?"
   },
   "0x01efe06c66dcc3332ae9926b8c05496b14000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.455,
+   "mid": 0.46,
    "share": 1.0,
-   "reward": 17.814967102200157,
+   "reward": 18.17120155747437,
    "fills": 0,
    "q": "Will Upbit delist WLFI by March 31, 2027?"
   },
@@ -26762,7 +26762,7 @@
    "cash": 0.0,
    "mid": 0.455,
    "share": 1.0,
-   "reward": 13.855611360336825,
+   "reward": 14.211845815611037,
    "fills": 0,
    "q": "Will Bithumb delist WLFI by March 31, 2027?"
   },
@@ -26797,7 +26797,7 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.42500000000000004,
-   "share": 0.24609452359594997,
+   "share": null,
    "reward": 6.624524354510256,
    "fills": 0,
    "q": "Will a major exchange delist WLFI by March 31, 2027?"
@@ -26816,7 +26816,7 @@
    "cash": 0.0,
    "mid": 0.605,
    "share": 1.0,
-   "reward": 6.69216246947094,
+   "reward": 6.977150033690308,
    "fills": 0,
    "q": "Will Anthropic (ANT) 2027 revenue be above $120B?"
   },
@@ -26825,7 +26825,7 @@
    "cash": 0.0,
    "mid": 0.565,
    "share": 1.0,
-   "reward": 6.69216246947094,
+   "reward": 6.977150033690308,
    "fills": 0,
    "q": "Will Anthropic (ANT) 2027 revenue be above $140B?"
   },
@@ -26834,7 +26834,7 @@
    "cash": 0.0,
    "mid": 0.51,
    "share": 1.0,
-   "reward": 5.002400509737156,
+   "reward": 5.287388073956524,
    "fills": 0,
    "q": "Will Anthropic (ANT) 2027 revenue be above $160B?"
   },
@@ -26842,7 +26842,7 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.030000000000000002,
-   "share": 0.10186815634634092,
+   "share": null,
    "reward": 2.813026993125676,
    "fills": 0,
    "q": "Will Sudan win AFCON 2027 qualifying Group J?"
@@ -26850,18 +26850,18 @@
   "0x27871907b670f2a3480275abde3f8aff63f5e55a8ba6976d8b7e0f4188af2dbf": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.492,
+   "mid": 0.4925,
    "share": 1.0,
-   "reward": 4.377100446020011,
+   "reward": 4.626464564711959,
    "fills": 0,
    "q": "Will Aurora go 0-3 in Stage 3 of the PGL Major Singapore 2026?"
   },
   "0x66e130ded91bdfae8e16526e37c6ca3a602e3011b0d6d494d74283645e6725b2": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.487,
+   "mid": 0.48650000000000004,
    "share": 1.0,
-   "reward": 2.918712702186571,
+   "reward": 3.1680768208785186,
    "fills": 0,
    "q": "Will Falcons go 0-3 in Stage 3 of the PGL Major Singapore 2026?"
   }
@@ -124095,17 +124095,30 @@
    "w": 2993554
   },
   {
-   "ts": "2026-12-01T13:55:45.439924+00:00",
-   "dt_h": 0.114,
-   "reward_tick": 3.0142,
-   "reward_total": 64738.15,
-   "mm_value": -679.06,
-   "net": 64059.09,
-   "avg_share": 0.9467,
+   "ts": "2026-12-01T13:59:00.965267+00:00",
+   "dt_h": 0.169,
+   "reward_tick": 4.7042,
+   "reward_total": 64739.84,
+   "mm_value": -679.36,
+   "net": 64060.48,
+   "avg_share": 0.9902,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2993555
+  },
+  {
+   "ts": "2026-12-01T14:06:01.013062+00:00",
+   "dt_h": 0.119,
+   "reward_tick": 3.5948,
+   "reward_total": 64743.43,
+   "mm_value": -679.26,
+   "net": 64064.18,
+   "avg_share": 0.9786,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2993556
   }
  ],
  "fills": [
@@ -130041,8 +130054,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 64738.14916397813,
- "last_ts": 1796133345.4399235,
+ "reward_total": 64743.43390830592,
+ "last_ts": 1796133961.0130622,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -130053,19 +130066,19 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-01T13:55:45.439924+00:00",
-  "dt_h": 0.029,
+  "ts": "2026-12-01T14:06:01.013062+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Chicago Bears finish the 2026-27 NFL regular ",
-    "mid": 0.48,
+    "mid": 0.47,
     "share": 1.0,
     "earned": 0.0,
     "inv": 20.0
    },
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
-    "mid": 0.478,
+    "mid": 0.477,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -130087,7 +130100,7 @@
    },
    {
     "q": "Will Rui Costa be the next Brazilian Minister of D",
-    "mid": 0.149,
+    "mid": 0.147,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -130133,9 +130146,9 @@
    },
    {
     "q": "AMD hit with a BIS export-control penalty by March",
-    "mid": 0.235,
+    "mid": 0.225,
     "share": 1.0,
-    "earned": 0.0006,
+    "earned": 0.0003,
     "inv": 0.0
    },
    {
@@ -130146,7 +130159,7 @@
     "q": "Will Off Campus rank in Google\u2019s Top 5 Most Search",
     "mid": 0.76,
     "share": 1.0,
-    "earned": 0.0018,
+    "earned": 0.001,
     "inv": 0.0
    },
    {
@@ -130167,7 +130180,7 @@
    },
    {
     "q": "Will Croatia come in 3rd place at Eurovision 2027?",
-    "mid": 0.245,
+    "mid": 0.244,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -130176,239 +130189,223 @@
     "q": "Will Zohran Mamdani say \"Five Borough\" during his ",
     "mid": 0.51,
     "share": 1.0,
-    "earned": 0.0024,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Zohran Mamdani say \"President\" or \"Trump\" dur",
     "mid": 0.505,
     "share": 1.0,
-    "earned": 0.0024,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Zohran Mamdani say \"Afford\" or \"Affordable\" o",
-    "mid": 0.57,
+    "mid": 0.565,
     "share": 1.0,
-    "earned": 0.0024,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Trump speak to Ali al-Zaidi by December 31?",
     "mid": 0.35,
     "share": 1.0,
-    "earned": 0.0036,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Trump speak to Jensen Huang by December 31?",
     "mid": 0.595,
     "share": 1.0,
-    "earned": 0.0036,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Bilohirya by January 31",
-    "mid": 0.39,
+    "mid": 0.4,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Jensen Huang by December 31, ",
     "mid": 0.44,
     "share": 1.0,
-    "earned": 0.0036,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Sam Altman by December 31, 20",
     "mid": 0.52,
     "share": 1.0,
-    "earned": 0.0036,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by January 31, ",
     "mid": 0.46,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by December 31,",
-    "mid": 0.345,
+    "mid": 0.38,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Lobkove by March 31, 20",
     "mid": 0.54,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will any Uranium Enrichment % Cap (1+ Year) be in ",
     "mid": 0.355,
     "share": 1.0,
-    "earned": 0.0036,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Pedro S\u00e1nchez out as PM of Spain by January 7, 202",
-    "mid": 0.135,
-    "share": 0.6279,
-    "earned": 0.0379,
+    "mid": 0.13,
+    "share": 0.1883,
+    "earned": 0.0066,
     "inv": 0.0
    },
    {
     "q": "Will Coinbase delist WLFI by March 31, 2027?",
     "mid": 0.25,
     "share": 1.0,
-    "earned": 0.0604,
+    "earned": 0.0349,
     "inv": 0.0
    },
    {
     "q": "Will a major exchange delist USD1 by March 31, 202",
     "mid": 0.29,
     "share": 1.0,
-    "earned": 0.0604,
+    "earned": 0.0349,
     "inv": 0.0
    },
    {
     "q": "Will a 6.0+ magnitude earthquake occur in Philippi",
     "mid": 0.42,
     "share": 1.0,
-    "earned": 0.006,
+    "earned": 0.0035,
     "inv": 0.0
    },
    {
     "q": "Pedro S\u00e1nchez out as PM of Spain by February 28, 2",
-    "mid": 0.885,
+    "mid": 0.855,
     "share": 1.0,
-    "earned": 0.0457,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will the 7-day average ship traffic through the Pa",
     "mid": 0.23,
     "share": 1.0,
-    "earned": 0.0483,
+    "earned": 0.0279,
     "inv": 0.0
    },
    {
     "q": "Will Anthropic (ANT) 2027 revenue be above $120B?",
     "mid": 0.605,
     "share": 1.0,
-    "earned": 0.0483,
+    "earned": 0.0279,
     "inv": 0.0
    },
    {
     "q": "Will Anthropic (ANT) 2027 revenue be above $140B?",
     "mid": 0.565,
     "share": 1.0,
-    "earned": 0.0483,
+    "earned": 0.0279,
     "inv": 0.0
    },
    {
     "q": "Will Upbit delist WLFI by March 31, 2027?",
-    "mid": 0.455,
+    "mid": 0.46,
     "share": 1.0,
-    "earned": 0.0604,
+    "earned": 0.0349,
     "inv": 0.0
    },
    {
     "q": "Will the 7-day average ship traffic through the Ba",
-    "mid": 0.45,
+    "mid": 0.47,
     "share": 1.0,
-    "earned": 0.0483,
+    "earned": 0.0279,
     "inv": 0.0
    },
    {
     "q": "Will Anthropic (ANT) 2027 revenue be above $160B?",
     "mid": 0.51,
     "share": 1.0,
-    "earned": 0.0483,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Sudan win AFCON 2027 qualifying Group J?",
-    "mid": 0.03,
-    "share": 0.1019,
-    "earned": 0.0,
+    "earned": 0.0279,
     "inv": 0.0
    },
    {
     "q": "Will Aurora go 0-3 in Stage 3 of the PGL Major Sin",
     "mid": 0.492,
     "share": 1.0,
-    "earned": 0.0423,
+    "earned": 0.0244,
     "inv": 0.0
    },
    {
     "q": "Pedro S\u00e1nchez out as PM of Spain by January 22, 20",
-    "mid": 0.41,
+    "mid": 0.33,
     "share": 1.0,
-    "earned": 0.0604,
+    "earned": 0.0349,
     "inv": 0.0
    },
    {
     "q": "Will the 7-day average ship traffic through the St",
-    "mid": 0.555,
+    "mid": 0.58,
     "share": 1.0,
-    "earned": 0.0483,
+    "earned": 0.0279,
     "inv": 0.0
    },
    {
     "q": "Will Falcons go 0-3 in Stage 3 of the PGL Major Si",
     "mid": 0.487,
     "share": 1.0,
-    "earned": 0.0423,
+    "earned": 0.0244,
     "inv": 0.0
    },
    {
     "q": "Will Bithumb delist WLFI by March 31, 2027?",
     "mid": 0.455,
     "share": 1.0,
-    "earned": 0.0604,
+    "earned": 0.0349,
     "inv": 0.0
    },
    {
-    "q": "Will a major exchange delist WLFI by March 31, 202",
-    "mid": 0.425,
-    "share": 0.2461,
-    "earned": 0.0149,
+    "q": "Will Kraken delist WLFI by March 31, 2027?",
+    "mid": 0.525,
+    "share": 1.0,
+    "earned": 0.0349,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the 7-day average ship traffic through the Pa",
+    "mid": 0.575,
+    "share": 1.0,
+    "earned": 0.0279,
     "inv": 0.0
    }
   ],
-  "reward_tick": 0.8258,
-  "reward_total": 64738.15,
-  "mm_value": -679.06,
-  "net": 64059.09,
-  "avg_share": 0.9467,
+  "reward_tick": 0.4897,
+  "reward_total": 64743.43,
+  "mm_value": -679.26,
+  "net": 64064.18,
+  "avg_share": 0.9786,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-10T13:33:31.048788+00:00",
-   "swapped": 4,
-   "out": [
-    "Will Anthropic raise between $65B and $75B in its ",
-    "Will the Bank of Japan increase the uncollateraliz",
-    "Will Livvy Dunne attend Super Bowl LXI?",
-    "Will Anthropic's IPO valuation be between $1.25T a"
-   ],
-   "in": [
-    "Will the Ornn B200 Index be at least $10.00 on Dec",
-    "Will \"Can I Get A...\" be played first at the 2027 ",
-    "Will \"Young Forever\" be played first at the 2027 B",
-    "Will \"Drunk in Love\" be played first at the 2027 B"
-   ]
-  },
   {
    "ts": "2026-11-10T14:34:05.532094+00:00",
    "swapped": 8,
@@ -139310,7 +139307,19 @@
     "Will Bithumb delist WLFI by March 31, 2027?",
     "Will a major exchange delist WLFI by March 31, 202"
    ]
+  },
+  {
+   "ts": "2026-12-01T13:56:01.190790+00:00",
+   "swapped": 2,
+   "out": [
+    "Will Sudan win AFCON 2027 qualifying Group J?",
+    "Will a major exchange delist WLFI by March 31, 202"
+   ],
+   "in": [
+    "Will Kraken delist WLFI by March 31, 2027?",
+    "Will the 7-day average ship traffic through the Pa"
+   ]
   }
  ],
- "reviewed_at": 1796129753.08196
+ "reviewed_at": 1796133361.1907897
 }

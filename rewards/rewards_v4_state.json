@@ -503,7 +503,7 @@
    "question": "Will There be 0-169 HE Grenade Kills at PGL Major Singapore 2026?",
    "yes": "3482071600953241496040823645948168276190002225636170451938369439870927445505",
    "no": "45917308897061127702912333044132224062426556027238108418237472219331948926899",
-   "rate": 17.0,
+   "rate": 23.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
@@ -533,7 +533,7 @@
    "question": "Will the total domestic gross for \"Avengers: Doomsday\" be between $1.3B and $1.4B by January 31?",
    "yes": "1206570793693015610400860493116824296341148509532835086013091617803675370496",
    "no": "1206570793693015610400860493116824296341148509532835086013091617803675370497",
-   "rate": 39.0,
+   "rate": 40.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -563,7 +563,7 @@
    "question": "Will the total domestic gross for \"Dune: Part Three\" be between $250M and $275M by January 31?",
    "yes": "1343682206965047058727021154822193045632021220663122641302591132092275360256",
    "no": "1343682206965047058727021154822193045632021220663122641302591132092275360257",
-   "rate": 37.0,
+   "rate": 35.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -578,7 +578,7 @@
    "question": "Will Naomichi Suzuki win the 2027 Hokkaido gubernatorial election?",
    "yes": "1007590567675401507272259800840329727429490768872369482654003000901774606336",
    "no": "1007590567675401507272259800840329727429490768872369482654003000901774606337",
-   "rate": 47.0,
+   "rate": 49.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -593,7 +593,7 @@
    "question": "Will Partido Popular (PP) win the La Rioja regional election?",
    "yes": "1290641501211252890645587542683020998779170645211472080725866360762896744448",
    "no": "1290641501211252890645587542683020998779170645211472080725866360762896744449",
-   "rate": 51.0,
+   "rate": 49.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -694,40 +694,10 @@
    "rate0": 100.0
   },
   {
-   "cond": "0x01c44b3824fcbb79008cffe9a619f4351e000000000000000000000000000000",
-   "question": "Will P-256 be broken by December 31, 2028?",
-   "yes": "799134017908062913827922777416639892330157006345943044489050522743031726080",
-   "no": "799134017908062913827922777416639892330157006345943044489050522743031726081",
-   "rate": 20.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.099999999999998,
-   "est_reward_day": 100.0,
-   "end": "2029-01-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 100.0
-  },
-  {
    "cond": "0x01903efdc16e1247ac7ea8021b658d4c8e000000000000000000000000000000",
    "question": "BIP-360 merged into Bitcoin Core by December 31, 2028?",
    "yes": "707173575421914578046457069241254631059114564529263770369093461990044598272",
    "no": "707173575421914578046457069241254631059114564529263770369093461990044598273",
-   "rate": 20.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 100.0,
-   "end": "2029-01-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 100.0
-  },
-  {
-   "cond": "0x01fa06bd57c182006d8ddeb93bbba54bfc000000000000000000000000000000",
-   "question": "SHA-256 collision released by December 31, 2028?",
-   "yes": "894071129927637180310032109969469609328323841571921488046839152340669300736",
-   "no": "894071129927637180310032109969469609328323841571921488046839152340669300737",
    "rate": 20.0,
    "v": 4.5,
    "min_size": 20.0,
@@ -750,21 +720,6 @@
    "collateral": 19.1,
    "est_reward_day": 100.0,
    "end": "2028-01-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 100.0
-  },
-  {
-   "cond": "0x010d096a18f22f08478fd91f799feff52c000000000000000000000000000000",
-   "question": "SHA-256 collision released by December 31, 2030?",
-   "yes": "475346836523976821522704525803010674288799169753274472901948958294126100480",
-   "no": "475346836523976821522704525803010674288799169753274472901948958294126100481",
-   "rate": 20.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 100.0,
-   "end": "2031-01-01T04:59:00Z",
    "share0": 1.0,
    "rate0": 100.0
   },
@@ -797,6 +752,51 @@
    "end": "2027-07-01T03:59:00Z",
    "share0": 1.0,
    "rate0": 80.0
+  },
+  {
+   "cond": "0x0189f15702f1a57cf0560186f6a6e5f3d2000000000000000000000000000000",
+   "question": "Will NewJeans release a song before 2028?",
+   "yes": "696036563152873771451325400615580011330375316676442152885626573642759405568",
+   "no": "696036563152873771451325400615580011330375316676442152885626573642759405569",
+   "rate": 100.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 100.0,
+   "end": "2028-01-01T07:59:00Z",
+   "share0": 1.0,
+   "rate0": 100.0
+  },
+  {
+   "cond": "0x02558bcdbeeb203a57d844cc8f86861d4a008000000000000000000000000000",
+   "question": "Will the Bharatiya Janata Party (BJP) win the most seats in the next Goa Legislative Assembly election?",
+   "yes": "1055772587310026697020591436917032169528687902042337372765264960427097325568",
+   "no": "1055772587310026697020591436917032169528687902042337372765264960427097325569",
+   "rate": 65.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 72.0,
+   "end": "2027-04-01T03:59:00Z",
+   "share0": 1.0,
+   "rate0": 72.0
+  },
+  {
+   "cond": "0x0285bf4298ba3460612e3b279cc95270f4008000000000000000000000000100",
+   "question": "Will Partido Popular (PP) win the Castilla-La Mancha regional election?",
+   "yes": "1140936385774843383505911034549536115216833154571909088837780899024655614208",
+   "no": "1140936385774843383505911034549536115216833154571909088837780899024655614209",
+   "rate": 37.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.699999999999996,
+   "est_reward_day": 70.0,
+   "end": "2027-05-24T03:59:00Z",
+   "share0": 1.0,
+   "rate0": 70.0
   }
  ],
  "positions": {
@@ -4129,7 +4129,7 @@
   "0xfafaa706aa77ca7becd5741282e7455659580cbfe62a3881d5020b4b453d5753": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.445,
+   "mid": 0.435,
    "share": 1.0,
    "reward": 9.29485488192705,
    "fills": 0,
@@ -24045,7 +24045,7 @@
    "cash": 0.0,
    "mid": 0.815,
    "share": 1.0,
-   "reward": 36.01944629046003,
+   "reward": 36.03101923128562,
    "fills": 0,
    "q": "Will Off Campus rank in Google\u2019s Top 5 Most Searched TV Shows of 2026?"
   },
@@ -24313,7 +24313,7 @@
   "0x10607f24543541a30a9f857fc854a93251638d08652c80bf94b201e626e4a5ff": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.2155,
+   "mid": 0.1495,
    "share": 1.0,
    "reward": 2.2525113925117033,
    "fills": 0,
@@ -25656,7 +25656,7 @@
    "cash": 0.0,
    "mid": 0.835,
    "share": 1.0,
-   "reward": 29.28141246797595,
+   "reward": 29.30455834962713,
    "fills": 0,
    "q": "Will Trump speak to Jensen Huang by December 31?"
   },
@@ -25933,9 +25933,9 @@
   "0xd048dcc10550c39b05edb4906e9c567b60f50ea56579c8708004c81f163985e6": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.33499999999999996,
+   "mid": 0.33999999999999997,
    "share": 1.0,
-   "reward": 27.551865673744103,
+   "reward": 27.578869202337142,
    "fills": 0,
    "q": "Will Russia capture all of Bilohirya by January 31, 2027?"
   },
@@ -26014,9 +26014,9 @@
   "0xacbf0646e778be3fc5fa682fffcb6bdacb1f6a4527274dd6b90bfa675f55f103": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.33999999999999997,
+   "mid": 0.325,
    "share": 1.0,
-   "reward": 18.30755848898841,
+   "reward": 18.330704370639587,
    "fills": 0,
    "q": "Will Trump meet with Jensen Huang by December 31, 2026?"
   },
@@ -26050,9 +26050,9 @@
   "0xaecdb06a7b14922aad322f453704725a4da4a2d97050f5c0831cf723f9a3945f": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.48,
+   "mid": 0.47,
    "share": 1.0,
-   "reward": 16.726490510299236,
+   "reward": 16.749636391950414,
    "fills": 0,
    "q": "Will Trump meet with Sam Altman by December 31, 2026?"
   },
@@ -26160,25 +26160,25 @@
    "cash": 0.0,
    "mid": 0.5650000000000001,
    "share": 1.0,
-   "reward": 21.383231411322498,
+   "reward": 21.410234939915537,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by January 31, 2027?"
   },
   "0x1678e14f1b435578807e493830fad7bb8954d27f0d0ac5325262ec9f8550faca": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.30000000000000004,
+   "mid": 0.29000000000000004,
    "share": 1.0,
-   "reward": 21.990087140830347,
+   "reward": 22.017090669423386,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by December 31, 2026?"
   },
   "0x281b46e94032429941e1ab9479f11fe483e3d171818fc8bd6c4c59563e663bc3": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.645,
+   "mid": 0.635,
    "share": 1.0,
-   "reward": 22.198390469696058,
+   "reward": 22.220541148777738,
    "fills": 0,
    "q": "Will Russia capture all of Lobkove by March 31, 2027?"
   },
@@ -26214,7 +26214,7 @@
    "cash": 0.0,
    "mid": 0.46950000000000003,
    "share": 1.0,
-   "reward": 111.3347395413299,
+   "reward": 111.47470590000202,
    "fills": 0,
    "q": "Will There be 0-169 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -26340,7 +26340,7 @@
    "cash": 0.0,
    "mid": 0.355,
    "share": 1.0,
-   "reward": 22.19321715192658,
+   "reward": 22.216363033577757,
    "fills": 0,
    "q": "Will any Uranium Enrichment % Cap (1+ Year) be in a US-Iran deal before 2028?"
   },
@@ -26502,7 +26502,7 @@
    "cash": 0.0,
    "mid": 0.41,
    "share": 1.0,
-   "reward": 17.23473976274832,
+   "reward": 17.273316232166945,
    "fills": 0,
    "q": "Will a 6.0+ magnitude earthquake occur in Philippines this month?"
   },
@@ -26536,9 +26536,9 @@
   "0x3167d918e66ffe5b531b89fdc4e4a4dbea34447b38cd8321b850b18a75c8e76b": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.405,
-   "share": 1.0,
-   "reward": 25.38924936758995,
+   "mid": 0.4,
+   "share": 0.29294049570836217,
+   "reward": 25.685959983189992,
    "fills": 0,
    "q": "Pedro S\u00e1nchez out as PM of Spain by January 22, 2027?"
   },
@@ -26817,7 +26817,7 @@
    "cash": 0.0,
    "mid": 0.595,
    "share": 1.0,
-   "reward": 112.01966332738021,
+   "reward": 112.32827508272922,
    "fills": 0,
    "q": "Will Anthropic (ANT) 2027 revenue be above $120B?"
   },
@@ -26826,7 +26826,7 @@
    "cash": 0.0,
    "mid": 0.565,
    "share": 1.0,
-   "reward": 111.43291232475504,
+   "reward": 111.74152408010404,
    "fills": 0,
    "q": "Will Anthropic (ANT) 2027 revenue be above $140B?"
   },
@@ -26835,7 +26835,7 @@
    "cash": 0.0,
    "mid": 0.505,
    "share": 1.0,
-   "reward": 109.08770051455048,
+   "reward": 109.39631226989948,
    "fills": 0,
    "q": "Will Anthropic (ANT) 2027 revenue be above $160B?"
   },
@@ -26916,7 +26916,7 @@
    "cash": 0.0,
    "mid": 0.505,
    "share": 1.0,
-   "reward": 127.03778365583027,
+   "reward": 127.42354835001653,
    "fills": 0,
    "q": "Will World Liberty Financial reach $0.020 by December 31, 2026?"
   },
@@ -27382,9 +27382,9 @@
   "0x02aae516179133fb83c6cc60512c7c3e0c000700000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.458,
+   "mid": 0.47250000000000003,
    "share": 1.0,
-   "reward": 66.12197403225915,
+   "reward": 66.43058578760815,
    "fills": 0,
    "q": "Will the total domestic gross for \"Avengers: Doomsday\" be between $1.1B and $1.2"
   },
@@ -27393,16 +27393,16 @@
    "cash": 0.0,
    "mid": 0.48500000000000004,
    "share": 1.0,
-   "reward": 64.45245061903093,
+   "reward": 64.72782804232234,
    "fills": 0,
    "q": "Will the total domestic gross for \"Avengers: Doomsday\" be between $1.3B and $1.4"
   },
   "0x02aae516179133fb83c6cc60512c7c3e0c000700000000000000000000000300": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.48000000000000004,
+   "mid": 0.46,
    "share": 1.0,
-   "reward": 68.33838702827143,
+   "reward": 68.63928348973673,
    "fills": 0,
    "q": "Will the total domestic gross for \"Avengers: Doomsday\" be between $1.2B and $1.3"
   },
@@ -27436,9 +27436,9 @@
   "0x02f87f4711023671b0d8bc3ab8324deb25000900000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.455,
+   "mid": 0.48500000000000004,
    "share": 1.0,
-   "reward": 56.334685179695974,
+   "reward": 56.59162250331148,
    "fills": 0,
    "q": "Will the total domestic gross for \"Dune: Part Three\" be between $250M and $275M "
   },
@@ -27571,9 +27571,9 @@
   "0x0189f15702f1a57cf0560186f6a6e5f3d2000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.63,
-   "share": null,
-   "reward": 96.00712921366811,
+   "mid": 0.6799999999999999,
+   "share": 1.0,
+   "reward": 96.57031563703823,
    "fills": 0,
    "q": "Will NewJeans release a song before 2028?"
   },
@@ -27661,9 +27661,9 @@
   "0x01224b26c8367e59d9141ed2df333d3806000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.45999999999999996,
+   "mid": 0.45499999999999996,
    "share": 1.0,
-   "reward": 58.85216180472516,
+   "reward": 59.6236911930977,
    "fills": 0,
    "q": "Will Fabien Roussel receive more than 2.28% of the vote in the first round of th"
   },
@@ -27681,16 +27681,16 @@
    "cash": 0.0,
    "mid": 0.71,
    "share": 1.0,
-   "reward": 32.78917415373856,
+   "reward": 33.15472842048992,
    "fills": 0,
    "q": "Will Naomichi Suzuki win the 2027 Hokkaido gubernatorial election?"
   },
   "0x0285bf4298ba3460612e3b279cc95270f4008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.195,
-   "share": null,
-   "reward": 18.548023561128744,
+   "mid": 0.435,
+   "share": 1.0,
+   "reward": 18.89381906291941,
    "fills": 0,
    "q": "Will Partido Popular (PP) win the Castilla-La Mancha regional election?"
   },
@@ -27733,9 +27733,9 @@
   "0x02da7a29f23d9698cae982f0e2ca60f7fb008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.5549999999999999,
+   "mid": 0.55,
    "share": 1.0,
-   "reward": 24.167028110259118,
+   "reward": 24.557572644112838,
    "fills": 0,
    "q": "Will Partido Popular (PP) win the La Rioja regional election?"
   },
@@ -27744,7 +27744,7 @@
    "cash": 0.0,
    "mid": 0.205,
    "share": 1.0,
-   "reward": 20.99114824243851,
+   "reward": 21.222607058950274,
    "fills": 0,
    "q": "Will Ognjen Pribi\u0107evi\u0107 be the next Serbian Minister of Foreign Affairs?"
   },
@@ -27816,25 +27816,25 @@
    "cash": 0.0,
    "mid": 0.6,
    "share": 1.0,
-   "reward": 40.776691400433506,
+   "reward": 40.93099727810801,
    "fills": 0,
    "q": "Cloudflare warning details published by March 31, 2027?"
   },
   "0x01b9fe5f05a9d51441d3d83e6685c62d27000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.635,
+   "mid": 0.525,
    "share": 1.0,
-   "reward": 38.25246699678789,
+   "reward": 38.37893981045154,
    "fills": 0,
    "q": "Cloudflare warning details published by January 31, 2027?"
   },
   "0x01750327bc846fad7504d19f4a23b7e761000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.585,
+   "mid": 0.705,
    "share": 1.0,
-   "reward": 35.8999880856247,
+   "reward": 36.04041074468847,
    "fills": 0,
    "q": "Cloudflare warning details published by June 30, 2027?"
   },
@@ -27843,25 +27843,25 @@
    "cash": 0.0,
    "mid": 0.315,
    "share": 1.0,
-   "reward": 12.904213371485028,
+   "reward": 13.058519249159536,
    "fills": 0,
    "q": "Bitcoin puzzle #140 funds moved by December 31, 2027?"
   },
   "0x01011ba4b6ac43314312cb2021be849851000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.42,
+   "mid": 0.415,
    "share": 1.0,
-   "reward": 14.812787937718177,
+   "reward": 14.967093815392685,
    "fills": 0,
    "q": "Bitcoin puzzle #140 funds moved by December 31, 2028?"
   },
   "0x01c44b3824fcbb79008cffe9a619f4351e000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.245,
-   "share": 0.46936568029050535,
-   "reward": 11.53528829564584,
+   "mid": 0.24,
+   "share": null,
+   "reward": 11.544796167180227,
    "fills": 0,
    "q": "Will P-256 be broken by December 31, 2028?"
   },
@@ -27870,7 +27870,7 @@
    "cash": 0.0,
    "mid": 0.64,
    "share": 1.0,
-   "reward": 11.523050253505508,
+   "reward": 11.677356131180016,
    "fills": 0,
    "q": "BIP-360 merged into Bitcoin Core by December 31, 2028?"
   },
@@ -27878,8 +27878,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.245,
-   "share": 0.03633916554508749,
-   "reward": 11.164599409251538,
+   "share": null,
+   "reward": 11.165537295899227,
    "fills": 0,
    "q": "SHA-256 collision released by December 31, 2028?"
   },
@@ -27895,20 +27895,29 @@
   "0x010d096a18f22f08478fd91f799feff52c000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.27,
-   "share": 0.28883183568677795,
-   "reward": 2.4052723823664777,
+   "mid": 0.28500000000000003,
+   "share": null,
+   "reward": 2.408038900615603,
    "fills": 0,
    "q": "SHA-256 collision released by December 31, 2030?"
   },
   "0x019fc34bfd2bea503addb68da849586601000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.49,
+   "mid": 0.495,
    "share": 1.0,
-   "reward": 2.722219013450322,
+   "reward": 2.8765248911248316,
    "fills": 0,
    "q": "Will Pallas or Vesta be broken by June 30, 2027?"
+  },
+  "0x02558bcdbeeb203a57d844cc8f86861d4a008000000000000000000000000000": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.5,
+   "share": 1.0,
+   "reward": 0.3452021074460612,
+   "fills": 0,
+   "q": "Will the Bharatiya Janata Party (BJP) win the most seats in the next Goa Legisla"
   }
  },
  "history": [
@@ -130093,17 +130102,30 @@
    "w": 2993935
   },
   {
-   "ts": "2026-12-04T05:28:48.391111+00:00",
-   "dt_h": 0.153,
-   "reward_tick": 5.2802,
-   "reward_total": 67972.09,
+   "ts": "2026-12-04T05:29:48.654443+00:00",
+   "dt_h": 0.17,
+   "reward_tick": 5.8588,
+   "reward_total": 67972.67,
    "mm_value": -688.26,
-   "net": 67283.84,
-   "avg_share": 0.942,
+   "net": 67284.42,
+   "avg_share": 0.9369,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2993936
+  },
+  {
+   "ts": "2026-12-04T05:39:54.992503+00:00",
+   "dt_h": 0.171,
+   "reward_tick": 6.6223,
+   "reward_total": 67979.29,
+   "mm_value": -688.26,
+   "net": 67291.04,
+   "avg_share": 0.9814,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2993937
   }
  ],
  "fills": [
@@ -136039,8 +136061,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 67972.09377670236,
- "last_ts": 1796362128.3911111,
+ "reward_total": 67979.29467897794,
+ "last_ts": 1796362794.9925027,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -136051,8 +136073,8 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-04T05:28:48.391111+00:00",
-  "dt_h": 0.017,
+  "ts": "2026-12-04T05:39:54.992503+00:00",
+  "dt_h": 0.035,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
@@ -136110,7 +136132,7 @@
    },
    {
     "q": "Will Dune: Part Three win Best Sound at the 99th A",
-    "mid": 0.445,
+    "mid": 0.435,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -136123,7 +136145,7 @@
     "q": "Will Off Campus rank in Google\u2019s Top 5 Most Search",
     "mid": 0.815,
     "share": 1.0,
-    "earned": 0.001,
+    "earned": 0.0022,
     "inv": 0.0
    },
    {
@@ -136144,7 +136166,7 @@
    },
    {
     "q": "Will Croatia come in 3rd place at Eurovision 2027?",
-    "mid": 0.215,
+    "mid": 0.149,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -136153,264 +136175,244 @@
     "q": "Will Trump speak to Jensen Huang by December 31?",
     "mid": 0.835,
     "share": 1.0,
-    "earned": 0.0021,
+    "earned": 0.0044,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Bilohirya by January 31",
-    "mid": 0.335,
+    "mid": 0.34,
     "share": 1.0,
-    "earned": 0.0024,
+    "earned": 0.0051,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Jensen Huang by December 31, ",
-    "mid": 0.34,
+    "mid": 0.325,
     "share": 1.0,
-    "earned": 0.0021,
+    "earned": 0.0044,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Sam Altman by December 31, 20",
-    "mid": 0.48,
+    "mid": 0.47,
     "share": 1.0,
-    "earned": 0.0021,
+    "earned": 0.0044,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by January 31, ",
     "mid": 0.565,
     "share": 1.0,
-    "earned": 0.0024,
+    "earned": 0.0051,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by December 31,",
-    "mid": 0.3,
+    "mid": 0.29,
     "share": 1.0,
-    "earned": 0.0024,
+    "earned": 0.0051,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Lobkove by March 31, 20",
-    "mid": 0.645,
+    "mid": 0.635,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0051,
     "inv": 0.0
    },
    {
     "q": "Will any Uranium Enrichment % Cap (1+ Year) be in ",
     "mid": 0.355,
     "share": 1.0,
-    "earned": 0.0021,
+    "earned": 0.0044,
     "inv": 0.0
    },
    {
     "q": "Will a 6.0+ magnitude earthquake occur in Philippi",
     "mid": 0.41,
     "share": 1.0,
-    "earned": 0.0035,
+    "earned": 0.0073,
     "inv": 0.0
    },
    {
     "q": "Will Anthropic (ANT) 2027 revenue be above $120B?",
     "mid": 0.595,
     "share": 1.0,
-    "earned": 0.0277,
+    "earned": 0.0587,
     "inv": 0.0
    },
    {
     "q": "Will Anthropic (ANT) 2027 revenue be above $140B?",
     "mid": 0.565,
     "share": 1.0,
-    "earned": 0.0277,
+    "earned": 0.0587,
     "inv": 0.0
    },
    {
     "q": "Will Anthropic (ANT) 2027 revenue be above $160B?",
     "mid": 0.505,
     "share": 1.0,
-    "earned": 0.0277,
+    "earned": 0.0587,
     "inv": 0.0
    },
    {
     "q": "Will World Liberty Financial reach $0.020 by Decem",
     "mid": 0.505,
     "share": 1.0,
-    "earned": 0.0346,
+    "earned": 0.0734,
     "inv": 0.0
    },
    {
     "q": "Will There be 0-169 HE Grenade Kills at PGL Major ",
     "mid": 0.47,
     "share": 1.0,
-    "earned": 0.0118,
+    "earned": 0.0338,
     "inv": 0.0
    },
    {
     "q": "Will the total domestic gross for \"Avengers: Dooms",
-    "mid": 0.458,
+    "mid": 0.473,
     "share": 1.0,
-    "earned": 0.0277,
+    "earned": 0.0587,
     "inv": 0.0
    },
    {
     "q": "Will the total domestic gross for \"Avengers: Dooms",
     "mid": 0.485,
     "share": 1.0,
-    "earned": 0.027,
+    "earned": 0.0587,
     "inv": 0.0
    },
    {
     "q": "Will the total domestic gross for \"Avengers: Dooms",
-    "mid": 0.48,
+    "mid": 0.46,
     "share": 1.0,
-    "earned": 0.027,
+    "earned": 0.0572,
     "inv": 0.0
    },
    {
     "q": "Will the total domestic gross for \"Dune: Part Thre",
-    "mid": 0.455,
+    "mid": 0.485,
     "share": 1.0,
-    "earned": 0.0256,
+    "earned": 0.0514,
     "inv": 0.0
    },
    {
     "q": "Will Naomichi Suzuki win the 2027 Hokkaido guberna",
     "mid": 0.71,
     "share": 1.0,
-    "earned": 0.0325,
+    "earned": 0.0719,
     "inv": 0.0
    },
    {
     "q": "Will Partido Popular (PP) win the La Rioja regiona",
-    "mid": 0.555,
+    "mid": 0.55,
     "share": 1.0,
-    "earned": 0.0353,
+    "earned": 0.0719,
     "inv": 0.0
    },
    {
     "q": "Will Ognjen Pribi\u0107evi\u0107 be the next Serbian Ministe",
     "mid": 0.205,
     "share": 1.0,
-    "earned": 0.0208,
+    "earned": 0.044,
     "inv": 0.0
    },
    {
     "q": "Cloudflare warning details published by March 31, ",
     "mid": 0.6,
     "share": 1.0,
-    "earned": 0.0138,
+    "earned": 0.0294,
     "inv": 0.0
    },
    {
     "q": "Cloudflare warning details published by January 31",
-    "mid": 0.635,
+    "mid": 0.525,
     "share": 1.0,
-    "earned": 0.0138,
+    "earned": 0.0294,
     "inv": 0.0
    },
    {
     "q": "Cloudflare warning details published by June 30, 2",
-    "mid": 0.585,
+    "mid": 0.705,
     "share": 1.0,
-    "earned": 0.0138,
+    "earned": 0.0294,
     "inv": 0.0
    },
    {
     "q": "Will Fabien Roussel receive more than 2.28% of the",
-    "mid": 0.46,
+    "mid": 0.455,
     "share": 1.0,
-    "earned": 0.0692,
+    "earned": 0.1468,
     "inv": 0.0
    },
    {
     "q": "Bitcoin puzzle #140 funds moved by December 31, 20",
-    "mid": 0.42,
+    "mid": 0.415,
     "share": 1.0,
-    "earned": 0.0138,
-    "inv": 0.0
-   },
-   {
-    "q": "Will P-256 be broken by December 31, 2028?",
-    "mid": 0.245,
-    "share": 0.4694,
-    "earned": 0.0065,
+    "earned": 0.0294,
     "inv": 0.0
    },
    {
     "q": "BIP-360 merged into Bitcoin Core by December 31, 2",
     "mid": 0.64,
     "share": 1.0,
-    "earned": 0.0138,
-    "inv": 0.0
-   },
-   {
-    "q": "SHA-256 collision released by December 31, 2028?",
-    "mid": 0.245,
-    "share": 0.0363,
-    "earned": 0.0004,
+    "earned": 0.0294,
     "inv": 0.0
    },
    {
     "q": "Bitcoin puzzle #140 funds moved by December 31, 20",
     "mid": 0.315,
     "share": 1.0,
-    "earned": 0.0138,
-    "inv": 0.0
-   },
-   {
-    "q": "SHA-256 collision released by December 31, 2030?",
-    "mid": 0.27,
-    "share": 0.2888,
-    "earned": 0.0026,
+    "earned": 0.0294,
     "inv": 0.0
    },
    {
     "q": "Pedro S\u00e1nchez out as PM of Spain by January 22, 20",
-    "mid": 0.405,
-    "share": 1.0,
-    "earned": 0.0471,
+    "mid": 0.4,
+    "share": 0.2929,
+    "earned": 0.0408,
     "inv": 0.0
    },
    {
     "q": "Will Pallas or Vesta be broken by June 30, 2027?",
-    "mid": 0.49,
+    "mid": 0.495,
     "share": 1.0,
-    "earned": 0.0138,
+    "earned": 0.0294,
+    "inv": 0.0
+   },
+   {
+    "q": "Will NewJeans release a song before 2028?",
+    "mid": 0.68,
+    "share": 1.0,
+    "earned": 0.1468,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the Bharatiya Janata Party (BJP) win the most",
+    "mid": 0.5,
+    "share": 1.0,
+    "earned": 0.0954,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Partido Popular (PP) win the Castilla-La Manc",
+    "mid": 0.435,
+    "share": 1.0,
+    "earned": 0.0543,
     "inv": 0.0
    }
   ],
-  "reward_tick": 0.568,
-  "reward_total": 67972.09,
+  "reward_tick": 1.4345,
+  "reward_total": 67979.29,
   "mm_value": -688.26,
-  "net": 67283.84,
-  "avg_share": 0.942,
+  "net": 67291.04,
+  "avg_share": 0.9814,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-13T05:03:40.915935+00:00",
-   "swapped": 6,
-   "out": [
-    "Will DeSean Bishop be the 2026 D1 Rushing Yards Le",
-    "Will \"Dune: Part Three\" score at least 88 on the R",
-    "Will the Bank of Korea increase the base rate by 2",
-    "Will Meta be the #3 AI Lab at the end of January 2",
-    "Will the Bank of Korea make no change to the base ",
-    "Will Jensen Huang publicly testify before Congress"
-   ],
-   "in": [
-    "Will the Ornn H200 Index be at least $7.50 on Dece",
-    "Will Japan's core CPI increase by between 2.0 and ",
-    "Will Jensen Huang publicly testify before Congress",
-    "Will the Ornn H100 Index be between $3.00 and $3.5",
-    "Will another result occur for the next governing c",
-    "Will the Ornn H100 Index be between $3.50 and $4.0"
-   ]
-  },
   {
    "ts": "2026-11-13T06:04:05.454412+00:00",
    "swapped": 6,
@@ -144730,7 +144732,21 @@
     "Pedro S\u00e1nchez out as PM of Spain by January 22, 20",
     "Will Pallas or Vesta be broken by June 30, 2027?"
    ]
+  },
+  {
+   "ts": "2026-12-04T05:31:48.399433+00:00",
+   "swapped": 3,
+   "out": [
+    "SHA-256 collision released by December 31, 2028?",
+    "SHA-256 collision released by December 31, 2030?",
+    "Will P-256 be broken by December 31, 2028?"
+   ],
+   "in": [
+    "Will NewJeans release a song before 2028?",
+    "Will the Bharatiya Janata Party (BJP) win the most",
+    "Will Partido Popular (PP) win the Castilla-La Manc"
+   ]
   }
  ],
- "reviewed_at": 1796358648.4299955
+ "reviewed_at": 1796362308.399433
 }

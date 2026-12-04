@@ -518,7 +518,7 @@
    "question": "Will the total domestic gross for \"Avengers: Doomsday\" be between $1.1B and $1.2B by January 31?",
    "yes": "1206570793693015610400860493116824296341148509532835086013091617803675369984",
    "no": "1206570793693015610400860493116824296341148509532835086013091617803675369985",
-   "rate": 36.0,
+   "rate": 37.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -533,7 +533,7 @@
    "question": "Will the total domestic gross for \"Avengers: Doomsday\" be between $1.3B and $1.4B by January 31?",
    "yes": "1206570793693015610400860493116824296341148509532835086013091617803675370496",
    "no": "1206570793693015610400860493116824296341148509532835086013091617803675370497",
-   "rate": 31.0,
+   "rate": 36.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -563,7 +563,7 @@
    "question": "Will the total domestic gross for \"Dune: Part Three\" be between $250M and $275M by January 31?",
    "yes": "1343682206965047058727021154822193045632021220663122641302591132092275360256",
    "no": "1343682206965047058727021154822193045632021220663122641302591132092275360257",
-   "rate": 36.0,
+   "rate": 37.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -578,7 +578,7 @@
    "question": "Will Partido Popular (PP) win the La Rioja regional election?",
    "yes": "1290641501211252890645587542683020998779170645211472080725866360762896744448",
    "no": "1290641501211252890645587542683020998779170645211472080725866360762896744449",
-   "rate": 38.0,
+   "rate": 40.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -653,7 +653,7 @@
    "question": "Will Partido Popular (PP) win the Castilla-La Mancha regional election?",
    "yes": "1140936385774843383505911034549536115216833154571909088837780899024655614208",
    "no": "1140936385774843383505911034549536115216833154571909088837780899024655614209",
-   "rate": 45.0,
+   "rate": 46.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -683,7 +683,7 @@
    "question": "Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs?",
    "yes": "1246704992065353380247163256117151215204591256064857156170645871612290662656",
    "no": "1246704992065353380247163256117151215204591256064857156170645871612290662657",
-   "rate": 72.0,
+   "rate": 61.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -698,7 +698,7 @@
    "question": "Will the December 2026 unemployment rate be 4.0%?",
    "yes": "1098069470278714115969738462176559148352210071892986462747126919979692196352",
    "no": "1098069470278714115969738462176559148352210071892986462747126919979692196353",
-   "rate": 67.0,
+   "rate": 69.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
@@ -754,21 +754,6 @@
    "rate0": 51.0
   },
   {
-   "cond": "0x028d84046d69f2486c8d910b8b7eda8218008000000000000000000000000000",
-   "question": "Will Ildefonso Castro be the next Spanish Minister of Foreign Affairs?",
-   "yes": "1154662283180471610362556145978146788189221692411134827874995590867915374592",
-   "no": "1154662283180471610362556145978146788189221692411134827874995590867915374593",
-   "rate": 50.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 66.0,
-   "end": "2027-04-01T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 66.0
-  },
-  {
    "cond": "0x02961e1c301b2cb0bea37b134002f53793008000000000000000000000000000",
    "question": "Will Uni\u00f3n del Pueblo Navarro (UPN) win the Navarre regional election?",
    "yes": "1169860569218369793886640955209054586176720928372385128900310944430744928256",
@@ -797,6 +782,21 @@
    "end": "2027-04-01T03:59:00Z",
    "share0": 1.0,
    "rate0": 60.0
+  },
+  {
+   "cond": "0x02b3bf346bd01829e56cad65f2166aa7ff008000000000000000000000000000",
+   "question": "P vs BQP proven unequal by end of 2027?",
+   "yes": "1222210968585347536274755874169364497593000696791930520549707482870411427840",
+   "no": "1222210968585347536274755874169364497593000696791930520549707482870411427841",
+   "rate": 735.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.099999999999998,
+   "est_reward_day": 735.0,
+   "end": "2028-01-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 735.0
   }
  ],
  "positions": {
@@ -4523,7 +4523,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.477,
+   "mid": 0.4775,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -24045,7 +24045,7 @@
    "cash": 0.0,
    "mid": 0.8,
    "share": 1.0,
-   "reward": 37.14564682955731,
+   "reward": 37.16003970973382,
    "fills": 0,
    "q": "Will Off Campus rank in Google\u2019s Top 5 Most Searched TV Shows of 2026?"
   },
@@ -24313,7 +24313,7 @@
   "0x10607f24543541a30a9f857fc854a93251638d08652c80bf94b201e626e4a5ff": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.158,
+   "mid": 0.1615,
    "share": 1.0,
    "reward": 2.2525113925117033,
    "fills": 0,
@@ -25656,7 +25656,7 @@
    "cash": 0.0,
    "mid": 0.7949999999999999,
    "share": 1.0,
-   "reward": 31.533813546170325,
+   "reward": 31.56259930652333,
    "fills": 0,
    "q": "Will Trump speak to Jensen Huang by December 31?"
   },
@@ -25933,9 +25933,9 @@
   "0xd048dcc10550c39b05edb4906e9c567b60f50ea56579c8708004c81f163985e6": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.395,
+   "mid": 0.39999999999999997,
    "share": 1.0,
-   "reward": 30.16275736583756,
+   "reward": 30.196340752916075,
    "fills": 0,
    "q": "Will Russia capture all of Bilohirya by January 31, 2027?"
   },
@@ -26014,9 +26014,9 @@
   "0xacbf0646e778be3fc5fa682fffcb6bdacb1f6a4527274dd6b90bfa675f55f103": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.22,
+   "mid": 0.25,
    "share": 1.0,
-   "reward": 20.452180867089346,
+   "reward": 20.47119242617009,
    "fills": 0,
    "q": "Will Trump meet with Jensen Huang by December 31, 2026?"
   },
@@ -26052,7 +26052,7 @@
    "cash": 0.0,
    "mid": 0.535,
    "share": 1.0,
-   "reward": 18.96516054166134,
+   "reward": 18.993946302014347,
    "fills": 0,
    "q": "Will Trump meet with Sam Altman by December 31, 2026?"
   },
@@ -26160,7 +26160,7 @@
    "cash": 0.0,
    "mid": 0.315,
    "share": 1.0,
-   "reward": 23.877172914082674,
+   "reward": 23.91075630116119,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by January 31, 2027?"
   },
@@ -26169,16 +26169,16 @@
    "cash": 0.0,
    "mid": 0.25,
    "share": 1.0,
-   "reward": 24.617888398723842,
+   "reward": 24.651471785802357,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by December 31, 2026?"
   },
   "0x281b46e94032429941e1ab9479f11fe483e3d171818fc8bd6c4c59563e663bc3": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.465,
+   "mid": 0.46,
    "share": 1.0,
-   "reward": 24.69205155463698,
+   "reward": 24.725634941715494,
    "fills": 0,
    "q": "Will Russia capture all of Lobkove by March 31, 2027?"
   },
@@ -26212,9 +26212,9 @@
   "0xa7eca903e0ef4fdf663244851e63c46925b73a6fca58bf34e154ba362462565f": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.44,
+   "mid": 0.4395,
    "share": 1.0,
-   "reward": 126.920397625589,
+   "reward": 127.07392168080504,
    "fills": 0,
    "q": "Will There be 0-169 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -26340,7 +26340,7 @@
    "cash": 0.0,
    "mid": 0.36,
    "share": 1.0,
-   "reward": 24.445618230120953,
+   "reward": 24.47440399047396,
    "fills": 0,
    "q": "Will any Uranium Enrichment % Cap (1+ Year) be in a US-Iran deal before 2028?"
   },
@@ -26502,7 +26502,7 @@
    "cash": 0.0,
    "mid": 0.375,
    "share": 1.0,
-   "reward": 20.917541089250555,
+   "reward": 20.96551735650557,
    "fills": 0,
    "q": "Will a 6.0+ magnitude earthquake occur in Philippines this month?"
   },
@@ -26815,27 +26815,27 @@
   "0x011a3b548a8e36bf5cd3d9405f943ac749000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.595,
-   "share": 1.0,
-   "reward": 141.99608823955035,
+   "mid": 0.605,
+   "share": 0.7169523163074832,
+   "reward": 142.359979374801,
    "fills": 0,
    "q": "Will Anthropic (ANT) 2027 revenue be above $120B?"
   },
   "0x011c58992146daa27241351d95fd6d059c000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.565,
-   "share": 1.0,
-   "reward": 141.4649267006801,
+   "mid": 0.42000000000000004,
+   "share": 0.11535836177474411,
+   "reward": 141.7865394691137,
    "fills": 0,
    "q": "Will Anthropic (ANT) 2027 revenue be above $140B?"
   },
   "0x0103d15858abf892b147761156318bdc61000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.5,
+   "mid": 0.495,
    "share": 1.0,
-   "reward": 139.11971489047554,
+   "reward": 139.50352502851564,
    "fills": 0,
    "q": "Will Anthropic (ANT) 2027 revenue be above $160B?"
   },
@@ -26914,9 +26914,9 @@
   "0x0156ce87738d8f80742c8d3bc0cf5280c8000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.54,
+   "mid": 0.535,
    "share": 1.0,
-   "reward": 164.54307449427174,
+   "reward": 165.02283716682186,
    "fills": 0,
    "q": "Will World Liberty Financial reach $0.020 by December 31, 2026?"
   },
@@ -27382,27 +27382,27 @@
   "0x02aae516179133fb83c6cc60512c7c3e0c000700000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.48800000000000004,
+   "mid": 0.47600000000000003,
    "share": 1.0,
-   "reward": 90.65986346205649,
+   "reward": 90.9892295065276,
    "fills": 0,
    "q": "Will the total domestic gross for \"Avengers: Doomsday\" be between $1.1B and $1.2"
   },
   "0x02aae516179133fb83c6cc60512c7c3e0c000700000000000000000000000400": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.46499999999999997,
+   "mid": 0.5,
    "share": 1.0,
-   "reward": 86.38946978421119,
+   "reward": 86.66005542786027,
    "fills": 0,
    "q": "Will the total domestic gross for \"Avengers: Doomsday\" be between $1.3B and $1.4"
   },
   "0x02aae516179133fb83c6cc60512c7c3e0c000700000000000000000000000300": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.43999999999999995,
+   "mid": 0.44999999999999996,
    "share": 1.0,
-   "reward": 93.03372096567527,
+   "reward": 93.32749623407102,
    "fills": 0,
    "q": "Will the total domestic gross for \"Avengers: Doomsday\" be between $1.2B and $1.3"
   },
@@ -27436,9 +27436,9 @@
   "0x02f87f4711023671b0d8bc3ab8324deb25000900000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.46,
+   "mid": 0.505,
    "share": 1.0,
-   "reward": 81.09528735663326,
+   "reward": 81.39904760137749,
    "fills": 0,
    "q": "Will the total domestic gross for \"Dune: Part Three\" be between $250M and $275M "
   },
@@ -27690,7 +27690,7 @@
    "cash": 0.0,
    "mid": 0.455,
    "share": 1.0,
-   "reward": 50.00564443114147,
+   "reward": 50.44702608988761,
    "fills": 0,
    "q": "Will Partido Popular (PP) win the Castilla-La Mancha regional election?"
   },
@@ -27699,7 +27699,7 @@
    "cash": 0.0,
    "mid": 0.455,
    "share": 1.0,
-   "reward": 11.894432995564943,
+   "reward": 12.460552949174119,
    "fills": 0,
    "q": "Will Rolando Figueroa win the 2027 Neuqu\u00e9n gubernatorial election?"
   },
@@ -27735,7 +27735,7 @@
    "cash": 0.0,
    "mid": 0.565,
    "share": 1.0,
-   "reward": 53.63454517443706,
+   "reward": 54.01835531247718,
    "fills": 0,
    "q": "Will Partido Popular (PP) win the La Rioja regional election?"
   },
@@ -27796,9 +27796,9 @@
   "0x019cf0b7901bc707df43766172b2ff0973000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.46,
+   "mid": 0.455,
    "share": 1.0,
-   "reward": 79.23842126848864,
+   "reward": 79.8141364755488,
    "fills": 0,
    "q": "Cloudflare warning finding revealed as Anthropic's by March 31?"
   },
@@ -27823,9 +27823,9 @@
   "0x01b9fe5f05a9d51441d3d83e6685c62d27000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.505,
+   "mid": 0.5,
    "share": 1.0,
-   "reward": 51.603779410662604,
+   "reward": 51.79568447968266,
    "fills": 0,
    "q": "Cloudflare warning details published by January 31, 2027?"
   },
@@ -27841,9 +27841,9 @@
   "0x01784f071ee1d89c90ef4c7d20b56aad6f000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.54,
+   "mid": 0.56,
    "share": 1.0,
-   "reward": 27.537200642789532,
+   "reward": 27.66394436999451,
    "fills": 0,
    "q": "Bitcoin puzzle #140 funds moved by December 31, 2027?"
   },
@@ -27868,9 +27868,9 @@
   "0x01903efdc16e1247ac7ea8021b658d4c8e000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.36000000000000004,
+   "mid": 0.35500000000000004,
    "share": 1.0,
-   "reward": 26.298487401752023,
+   "reward": 26.490392470772086,
    "fills": 0,
    "q": "BIP-360 merged into Bitcoin Core by December 31, 2028?"
   },
@@ -27886,9 +27886,9 @@
   "0x013044e954f5bcbdd47220e11664cd7f4d000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.735,
+   "mid": 0.5700000000000001,
    "share": 1.0,
-   "reward": 7.875279702806921,
+   "reward": 8.409334333139444,
    "fills": 0,
    "q": "Cloudflare warning finding revealed as OpenAI's by March 31?"
   },
@@ -27906,7 +27906,7 @@
    "cash": 0.0,
    "mid": 0.465,
    "share": 1.0,
-   "reward": 17.59541870880394,
+   "reward": 17.787323777824003,
    "fills": 0,
    "q": "Will Pallas or Vesta be broken by June 30, 2027?"
   },
@@ -27924,7 +27924,7 @@
    "cash": 0.0,
    "mid": 0.54,
    "share": 1.0,
-   "reward": 22.55470899812798,
+   "reward": 23.140019458639163,
    "fills": 0,
    "q": "Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs?"
   },
@@ -27960,7 +27960,7 @@
    "cash": 0.0,
    "mid": 0.42,
    "share": 1.0,
-   "reward": 23.06814320071984,
+   "reward": 23.557501126720997,
    "fills": 0,
    "q": "Will Emir Zild\u017eovi\u0107 be the next Serbian Minister of Finance?"
   },
@@ -28012,9 +28012,9 @@
   "0x026d7c3c549504e187dd630aa95338502a008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.32999999999999996,
+   "mid": 0.32499999999999996,
    "share": 1.0,
-   "reward": 12.134020447861042,
+   "reward": 12.796092935980246,
    "fills": 0,
    "q": "Will the December 2026 unemployment rate be 4.0%?"
   },
@@ -28039,18 +28039,18 @@
   "0x02e72103a4279011127831f1fa95da0bfa008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.5800000000000001,
+   "mid": 0.585,
    "share": 1.0,
-   "reward": 10.318813495343479,
+   "reward": 10.808171421344634,
    "fills": 0,
    "q": "Will Yuji Kuroiwa win the 2027 Kanagawa gubernatorial election?"
   },
   "0x028d84046d69f2486c8d910b8b7eda8218008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.615,
-   "share": 1.0,
-   "reward": 8.530602310001846,
+   "mid": 0.5700000000000001,
+   "share": null,
+   "reward": 8.553687152153232,
    "fills": 0,
    "q": "Will Ildefonso Castro be the next Spanish Minister of Foreign Affairs?"
   },
@@ -28068,9 +28068,18 @@
    "cash": 0.0,
    "mid": 0.64,
    "share": 1.0,
-   "reward": 4.5480003460882985,
+   "reward": 5.114120299697474,
    "fills": 0,
    "q": "Will Uni\u00f3n del Pueblo Navarro (UPN) win the Navarre regional election?"
+  },
+  "0x02b3bf346bd01829e56cad65f2166aa7ff008000000000000000000000000000": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.15,
+   "share": 0.3583373148590548,
+   "reward": 1.5315717882580229,
+   "fills": 0,
+   "q": "P vs BQP proven unequal by end of 2027?"
   }
  },
  "history": [
@@ -131670,6 +131679,32 @@
    "fills_total": 659,
    "rebalanced": false,
    "w": 2994044
+  },
+  {
+   "ts": "2026-12-04T23:39:46.661403+00:00",
+   "dt_h": 0.165,
+   "reward_tick": 6.5759,
+   "reward_total": 68656.64,
+   "mm_value": -688.26,
+   "net": 67968.39,
+   "avg_share": 0.9954,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2994045
+  },
+  {
+   "ts": "2026-12-04T23:43:46.572061+00:00",
+   "dt_h": 0.068,
+   "reward_tick": 4.1765,
+   "reward_total": 68660.82,
+   "mm_value": -688.26,
+   "net": 67972.56,
+   "avg_share": 0.9524,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2994046
   }
  ],
  "fills": [
@@ -137605,8 +137640,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 68650.06564221682,
- "last_ts": 1796426997.5421631,
+ "reward_total": 68660.81821763015,
+ "last_ts": 1796427826.5720613,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -137617,7 +137652,7 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-04T23:29:57.542163+00:00",
+  "ts": "2026-12-04T23:43:46.572061+00:00",
   "dt_h": 0.017,
   "markets": [
    {
@@ -137710,7 +137745,7 @@
    },
    {
     "q": "Will Croatia come in 3rd place at Eurovision 2027?",
-    "mid": 0.158,
+    "mid": 0.162,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -137724,16 +137759,16 @@
    },
    {
     "q": "Will Russia capture all of Bilohirya by January 31",
-    "mid": 0.395,
+    "mid": 0.4,
     "share": 1.0,
     "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Jensen Huang by December 31, ",
-    "mid": 0.22,
+    "mid": 0.25,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
@@ -137759,7 +137794,7 @@
    },
    {
     "q": "Will Russia capture all of Lobkove by March 31, 20",
-    "mid": 0.465,
+    "mid": 0.46,
     "share": 1.0,
     "earned": 0.0024,
     "inv": 0.0
@@ -137780,30 +137815,30 @@
    },
    {
     "q": "Will Anthropic (ANT) 2027 revenue be above $120B?",
-    "mid": 0.595,
-    "share": 1.0,
-    "earned": 0.0278,
+    "mid": 0.605,
+    "share": 0.717,
+    "earned": 0.0199,
     "inv": 0.0
    },
    {
     "q": "Will Anthropic (ANT) 2027 revenue be above $140B?",
-    "mid": 0.565,
-    "share": 1.0,
-    "earned": 0.0278,
+    "mid": 0.42,
+    "share": 0.1154,
+    "earned": 0.0032,
     "inv": 0.0
    },
    {
     "q": "Will Anthropic (ANT) 2027 revenue be above $160B?",
-    "mid": 0.5,
+    "mid": 0.495,
     "share": 1.0,
-    "earned": 0.0278,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will World Liberty Financial reach $0.020 by Decem",
-    "mid": 0.54,
+    "mid": 0.535,
     "share": 1.0,
-    "earned": 0.0347,
+    "earned": 0.0346,
     "inv": 0.0
    },
    {
@@ -137815,56 +137850,56 @@
    },
    {
     "q": "Will the total domestic gross for \"Avengers: Dooms",
-    "mid": 0.488,
+    "mid": 0.476,
     "share": 1.0,
-    "earned": 0.025,
+    "earned": 0.0256,
     "inv": 0.0
    },
    {
     "q": "Will the total domestic gross for \"Avengers: Dooms",
-    "mid": 0.465,
+    "mid": 0.5,
     "share": 1.0,
-    "earned": 0.0215,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will the total domestic gross for \"Avengers: Dooms",
-    "mid": 0.44,
+    "mid": 0.45,
     "share": 1.0,
-    "earned": 0.0229,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will the total domestic gross for \"Dune: Part Thre",
-    "mid": 0.46,
+    "mid": 0.505,
     "share": 1.0,
-    "earned": 0.025,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Partido Popular (PP) win the La Rioja regiona",
     "mid": 0.565,
     "share": 1.0,
-    "earned": 0.0264,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Cloudflare warning details published by January 31",
-    "mid": 0.505,
+    "mid": 0.5,
     "share": 1.0,
     "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "BIP-360 merged into Bitcoin Core by December 31, 2",
-    "mid": 0.36,
+    "mid": 0.355,
     "share": 1.0,
     "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Bitcoin puzzle #140 funds moved by December 31, 20",
-    "mid": 0.54,
+    "mid": 0.56,
     "share": 1.0,
     "earned": 0.0139,
     "inv": 0.0
@@ -137880,107 +137915,83 @@
     "q": "Will Partido Popular (PP) win the Castilla-La Manc",
     "mid": 0.455,
     "share": 1.0,
-    "earned": 0.0313,
+    "earned": 0.0319,
     "inv": 0.0
    },
    {
     "q": "Will Emir Zild\u017eovi\u0107 be the next Serbian Minister o",
     "mid": 0.42,
     "share": 1.0,
-    "earned": 0.0354,
+    "earned": 0.0353,
     "inv": 0.0
    },
    {
     "q": "Will Aleksandar Baucal be the next Serbian Ministe",
     "mid": 0.54,
     "share": 1.0,
-    "earned": 0.05,
+    "earned": 0.0423,
     "inv": 0.0
    },
    {
     "q": "Will the December 2026 unemployment rate be 4.0%?",
-    "mid": 0.33,
+    "mid": 0.325,
     "share": 1.0,
-    "earned": 0.0465,
+    "earned": 0.0478,
     "inv": 0.0
    },
    {
     "q": "Will Rolando Figueroa win the 2027 Neuqu\u00e9n guberna",
     "mid": 0.455,
     "share": 1.0,
-    "earned": 0.041,
+    "earned": 0.0409,
     "inv": 0.0
    },
    {
     "q": "Cloudflare warning finding revealed as Anthropic's",
-    "mid": 0.46,
+    "mid": 0.455,
     "share": 1.0,
-    "earned": 0.0417,
+    "earned": 0.0416,
     "inv": 0.0
    },
    {
     "q": "Will Yuji Kuroiwa win the 2027 Kanagawa gubernator",
-    "mid": 0.58,
+    "mid": 0.585,
     "share": 1.0,
-    "earned": 0.0354,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Ildefonso Castro be the next Spanish Minister",
-    "mid": 0.615,
-    "share": 1.0,
-    "earned": 0.0347,
+    "earned": 0.0353,
     "inv": 0.0
    },
    {
     "q": "Will Uni\u00f3n del Pueblo Navarro (UPN) win the Navarr",
     "mid": 0.64,
     "share": 1.0,
-    "earned": 0.041,
+    "earned": 0.0409,
     "inv": 0.0
    },
    {
     "q": "Cloudflare warning finding revealed as OpenAI's by",
-    "mid": 0.735,
+    "mid": 0.57,
     "share": 1.0,
-    "earned": 0.0417,
+    "earned": 0.0416,
+    "inv": 0.0
+   },
+   {
+    "q": "P vs BQP proven unequal by end of 2027?",
+    "mid": 0.15,
+    "share": 0.3583,
+    "earned": 0.0,
     "inv": 0.0
    }
   ],
-  "reward_tick": 0.7247,
-  "reward_total": 68650.07,
+  "reward_tick": 0.5854,
+  "reward_total": 68660.82,
   "mm_value": -688.26,
-  "net": 67961.81,
-  "avg_share": 1.0,
+  "net": 67972.56,
+  "avg_share": 0.9524,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-13T23:14:21.904310+00:00",
-   "swapped": 8,
-   "out": [
-    "Will the Ornn A100 Index be between $0.75 and $1.0",
-    "Will Fall on Me - Angelique Kidjo & PJ Morton win ",
-    "Will Who's Dat Girl - Ayra Starr & Rema win Best G",
-    "Will The Mountain - Gorillaz feat. Dennis Hopper, ",
-    "Will La Vida Era Mas Corta - Milo J win Best Latin",
-    "Will Social Democratic Party win the most seats in",
-    "Will MORNING DEW (DONK) (Remix) - Beyonce feat. JA",
-    "Will Radiohead perform at Coachella 2027?"
-   ],
-   "in": [
-    "Will The Boy Who Played the Harp - Dave win Best R",
-    "Will Son Of Spergy - Daniel Caesar win Best Progre",
-    "Will Therapy at the Club - FLO win Best Progressiv",
-    "Will MUDA - Carin Leon win Best Musica Mexicana Al",
-    "Will Michelle Pfeiffer win Best Supporting Actress",
-    "Jumper listed on Upbit within 30 days of TGE?",
-    "Will BERNARR. - Durand Bernarr win Best Progressiv",
-    "Will Metamorfosis - Yahritza Y Su Esencia win Best"
-   ]
-  },
   {
    "ts": "2026-11-14T00:14:31.530771+00:00",
    "swapped": 4,
@@ -146132,7 +146143,17 @@
    "swapped": 0,
    "out": [],
    "in": []
+  },
+  {
+   "ts": "2026-12-04T23:39:46.661403+00:00",
+   "swapped": 1,
+   "out": [
+    "Will Ildefonso Castro be the next Spanish Minister"
+   ],
+   "in": [
+    "P vs BQP proven unequal by end of 2027?"
+   ]
   }
  ],
- "reviewed_at": 1796423937.5336206
+ "reviewed_at": 1796427586.661403
 }

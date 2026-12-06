@@ -589,21 +589,6 @@
    "rate0": 69.0
   },
   {
-   "cond": "0x01b3b439de8da32d8899d0e575613e7ded000000000000000000000000000000",
-   "question": "Will Trump pardon Eric Adams before 2028?",
-   "yes": "769822347675574515222444175564436199950772293031298130701307996789865971712",
-   "no": "769822347675574515222444175564436199950772293031298130701307996789865971713",
-   "rate": 50.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 50.0,
-   "end": "2028-01-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 50.0
-  },
-  {
    "cond": "0x01148fe15cae5e598570c5918311046fce000000000000000000000000000000",
    "question": "Will John Kelly advance to the runoff in the 2027 Chicago mayoral election?",
    "yes": "488642815354887130341447412779675624398421198948723230967216227157985460224",
@@ -797,6 +782,21 @@
    "end": "2027-04-01T03:59:00Z",
    "share0": 1.0,
    "rate0": 40.0
+  },
+  {
+   "cond": "0x020d05256c8a7118c1389f82cbc76e4d35008000000000000000000000000200",
+   "question": "Will the ECB make no change to the deposit facility rate at the April meeting?",
+   "yes": "927630226689091557242811096067996585173027424790114541940201304156209676800",
+   "no": "927630226689091557242811096067996585173027424790114541940201304156209676801",
+   "rate": 70.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.1,
+   "est_reward_day": 70.0,
+   "end": "2027-04-29T23:59:00Z",
+   "share0": 1.0,
+   "rate0": 70.0
   }
  ],
  "positions": {
@@ -4129,7 +4129,7 @@
   "0xfafaa706aa77ca7becd5741282e7455659580cbfe62a3881d5020b4b453d5753": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.43500000000000005,
+   "mid": 0.43000000000000005,
    "share": 1.0,
    "reward": 9.29485488192705,
    "fills": 0,
@@ -24045,7 +24045,7 @@
    "cash": 0.0,
    "mid": 0.7,
    "share": 1.0,
-   "reward": 38.66509814874352,
+   "reward": 38.675704968428654,
    "fills": 0,
    "q": "Will Off Campus rank in Google\u2019s Top 5 Most Searched TV Shows of 2026?"
   },
@@ -24313,7 +24313,7 @@
   "0x10607f24543541a30a9f857fc854a93251638d08652c80bf94b201e626e4a5ff": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.2085,
+   "mid": 0.216,
    "share": 1.0,
    "reward": 2.2525113925117033,
    "fills": 0,
@@ -25116,7 +25116,7 @@
    "cash": 0.0,
    "mid": 0.16,
    "share": 0.5258245177349101,
-   "reward": 30.509918853427934,
+   "reward": 30.528509939580058,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 36+ b"
   },
@@ -25618,9 +25618,9 @@
   "0xd090acdd6723110e5cc33f7a8121519791d59802f6d6bd4e6086d3cb071f23f3": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.265,
+   "mid": 0.26,
    "share": 1.0,
-   "reward": 1.1460443763829307,
+   "reward": 1.1727001210312813,
    "fills": 0,
    "q": "Will Japan Q4 GDP growth (annualized) be between 0.8% and 1.6%?"
   },
@@ -25656,7 +25656,7 @@
    "cash": 0.0,
    "mid": 0.69,
    "share": 1.0,
-   "reward": 34.530536534532466,
+   "reward": 34.551750173902725,
    "fills": 0,
    "q": "Will Trump speak to Jensen Huang by December 31?"
   },
@@ -25935,7 +25935,7 @@
    "cash": 0.0,
    "mid": 0.41,
    "share": 1.0,
-   "reward": 33.65993069324936,
+   "reward": 33.68467993918133,
    "fills": 0,
    "q": "Will Russia capture all of Bilohirya by January 31, 2027?"
   },
@@ -26014,9 +26014,9 @@
   "0xacbf0646e778be3fc5fa682fffcb6bdacb1f6a4527274dd6b90bfa675f55f103": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.22499999999999998,
+   "mid": 0.245,
    "share": 1.0,
-   "reward": 23.405965358774022,
+   "reward": 23.425102314735614,
    "fills": 0,
    "q": "Will Trump meet with Jensen Huang by December 31, 2026?"
   },
@@ -26052,7 +26052,7 @@
    "cash": 0.0,
    "mid": 0.55,
    "share": 1.0,
-   "reward": 21.995206043019294,
+   "reward": 22.01641968238957,
    "fills": 0,
    "q": "Will Trump meet with Sam Altman by December 31, 2026?"
   },
@@ -26158,18 +26158,18 @@
   "0x289e6de99db019aa0178c1d14094073ef4f8682318257728f392ff9c6a312045": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.325,
+   "mid": 0.32,
    "share": 1.0,
-   "reward": 27.427413507564886,
+   "reward": 27.452162753496868,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by January 31, 2027?"
   },
   "0x1678e14f1b435578807e493830fad7bb8954d27f0d0ac5325262ec9f8550faca": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.27,
+   "mid": 0.275,
    "share": 1.0,
-   "reward": 28.15842021109062,
+   "reward": 28.1831694570226,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by December 31, 2026?"
   },
@@ -26178,7 +26178,7 @@
    "cash": 0.0,
    "mid": 0.665,
    "share": 1.0,
-   "reward": 28.160353678769958,
+   "reward": 28.18510292470194,
    "fills": 0,
    "q": "Will Russia capture all of Lobkove by March 31, 2027?"
   },
@@ -26214,7 +26214,7 @@
    "cash": 0.0,
    "mid": 0.443,
    "share": 1.0,
-   "reward": 143.05757268275255,
+   "reward": 143.17778330585077,
    "fills": 0,
    "q": "Will There be 0-169 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -26340,7 +26340,7 @@
    "cash": 0.0,
    "mid": 0.36,
    "share": 1.0,
-   "reward": 27.44467169976061,
+   "reward": 27.46588533913089,
    "fills": 0,
    "q": "Will any Uranium Enrichment % Cap (1+ Year) be in a US-Iran deal before 2028?"
   },
@@ -27420,7 +27420,7 @@
    "cash": 0.0,
    "mid": 0.468,
    "share": 1.0,
-   "reward": 43.59025627710707,
+   "reward": 43.943816933278235,
    "fills": 0,
    "q": "Will Team Falcons make a CS2 roster change before IEM Krak\u00f3w 2027?"
   },
@@ -27690,7 +27690,7 @@
    "cash": 0.0,
    "mid": 0.245,
    "share": 1.0,
-   "reward": 62.021224790753465,
+   "reward": 62.37744346874058,
    "fills": 0,
    "q": "Will Partido Popular (PP) win the Castilla-La Mancha regional election?"
   },
@@ -27735,7 +27735,7 @@
    "cash": 0.0,
    "mid": 0.595,
    "share": 1.0,
-   "reward": 92.50030237006399,
+   "reward": 92.76900846875407,
    "fills": 0,
    "q": "Will Partido Popular (PP) win the La Rioja regional election?"
   },
@@ -27823,9 +27823,9 @@
   "0x01b9fe5f05a9d51441d3d83e6685c62d27000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.38999999999999996,
+   "mid": 0.38499999999999995,
    "share": 1.0,
-   "reward": 71.52954249531913,
+   "reward": 71.67096675778761,
    "fills": 0,
    "q": "Cloudflare warning details published by January 31, 2027?"
   },
@@ -27843,7 +27843,7 @@
    "cash": 0.0,
    "mid": 0.5900000000000001,
    "share": 1.0,
-   "reward": 46.23298382633464,
+   "reward": 46.37440808880311,
    "fills": 0,
    "q": "Bitcoin puzzle #140 funds moved by December 31, 2027?"
   },
@@ -27870,7 +27870,7 @@
    "cash": 0.0,
    "mid": 0.36000000000000004,
    "share": 1.0,
-   "reward": 46.58557650736466,
+   "reward": 46.727000769833126,
    "fills": 0,
    "q": "BIP-360 merged into Bitcoin Core by December 31, 2028?"
   },
@@ -27906,7 +27906,7 @@
    "cash": 0.0,
    "mid": 0.47000000000000003,
    "share": 1.0,
-   "reward": 37.8686162589374,
+   "reward": 38.01004052140587,
    "fills": 0,
    "q": "Will Pallas or Vesta be broken by June 30, 2027?"
   },
@@ -27924,25 +27924,25 @@
    "cash": 0.0,
    "mid": 0.55,
    "share": 1.0,
-   "reward": 69.60110463559812,
+   "reward": 70.21630017733592,
    "fills": 0,
    "q": "Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs?"
   },
   "0x02203de50c45bac1d2cfe68d9df804bb79008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.325,
+   "mid": 0.315,
    "share": 1.0,
-   "reward": 39.76352071016328,
+   "reward": 40.09586772696416,
    "fills": 0,
    "q": "Will Jos\u00e9 Ramos-Horta win the 2027 Timor-Leste presidential election?"
   },
   "0x020d05256c8a7118c1389f82cbc76e4d35008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.55,
-   "share": null,
-   "reward": 1.709300154322753,
+   "mid": 0.315,
+   "share": 1.0,
+   "reward": 2.098022078156397,
    "fills": 0,
    "q": "Will the ECB make no change to the deposit facility rate at the April meeting?"
   },
@@ -28120,9 +28120,9 @@
   "0x0285bf4298ba3460612e3b279cc95270f4008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.71,
+   "mid": 0.715,
    "share": 1.0,
-   "reward": 42.164494656050614,
+   "reward": 42.454414394110955,
    "fills": 0,
    "q": "Will Partido Socialista Obrero Espa\u00f1ol (PSOE) win the Castilla-La Mancha regiona"
   },
@@ -28248,7 +28248,7 @@
    "cash": 0.0,
    "mid": 0.28300000000000003,
    "share": 1.0,
-   "reward": 25.221422435886588,
+   "reward": 25.461843682082968,
    "fills": 0,
    "q": "Will Satoru Utsumi win the 2027 Kanagawa gubernatorial election?"
   },
@@ -28266,7 +28266,7 @@
    "cash": 0.0,
    "mid": 0.37,
    "share": 1.0,
-   "reward": 25.860120746615596,
+   "reward": 26.21368140278675,
    "fills": 0,
    "q": "Supreme Court justice confirmed by January 20, 2029?"
   },
@@ -28291,9 +28291,9 @@
   "0x01148fe15cae5e598570c5918311046fce000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.501,
+   "mid": 0.506,
    "share": 1.0,
-   "reward": 24.681171794654663,
+   "reward": 24.96535018313214,
    "fills": 0,
    "q": "Will John Kelly advance to the runoff in the 2027 Chicago mayoral election?"
   },
@@ -28301,8 +28301,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.18,
-   "share": 0.059089256244580536,
-   "reward": 15.828060250806532,
+   "share": null,
+   "reward": 15.830501885929968,
    "fills": 0,
    "q": "Will Trump pardon Eric Adams before 2028?"
   },
@@ -28356,7 +28356,7 @@
    "cash": 0.0,
    "mid": 0.345,
    "share": 1.0,
-   "reward": 14.666257465794283,
+   "reward": 15.026889335088862,
    "fills": 0,
    "q": "Will the Bank of England make no change to the Bank Rate at the April meeting?"
   },
@@ -28372,9 +28372,9 @@
   "0x0296ed09a4b82db578cbfbf8cd65f456cc008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.585,
+   "mid": 0.58,
    "share": 1.0,
-   "reward": 10.269679466187743,
+   "reward": 10.65152497485259,
    "fills": 0,
    "q": "Will Juan Bravo be the next Spanish Minister of Finance?"
   },
@@ -28408,9 +28408,9 @@
   "0x017b00dc771709e995a77f22aa6248a58b000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.415,
+   "mid": 0.41,
    "share": 1.0,
-   "reward": 4.960409578460236,
+   "reward": 5.243258103397158,
    "fills": 0,
    "q": "Will a Google AI model reach 1565 Overall Arena Score by March 31, 2027?"
   },
@@ -28419,7 +28419,7 @@
    "cash": 0.0,
    "mid": 0.38,
    "share": 1.0,
-   "reward": 4.932585876076311,
+   "reward": 5.215434401013233,
    "fills": 0,
    "q": "Will an Anthropic AI model reach 1560 Overall Arena Score by March 31, 2027?"
   },
@@ -28428,7 +28428,7 @@
    "cash": 0.0,
    "mid": 0.6499999999999999,
    "share": 1.0,
-   "reward": 4.960409578460236,
+   "reward": 5.243258103397158,
    "fills": 0,
    "q": "OpenAI's Broadcom chip serves a public model before 2028?"
   },
@@ -28455,7 +28455,7 @@
    "cash": 0.0,
    "mid": 0.42000000000000004,
    "share": 1.0,
-   "reward": 3.024247969411039,
+   "reward": 3.307096494347962,
    "fills": 0,
    "q": "Anthropic announces its own chip before 2028?"
   },
@@ -28464,7 +28464,7 @@
    "cash": 0.0,
    "mid": 0.355,
    "share": 1.0,
-   "reward": 2.3299648944619626,
+   "reward": 2.747166468743924,
    "fills": 0,
    "q": "Will JOLTS Job Openings be between 7.6M and 7.7M in November?"
   },
@@ -28473,7 +28473,7 @@
    "cash": 0.0,
    "mid": 0.39499999999999996,
    "share": 1.0,
-   "reward": 1.606005942600745,
+   "reward": 1.8888544675376684,
    "fills": 0,
    "q": "Will any AI model reach 1900 WebDev Arena Score by March 31, 2027?"
   }
@@ -133975,17 +133975,30 @@
    "w": 2994190
   },
   {
-   "ts": "2026-12-05T23:50:37.767099+00:00",
-   "dt_h": 0.03,
-   "reward_tick": 1.1719,
-   "reward_total": 69602.85,
+   "ts": "2026-12-05T23:59:48.911431+00:00",
+   "dt_h": 0.186,
+   "reward_tick": 7.4894,
+   "reward_total": 69609.17,
    "mm_value": -688.26,
-   "net": 68914.6,
-   "avg_share": 0.9628,
+   "net": 68920.92,
+   "avg_share": 0.9875,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2994191
+  },
+  {
+   "ts": "2026-12-06T00:00:48.719913+00:00",
+   "dt_h": 0.017,
+   "reward_tick": 0.6653,
+   "reward_total": 69609.84,
+   "mm_value": -688.26,
+   "net": 68921.58,
+   "avg_share": 0.9875,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2994192
   }
  ],
  "fills": [
@@ -139921,8 +139934,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 69602.85319311959,
- "last_ts": 1796514637.7670994,
+ "reward_total": 69609.83592245704,
+ "last_ts": 1796515248.7199132,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -139933,8 +139946,8 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-05T23:50:37.767099+00:00",
-  "dt_h": 0.03,
+  "ts": "2026-12-06T00:00:48.719913+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
@@ -139992,7 +140005,7 @@
    },
    {
     "q": "Will Dune: Part Three win Best Sound at the 99th A",
-    "mid": 0.435,
+    "mid": 0.43,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -140005,7 +140018,7 @@
     "q": "Will Off Campus rank in Google\u2019s Top 5 Most Search",
     "mid": 0.7,
     "share": 1.0,
-    "earned": 0.0019,
+    "earned": 0.001,
     "inv": 0.0
    },
    {
@@ -140026,7 +140039,7 @@
    },
    {
     "q": "Will Croatia come in 3rd place at Eurovision 2027?",
-    "mid": 0.208,
+    "mid": 0.216,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -140035,254 +140048,244 @@
     "q": "Will Trump speak to Jensen Huang by December 31?",
     "mid": 0.69,
     "share": 1.0,
-    "earned": 0.0038,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Bilohirya by January 31",
     "mid": 0.41,
     "share": 1.0,
-    "earned": 0.0044,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Jensen Huang by December 31, ",
-    "mid": 0.225,
+    "mid": 0.245,
     "share": 1.0,
-    "earned": 0.0038,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Sam Altman by December 31, 20",
     "mid": 0.55,
     "share": 1.0,
-    "earned": 0.0038,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by January 31, ",
-    "mid": 0.325,
+    "mid": 0.32,
     "share": 1.0,
-    "earned": 0.0044,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by December 31,",
-    "mid": 0.27,
+    "mid": 0.275,
     "share": 1.0,
-    "earned": 0.0044,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Lobkove by March 31, 20",
     "mid": 0.665,
     "share": 1.0,
-    "earned": 0.0044,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will any Uranium Enrichment % Cap (1+ Year) be in ",
     "mid": 0.36,
     "share": 1.0,
-    "earned": 0.0038,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will There be 0-169 HE Grenade Kills at PGL Major ",
     "mid": 0.443,
     "share": 1.0,
-    "earned": 0.0214,
+    "earned": 0.0118,
     "inv": 0.0
    },
    {
     "q": "Will Partido Popular (PP) win the La Rioja regiona",
     "mid": 0.595,
     "share": 1.0,
-    "earned": 0.0477,
+    "earned": 0.0263,
     "inv": 0.0
    },
    {
     "q": "Cloudflare warning details published by January 31",
-    "mid": 0.39,
+    "mid": 0.385,
     "share": 1.0,
-    "earned": 0.0251,
+    "earned": 0.0138,
     "inv": 0.0
    },
    {
     "q": "BIP-360 merged into Bitcoin Core by December 31, 2",
     "mid": 0.36,
     "share": 1.0,
-    "earned": 0.0251,
+    "earned": 0.0138,
     "inv": 0.0
    },
    {
     "q": "Bitcoin puzzle #140 funds moved by December 31, 20",
     "mid": 0.59,
     "share": 1.0,
-    "earned": 0.0251,
+    "earned": 0.0138,
     "inv": 0.0
    },
    {
     "q": "Will Pallas or Vesta be broken by June 30, 2027?",
     "mid": 0.47,
     "share": 1.0,
-    "earned": 0.0251,
+    "earned": 0.0138,
     "inv": 0.0
    },
    {
     "q": "Will Satoru Utsumi win the 2027 Kanagawa gubernato",
     "mid": 0.283,
     "share": 1.0,
-    "earned": 0.0427,
+    "earned": 0.0235,
     "inv": 0.0
    },
    {
     "q": "Will Team Falcons make a CS2 roster change before ",
     "mid": 0.468,
     "share": 1.0,
-    "earned": 0.0628,
+    "earned": 0.0346,
     "inv": 0.0
    },
    {
     "q": "Supreme Court justice confirmed by January 20, 202",
     "mid": 0.37,
     "share": 1.0,
-    "earned": 0.0628,
+    "earned": 0.0346,
     "inv": 0.0
    },
    {
     "q": "Will the Bank of England make no change to the Ban",
     "mid": 0.345,
     "share": 1.0,
-    "earned": 0.0459,
+    "earned": 0.0353,
     "inv": 0.0
    },
    {
     "q": "Will Partido Socialista Obrero Espa\u00f1ol (PSOE) win ",
-    "mid": 0.71,
+    "mid": 0.715,
     "share": 1.0,
-    "earned": 0.0515,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Trump pardon Eric Adams before 2028?",
-    "mid": 0.18,
-    "share": 0.0591,
-    "earned": 0.0037,
+    "earned": 0.0284,
     "inv": 0.0
    },
    {
     "q": "Will John Kelly advance to the runoff in the 2027 ",
-    "mid": 0.501,
+    "mid": 0.506,
     "share": 1.0,
-    "earned": 0.0628,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Juan Bravo be the next Spanish Minister of Fi",
-    "mid": 0.585,
+    "mid": 0.58,
     "share": 1.0,
-    "earned": 0.0679,
+    "earned": 0.0374,
     "inv": 0.0
    },
    {
     "q": "Will Japan Q4 GDP growth (annualized) be between 0",
-    "mid": 0.265,
+    "mid": 0.26,
     "share": 1.0,
-    "earned": 0.005,
+    "earned": 0.0028,
     "inv": 0.0
    },
    {
     "q": "Will a Google AI model reach 1565 Overall Arena Sc",
-    "mid": 0.415,
+    "mid": 0.41,
     "share": 1.0,
-    "earned": 0.0503,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will an Anthropic AI model reach 1560 Overall Aren",
     "mid": 0.38,
     "share": 1.0,
-    "earned": 0.0503,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will the 7-day average ship traffic through the Ba",
     "mid": 0.16,
     "share": 0.5258,
-    "earned": 0.0033,
+    "earned": 0.0018,
     "inv": 0.0
    },
    {
     "q": "OpenAI's Broadcom chip serves a public model befor",
     "mid": 0.65,
     "share": 1.0,
-    "earned": 0.0503,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Anthropic announces its own chip before 2028?",
     "mid": 0.42,
     "share": 1.0,
-    "earned": 0.0503,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will Aleksandar Baucal be the next Serbian Ministe",
     "mid": 0.55,
     "share": 1.0,
-    "earned": 0.1093,
+    "earned": 0.0602,
     "inv": 0.0
    },
    {
     "q": "Will JOLTS Job Openings be between 7.6M and 7.7M i",
     "mid": 0.355,
     "share": 1.0,
-    "earned": 0.0741,
+    "earned": 0.0408,
     "inv": 0.0
    },
    {
     "q": "Will Partido Popular (PP) win the Castilla-La Manc",
     "mid": 0.245,
     "share": 1.0,
-    "earned": 0.0653,
+    "earned": 0.036,
     "inv": 0.0
    },
    {
     "q": "Will Jos\u00e9 Ramos-Horta win the 2027 Timor-Leste pre",
-    "mid": 0.325,
+    "mid": 0.315,
     "share": 1.0,
-    "earned": 0.0591,
+    "earned": 0.0325,
     "inv": 0.0
    },
    {
     "q": "Will any AI model reach 1900 WebDev Arena Score by",
     "mid": 0.395,
     "share": 1.0,
-    "earned": 0.0503,
+    "earned": 0.0277,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the ECB make no change to the deposit facilit",
+    "mid": 0.315,
+    "share": 1.0,
+    "earned": 0.0485,
     "inv": 0.0
    }
   ],
-  "reward_tick": 1.1719,
-  "reward_total": 69602.85,
+  "reward_tick": 0.6653,
+  "reward_total": 69609.84,
   "mm_value": -688.26,
-  "net": 68914.6,
-  "avg_share": 0.9628,
+  "net": 68921.58,
+  "avg_share": 0.9875,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-14T23:26:40.269510+00:00",
-   "swapped": 1,
-   "out": [
-    "Will the next Gemini model family be named Gemini "
-   ],
-   "in": [
-    "Will the Republicans win South Dakota in the 2028 "
-   ]
-  },
   {
    "ts": "2026-11-15T00:26:58.319216+00:00",
    "swapped": 4,
@@ -148410,7 +148413,17 @@
     "Will Jos\u00e9 Ramos-Horta win the 2027 Timor-Leste pre",
     "Will any AI model reach 1900 WebDev Arena Score by"
    ]
+  },
+  {
+   "ts": "2026-12-05T23:52:48.925996+00:00",
+   "swapped": 1,
+   "out": [
+    "Will Trump pardon Eric Adams before 2028?"
+   ],
+   "in": [
+    "Will the ECB make no change to the deposit facilit"
+   ]
   }
  ],
- "reviewed_at": 1796511168.7942634
+ "reviewed_at": 1796514768.9259958
 }

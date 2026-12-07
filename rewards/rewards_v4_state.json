@@ -454,21 +454,6 @@
    "rate0": 40.0
   },
   {
-   "cond": "0x013bf18221dc0b51fa64a5af70b9c08956000000000000000000000000000000",
-   "question": "Will any AI model reach 90% on HLE-Diamond by September 30, 2027?",
-   "yes": "558223654633660885893086955002244464586721647095914496145632035611290370048",
-   "no": "558223654633660885893086955002244464586721647095914496145632035611290370049",
-   "rate": 8.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.7,
-   "est_reward_day": 40.0,
-   "end": "2027-10-01T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 40.0
-  },
-  {
    "cond": "0x01c85f7594940368b74ac0b1753fdd4197000000000000000000000000000000",
    "question": "Will a Google AI model reach 1570 Overall Arena Score by March 31, 2027?",
    "yes": "806341097402756728169014280839151714299681686737500497334968055110811254784",
@@ -555,21 +540,6 @@
    "collateral": 18.7,
    "est_reward_day": 40.0,
    "end": "2028-01-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 40.0
-  },
-  {
-   "cond": "0x6a1861cd942747d401f2a87ec87ab0b2d36180951d252a0c9da5a466fe51ff6b",
-   "question": "Will the 7-day average ship traffic through the Strait of Hormuz reach 4+ by January 31?",
-   "yes": "61300351070425805650613415038427465402919452608993089568467377008798375875429",
-   "no": "76875790543418435033506522753724768002382596486909818411861253435691011577615",
-   "rate": 40.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 40.0,
-   "end": "2027-02-01T04:59:00Z",
    "share0": 1.0,
    "rate0": 40.0
   },
@@ -797,6 +767,36 @@
    "end": "2027-01-11T04:59:00Z",
    "share0": 1.0,
    "rate0": 82.0
+  },
+  {
+   "cond": "0xba4a30cc8deca861f0f724d35dc4f8f09dc228bd97bd0af84eb7db173db21824",
+   "question": "Will Brazil\u2019s Annual Inflation in 2026 be between 5.00% and 5.49%?",
+   "yes": "114464265820505292830736313996844584541383631416434730994675512950614434514489",
+   "no": "1727263772433419011535091905523254560468471064586073883782493956360766109224",
+   "rate": 126.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.1,
+   "est_reward_day": 126.0,
+   "end": "2027-01-13T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 126.0
+  },
+  {
+   "cond": "0x0164f491b4e12d3714ac7dac93081509b8000000000000000000000000000000",
+   "question": "Next UK general election held by December 31, 2028?",
+   "yes": "630685509410833245387676684149836434182056631011891258507011969455591784448",
+   "no": "630685509410833245387676684149836434182056631011891258507011969455591784449",
+   "rate": 100.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 100.0,
+   "end": "2029-01-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 100.0
   }
  ],
  "positions": {
@@ -3500,9 +3500,9 @@
   "0x78e531ab78b40c7a9e58f90b161429d5c7872a4ba92986a22a071dfd318c2283": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.39,
+   "mid": 0.3965,
    "share": 1.0,
-   "reward": 127.38656608704294,
+   "reward": 127.91777857394085,
    "fills": 0,
    "q": "Will the median home value in NYC be between $458,000 and $471,000 on December 3"
   },
@@ -4523,7 +4523,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4765,
+   "mid": 0.476,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -15628,9 +15628,9 @@
   "0xba4a30cc8deca861f0f724d35dc4f8f09dc228bd97bd0af84eb7db173db21824": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.443,
-   "share": null,
-   "reward": 39.74725146919788,
+   "mid": 0.63,
+   "share": 0.0480609849041514,
+   "reward": 39.89496463992659,
    "fills": 0,
    "q": "Will Brazil\u2019s Annual Inflation in 2026 be between 5.00% and 5.49%?"
   },
@@ -24045,7 +24045,7 @@
    "cash": 0.0,
    "mid": 0.7,
    "share": 1.0,
-   "reward": 41.498745494763966,
+   "reward": 41.50938968300992,
    "fills": 0,
    "q": "Will Off Campus rank in Google\u2019s Top 5 Most Searched TV Shows of 2026?"
   },
@@ -25277,7 +25277,7 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.7150000000000001,
-   "share": 0.20818072221875364,
+   "share": null,
    "reward": 38.17250578612343,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Strait of Hormuz reach 4+ by Jan"
@@ -25654,9 +25654,9 @@
   "0xf1fdd4cc9408c089de7e537e405e09c8835e38afdc36b9e4c3e5337985212ffa": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.675,
+   "mid": 0.6699999999999999,
    "share": 1.0,
-   "reward": 40.14916791817673,
+   "reward": 40.17045629466866,
    "fills": 0,
    "q": "Will Trump speak to Jensen Huang by December 31?"
   },
@@ -25933,9 +25933,9 @@
   "0xd048dcc10550c39b05edb4906e9c567b60f50ea56579c8708004c81f163985e6": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.47,
+   "mid": 0.45999999999999996,
    "share": 1.0,
-   "reward": 40.1376790436743,
+   "reward": 40.162515482914884,
    "fills": 0,
    "q": "Will Russia capture all of Bilohirya by January 31, 2027?"
   },
@@ -26014,9 +26014,9 @@
   "0xacbf0646e778be3fc5fa682fffcb6bdacb1f6a4527274dd6b90bfa675f55f103": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.315,
+   "mid": 0.305,
    "share": 1.0,
-   "reward": 28.646672888565554,
+   "reward": 28.66587594598714,
    "fills": 0,
    "q": "Will Trump meet with Jensen Huang by December 31, 2026?"
   },
@@ -26052,7 +26052,7 @@
    "cash": 0.0,
    "mid": 0.45,
    "share": 1.0,
-   "reward": 27.56179129401541,
+   "reward": 27.58307967050735,
    "fills": 0,
    "q": "Will Trump meet with Sam Altman by December 31, 2026?"
   },
@@ -26160,7 +26160,7 @@
    "cash": 0.0,
    "mid": 0.315,
    "share": 1.0,
-   "reward": 33.735460443794814,
+   "reward": 33.7602968830354,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by January 31, 2027?"
   },
@@ -26169,16 +26169,16 @@
    "cash": 0.0,
    "mid": 0.27,
    "share": 1.0,
-   "reward": 34.670535193616814,
+   "reward": 34.6953716328574,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by December 31, 2026?"
   },
   "0x281b46e94032429941e1ab9479f11fe483e3d171818fc8bd6c4c59563e663bc3": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.575,
+   "mid": 0.58,
    "share": 1.0,
-   "reward": 34.710569298758564,
+   "reward": 34.73540573799915,
    "fills": 0,
    "q": "Will Russia capture all of Lobkove by March 31, 2027?"
   },
@@ -26214,7 +26214,7 @@
    "cash": 0.0,
    "mid": 0.2515,
    "share": 1.0,
-   "reward": 168.9253980857867,
+   "reward": 169.01764771725172,
    "fills": 0,
    "q": "Will There be 0-169 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -26340,7 +26340,7 @@
    "cash": 0.0,
    "mid": 0.3,
    "share": 1.0,
-   "reward": 33.063303083404875,
+   "reward": 33.08459145989681,
    "fills": 0,
    "q": "Will any Uranium Enrichment % Cap (1+ Year) be in a US-Iran deal before 2028?"
   },
@@ -27618,7 +27618,7 @@
    "cash": 0.0,
    "mid": 0.405,
    "share": 1.0,
-   "reward": 74.46844540390705,
+   "reward": 74.73100204730754,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -27789,7 +27789,7 @@
    "cash": 0.0,
    "mid": 0.575,
    "share": 1.0,
-   "reward": 48.78215741722932,
+   "reward": 48.92407992717552,
    "fills": 0,
    "q": "Will the NSA move up post-quantum deadlines by June 30, 2027?"
   },
@@ -27906,7 +27906,7 @@
    "cash": 0.0,
    "mid": 0.51,
    "share": 1.0,
-   "reward": 75.18560669466802,
+   "reward": 75.32752920461424,
    "fills": 0,
    "q": "Will Pallas or Vesta be broken by June 30, 2027?"
   },
@@ -28014,7 +28014,7 @@
    "cash": 0.0,
    "mid": 0.315,
    "share": 1.0,
-   "reward": 29.809779554100714,
+   "reward": 30.25683546043126,
    "fills": 0,
    "q": "Will the December 2026 unemployment rate be 4.0%?"
   },
@@ -28122,7 +28122,7 @@
    "cash": 0.0,
    "mid": 0.5,
    "share": 1.0,
-   "reward": 82.54773540058453,
+   "reward": 83.05865643639085,
    "fills": 0,
    "q": "Will Partido Socialista Obrero Espa\u00f1ol (PSOE) win the Castilla-La Mancha regiona"
   },
@@ -28131,7 +28131,7 @@
    "cash": 0.0,
    "mid": 0.495,
    "share": 1.0,
-   "reward": 93.51666755528854,
+   "reward": 93.92824283413253,
    "fills": 0,
    "q": "Will Dejan \u0160o\u0161ki\u0107 be the next Serbian Minister of Finance?"
   },
@@ -28230,7 +28230,7 @@
    "cash": 0.0,
    "mid": 0.42,
    "share": 1.0,
-   "reward": 25.08784585545587,
+   "reward": 25.36459474985097,
    "fills": 0,
    "q": "Will Partit dels Socialistes de Catalunya (PSC) win the Barcelona city council e"
   },
@@ -28374,7 +28374,7 @@
    "cash": 0.0,
    "mid": 0.73,
    "share": 1.0,
-   "reward": 31.820620405742392,
+   "reward": 32.23219568458638,
    "fills": 0,
    "q": "Will Juan Bravo be the next Spanish Minister of Finance?"
   },
@@ -28498,18 +28498,18 @@
   "0x02fc1334827da4a9ac9d59f69552566603008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.6599999999999999,
+   "mid": 0.73,
    "share": 1.0,
-   "reward": 28.607616838937712,
+   "reward": 28.803308022362373,
    "fills": 0,
    "q": "Will Dario Amodei be TIME's CEO of the Year for 2026?"
   },
   "0x02a44a2ee9d02004fd29c53db158f04005008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.45999999999999996,
+   "mid": 0.44499999999999995,
    "share": 1.0,
-   "reward": 28.421056269722182,
+   "reward": 28.704901289614593,
    "fills": 0,
    "q": "Will Partido Popular (PP) win the Cantabria regional election?"
   },
@@ -28536,7 +28536,7 @@
    "cash": 0.0,
    "mid": 0.28500000000000003,
    "share": 1.0,
-   "reward": 30.278771739977376,
+   "reward": 30.335540743955853,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
@@ -28545,7 +28545,7 @@
    "cash": 0.0,
    "mid": 0.641,
    "share": 1.0,
-   "reward": 44.19013172214757,
+   "reward": 44.58751474999694,
    "fills": 0,
    "q": "Will stavn have the most AWP kills at PGL Major Singapore 2026?"
   },
@@ -28571,7 +28571,7 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.605,
-   "share": 0.18101195321537245,
+   "share": null,
    "reward": 34.49876255086446,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by September 30, 2027?"
@@ -28606,9 +28606,9 @@
   "0x01c85f7594940368b74ac0b1753fdd4197000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.515,
+   "mid": 0.47500000000000003,
    "share": 1.0,
-   "reward": 26.94077432876709,
+   "reward": 26.99754333274557,
    "fills": 0,
    "q": "Will a Google AI model reach 1570 Overall Arena Score by March 31, 2027?"
   },
@@ -28617,7 +28617,7 @@
    "cash": 0.0,
    "mid": 0.46499999999999997,
    "share": 1.0,
-   "reward": 26.92256437738737,
+   "reward": 26.979333381365848,
    "fills": 0,
    "q": "Will a Google AI model reach 1625 Overall Arena Score by December 31, 2027?"
   },
@@ -28626,7 +28626,7 @@
    "cash": 0.0,
    "mid": 0.47450000000000003,
    "share": 1.0,
-   "reward": 28.553084820591764,
+   "reward": 28.60985382457024,
    "fills": 0,
    "q": "Will an Anthropic AI model reach 1550 Overall Arena Score by March 31, 2027?"
   },
@@ -28644,7 +28644,7 @@
    "cash": 0.0,
    "mid": 0.605,
    "share": 1.0,
-   "reward": 73.2100994819266,
+   "reward": 73.79907789820335,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -28689,7 +28689,7 @@
    "cash": 0.0,
    "mid": 0.74,
    "share": 1.0,
-   "reward": 7.7308225171157625,
+   "reward": 7.787591521094245,
    "fills": 0,
    "q": "Will any AI model reach 1550 Overall Arena Score by March 31, 2027?"
   },
@@ -28698,7 +28698,7 @@
    "cash": 0.0,
    "mid": 0.805,
    "share": 1.0,
-   "reward": 5.665464232958572,
+   "reward": 5.693848734947813,
    "fills": 0,
    "q": "Will any AI model reach 1580 Overall Arena Score by December 31, 2027?"
   },
@@ -28768,9 +28768,9 @@
   "0x023ff3dd04b1b53390771073ab6b31cfda008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.28900000000000003,
+   "mid": 0.29050000000000004,
    "share": 1.0,
-   "reward": 21.887029490304023,
+   "reward": 22.10700938072064,
    "fills": 0,
    "q": "Will Lu Shiow-yen be the next KMT Chairperson?"
   },
@@ -28779,16 +28779,16 @@
    "cash": 0.0,
    "mid": 0.3,
    "share": 1.0,
-   "reward": 12.15273574299007,
+   "reward": 12.337235005920137,
    "fills": 0,
    "q": "Will Barcelona en Com\u00fa (BCom\u00fa) win the Barcelona city council election?"
   },
   "0x026d7c3c549504e187dd630aa95338502a008000000000000000000000000300": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.305,
+   "mid": 0.3,
    "share": 1.0,
-   "reward": 12.880661222620141,
+   "reward": 13.139898972163595,
    "fills": 0,
    "q": "Will the December 2026 unemployment rate be 4.1%?"
   },
@@ -28797,9 +28797,18 @@
    "cash": 0.0,
    "mid": 0.84,
    "share": 1.0,
-   "reward": 4.164194605968617,
+   "reward": 4.873807155699643,
    "fills": 0,
    "q": "Next UK general election held by August 15, 2029?"
+  },
+  "0x0164f491b4e12d3714ac7dac93081509b8000000000000000000000000000000": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.5,
+   "share": 1.0,
+   "reward": 0.6975067983622905,
+   "fills": 0,
+   "q": "Next UK general election held by December 31, 2028?"
   }
  },
  "history": [
@@ -137913,17 +137922,30 @@
    "w": 2994468
   },
   {
-   "ts": "2026-12-07T22:13:55.420906+00:00",
-   "dt_h": 0.081,
-   "reward_tick": 3.2268,
-   "reward_total": 71288.39,
+   "ts": "2026-12-07T22:19:08.354260+00:00",
+   "dt_h": 0.17,
+   "reward_tick": 6.9751,
+   "reward_total": 71292.13,
    "mm_value": -688.26,
-   "net": 70600.13,
-   "avg_share": 0.9576,
+   "net": 70603.88,
+   "avg_share": 0.9766,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2994469
+  },
+  {
+   "ts": "2026-12-07T22:24:08.526149+00:00",
+   "dt_h": 0.085,
+   "reward_tick": 3.6692,
+   "reward_total": 71295.8,
+   "mm_value": -688.26,
+   "net": 70607.55,
+   "avg_share": 0.9749,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2994470
   }
  ],
  "fills": [
@@ -143859,8 +143881,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 71288.38628769043,
- "last_ts": 1796681635.4209058,
+ "reward_total": 71295.80376258945,
+ "last_ts": 1796682248.5261488,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -143871,8 +143893,8 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-07T22:13:55.420906+00:00",
-  "dt_h": 0.03,
+  "ts": "2026-12-07T22:24:08.526149+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
@@ -143943,7 +143965,7 @@
     "q": "Will Off Campus rank in Google\u2019s Top 5 Most Search",
     "mid": 0.7,
     "share": 1.0,
-    "earned": 0.0019,
+    "earned": 0.001,
     "inv": 0.0
    },
    {
@@ -143964,273 +143986,253 @@
    },
    {
     "q": "Will Trump speak to Jensen Huang by December 31?",
-    "mid": 0.675,
+    "mid": 0.67,
     "share": 1.0,
-    "earned": 0.0038,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Bilohirya by January 31",
-    "mid": 0.47,
+    "mid": 0.46,
     "share": 1.0,
-    "earned": 0.0044,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Jensen Huang by December 31, ",
-    "mid": 0.315,
+    "mid": 0.305,
     "share": 1.0,
-    "earned": 0.0038,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Sam Altman by December 31, 20",
     "mid": 0.45,
     "share": 1.0,
-    "earned": 0.0038,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by January 31, ",
     "mid": 0.315,
     "share": 1.0,
-    "earned": 0.0044,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by December 31,",
     "mid": 0.27,
     "share": 1.0,
-    "earned": 0.0044,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Lobkove by March 31, 20",
-    "mid": 0.575,
+    "mid": 0.58,
     "share": 1.0,
-    "earned": 0.0044,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will any Uranium Enrichment % Cap (1+ Year) be in ",
     "mid": 0.3,
     "share": 1.0,
-    "earned": 0.0038,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will There be 0-169 HE Grenade Kills at PGL Major ",
     "mid": 0.252,
     "share": 1.0,
-    "earned": 0.0164,
+    "earned": 0.009,
     "inv": 0.0
    },
    {
     "q": "Will Pallas or Vesta be broken by June 30, 2027?",
     "mid": 0.51,
     "share": 1.0,
-    "earned": 0.0253,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will any AI model reach 90% on HLE-Diamond by Marc",
     "mid": 0.285,
     "share": 1.0,
-    "earned": 0.0101,
-    "inv": 0.0
-   },
-   {
-    "q": "Will any AI model reach 90% on HLE-Diamond by Sept",
-    "mid": 0.605,
-    "share": 0.181,
-    "earned": 0.0018,
+    "earned": 0.0056,
     "inv": 0.0
    },
    {
     "q": "Will a Google AI model reach 1570 Overall Arena Sc",
-    "mid": 0.515,
+    "mid": 0.475,
     "share": 1.0,
-    "earned": 0.0101,
+    "earned": 0.0056,
     "inv": 0.0
    },
    {
     "q": "Will a Google AI model reach 1625 Overall Arena Sc",
     "mid": 0.465,
     "share": 1.0,
-    "earned": 0.0101,
+    "earned": 0.0056,
     "inv": 0.0
    },
    {
     "q": "Will an Anthropic AI model reach 1550 Overall Aren",
     "mid": 0.475,
     "share": 1.0,
-    "earned": 0.0101,
+    "earned": 0.0056,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
     "mid": 0.605,
     "share": 1.0,
-    "earned": 0.105,
+    "earned": 0.0576,
     "inv": 0.0
    },
    {
     "q": "Will any AI model reach 1550 Overall Arena Score b",
     "mid": 0.74,
     "share": 1.0,
-    "earned": 0.0101,
+    "earned": 0.0056,
     "inv": 0.0
    },
    {
     "q": "Will any AI model reach 1580 Overall Arena Score b",
     "mid": 0.805,
     "share": 1.0,
-    "earned": 0.0051,
-    "inv": 0.0
-   },
-   {
-    "q": "Will the 7-day average ship traffic through the St",
-    "mid": 0.715,
-    "share": 0.2082,
-    "earned": 0.0105,
+    "earned": 0.0028,
     "inv": 0.0
    },
    {
     "q": "Will Dejan \u0160o\u0161ki\u0107 be the next Serbian Minister of ",
     "mid": 0.495,
     "share": 1.0,
-    "earned": 0.0734,
+    "earned": 0.0402,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
     "mid": 0.405,
     "share": 1.0,
-    "earned": 0.0468,
+    "earned": 0.0257,
     "inv": 0.0
    },
    {
     "q": "Will stavn have the most AWP kills at PGL Major Si",
     "mid": 0.641,
     "share": 1.0,
-    "earned": 0.0709,
+    "earned": 0.0389,
     "inv": 0.0
    },
    {
     "q": "Will Dario Amodei be TIME's CEO of the Year for 20",
-    "mid": 0.66,
+    "mid": 0.73,
     "share": 1.0,
-    "earned": 0.0493,
+    "earned": 0.0271,
     "inv": 0.0
    },
    {
     "q": "Will Lu Shiow-yen be the next KMT Chairperson?",
-    "mid": 0.289,
+    "mid": 0.291,
     "share": 1.0,
-    "earned": 0.0392,
+    "earned": 0.0215,
     "inv": 0.0
    },
    {
     "q": "Will Partido Popular (PP) win the Cantabria region",
-    "mid": 0.46,
+    "mid": 0.445,
     "share": 1.0,
-    "earned": 0.0506,
+    "earned": 0.0278,
     "inv": 0.0
    },
    {
     "q": "Will Partido Socialista Obrero Espa\u00f1ol (PSOE) win ",
     "mid": 0.5,
     "share": 1.0,
-    "earned": 0.0911,
+    "earned": 0.05,
     "inv": 0.0
    },
    {
     "q": "Will Partit dels Socialistes de Catalunya (PSC) wi",
     "mid": 0.42,
     "share": 1.0,
-    "earned": 0.0493,
+    "earned": 0.0271,
     "inv": 0.0
    },
    {
     "q": "Will Barcelona en Com\u00fa (BCom\u00fa) win the Barcelona c",
     "mid": 0.3,
     "share": 1.0,
-    "earned": 0.0329,
+    "earned": 0.018,
     "inv": 0.0
    },
    {
     "q": "Will the NSA move up post-quantum deadlines by Jun",
     "mid": 0.575,
     "share": 1.0,
-    "earned": 0.0253,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will the December 2026 unemployment rate be 4.0%?",
     "mid": 0.315,
     "share": 1.0,
-    "earned": 0.0797,
+    "earned": 0.0437,
     "inv": 0.0
    },
    {
     "q": "Will the December 2026 unemployment rate be 4.1%?",
-    "mid": 0.305,
+    "mid": 0.3,
     "share": 1.0,
-    "earned": 0.0759,
+    "earned": 0.0416,
     "inv": 0.0
    },
    {
     "q": "Will Juan Bravo be the next Spanish Minister of Fi",
     "mid": 0.73,
     "share": 1.0,
-    "earned": 0.0734,
+    "earned": 0.0402,
     "inv": 0.0
    },
    {
     "q": "Next UK general election held by August 15, 2029?",
     "mid": 0.84,
     "share": 1.0,
-    "earned": 0.1265,
+    "earned": 0.0694,
     "inv": 0.0
    },
    {
     "q": "Will the median home value in NYC be between $458,",
-    "mid": 0.39,
+    "mid": 0.397,
     "share": 1.0,
-    "earned": 0.1177,
+    "earned": 0.0645,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Brazil\u2019s Annual Inflation in 2026 be between ",
+    "mid": 0.63,
+    "share": 0.0481,
+    "earned": 0.0042,
+    "inv": 0.0
+   },
+   {
+    "q": "Next UK general election held by December 31, 2028",
+    "mid": 0.5,
+    "share": 1.0,
+    "earned": 0.0694,
     "inv": 0.0
    }
   ],
-  "reward_tick": 1.2516,
-  "reward_total": 71288.39,
+  "reward_tick": 0.7533,
+  "reward_total": 71295.8,
   "mm_value": -688.26,
-  "net": 70600.13,
-  "avg_share": 0.9576,
+  "net": 70607.55,
+  "avg_share": 0.9749,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-16T21:53:58.590932+00:00",
-   "swapped": 6,
-   "out": [
-    "Will General Mills Q2 organic net sales growth be ",
-    "Will Trump pardon Alice Huang before 2027?",
-    "Megaspeed added to the Entity List by March 31, 20",
-    "Megaspeed added to the Entity List by December 31,",
-    "Will the next Gemini model family be named Gemini ",
-    "Will the Ornn H200 Index be between $6.50 and $7.0"
-   ],
-   "in": [
-    "US confirms DeepSeek used Blackwell chips by March",
-    "Will J.D. Vance win the South Carolina Republican ",
-    "Will the 7-day average ship traffic through the St",
-    "Will the 7-day average ship traffic through the Su",
-    "Will the 7-day average ship traffic through the Ma",
-    "Will the 7-day average ship traffic through the Ma"
-   ]
-  },
   {
    "ts": "2026-11-16T22:54:58.482881+00:00",
    "swapped": 3,
@@ -152372,7 +152374,19 @@
     "Next UK general election held by August 15, 2029?",
     "Will the median home value in NYC be between $458,"
    ]
+  },
+  {
+   "ts": "2026-12-07T22:14:05.880275+00:00",
+   "swapped": 2,
+   "out": [
+    "Will any AI model reach 90% on HLE-Diamond by Sept",
+    "Will the 7-day average ship traffic through the St"
+   ],
+   "in": [
+    "Will Brazil\u2019s Annual Inflation in 2026 be between ",
+    "Next UK general election held by December 31, 2028"
+   ]
   }
  ],
- "reviewed_at": 1796678037.5567663
+ "reviewed_at": 1796681645.880275
 }

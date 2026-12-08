@@ -488,7 +488,7 @@
    "question": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Normandie?",
    "yes": "1014039469111689066828734072137577094821478803756264960924648299402113318912",
    "no": "1014039469111689066828734072137577094821478803756264960924648299402113318913",
-   "rate": 61.0,
+   "rate": 62.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -548,7 +548,7 @@
    "question": "Will Partido Popular (PP) win the Cantabria regional election?",
    "yes": "1194900609800778646535903047024450114265992071228223223006348721002760896512",
    "no": "1194900609800778646535903047024450114265992071228223223006348721002760896513",
-   "rate": 45.0,
+   "rate": 46.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -563,7 +563,7 @@
    "question": "Will Partido Socialista Obrero Espa\u00f1ol (PSOE) win the Castilla-La Mancha regional election?",
    "yes": "1140936385774843383505911034549536115216833154571909088837780899024655613952",
    "no": "1140936385774843383505911034549536115216833154571909088837780899024655613953",
-   "rate": 74.0,
+   "rate": 75.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -593,7 +593,7 @@
    "question": "Will Partido Popular (PP) win the Madrid regional election?",
    "yes": "950274598450152703830730437689894681013462851083615761317910039021773389824",
    "no": "950274598450152703830730437689894681013462851083615761317910039021773389825",
-   "rate": 100.0,
+   "rate": 95.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -623,7 +623,7 @@
    "question": "Will Partido Popular (PP) win the La Rioja regional election?",
    "yes": "1290641501211252890645587542683020998779170645211472080725866360762896744448",
    "no": "1290641501211252890645587542683020998779170645211472080725866360762896744449",
-   "rate": 2.0,
+   "rate": 1.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -739,26 +739,11 @@
    "rate0": 40.0
   },
   {
-   "cond": "0x01fe8a00a8d6350a5031dd03a77e37a6ac000000000000000000000000000000",
-   "question": "Will a Chinese AI model reach 1510 Overall Arena Score by March 31, 2027?",
-   "yes": "902044461813417832478172941704407806054132344564593804825020047031766351872",
-   "no": "902044461813417832478172941704407806054132344564593804825020047031766351873",
-   "rate": 40.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.7,
-   "est_reward_day": 40.0,
-   "end": "2027-04-01T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 40.0
-  },
-  {
    "cond": "0x029fc18fbeaa9e0649bc0ed698f916faae008000000000000000000000000100",
    "question": "Will Partido Popular (PP) win the Asturias regional election?",
    "yes": "1186890292863123162896445396435779344930518541032151933848333781583559393536",
    "no": "1186890292863123162896445396435779344930518541032151933848333781583559393537",
-   "rate": 54.0,
+   "rate": 52.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -784,19 +769,34 @@
    "rate0": 98.0
   },
   {
-   "cond": "0x02c85c9edc933ac21241f91805c003e804008000000000000000000000000000",
-   "question": "Will Valdas Benkunskas win the 2027 Vilnius mayoral election?",
-   "yes": "1258634353686958664508956133473262063454918349728839477423165473626423033856",
-   "no": "1258634353686958664508956133473262063454918349728839477423165473626423033857",
-   "rate": 52.0,
+   "cond": "0x1ffd22f6ef67f25096d21f7acc08b3dd7e631852aa32c6c26f5f1dc413a36252",
+   "question": "Will UK GDP growth in Q4 2026 be between 0.2% and 0.3%?",
+   "yes": "14301032721487457045097447862348660083881049852481390552689829272564980149659",
+   "no": "100426578580643075152993234480403646989526656819915868521676230616547531779527",
+   "rate": 78.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.1,
+   "est_reward_day": 78.0,
+   "end": "2027-02-12T00:00:00Z",
+   "share0": 1.0,
+   "rate0": 78.0
+  },
+  {
+   "cond": "0x025abc582dfaa58de8e9a5f3c2b208ee8c008000000000000000000000000000",
+   "question": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Corse?",
+   "yes": "1064941838627253897134783466298733827038704475448321537555627432885079769088",
+   "no": "1064941838627253897134783466298733827038704475448321537555627432885079769089",
+   "rate": 44.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
    "collateral": 18.700000000000003,
-   "est_reward_day": 51.0,
-   "end": "2027-03-22T03:59:00Z",
+   "est_reward_day": 44.0,
+   "end": "2027-04-19T03:59:00Z",
    "share0": 1.0,
-   "rate0": 51.0
+   "rate0": 44.0
   }
  ],
  "positions": {
@@ -4129,7 +4129,7 @@
   "0xfafaa706aa77ca7becd5741282e7455659580cbfe62a3881d5020b4b453d5753": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.435,
+   "mid": 0.43,
    "share": 1.0,
    "reward": 9.29485488192705,
    "fills": 0,
@@ -19282,9 +19282,9 @@
   "0x1ffd22f6ef67f25096d21f7acc08b3dd7e631852aa32c6c26f5f1dc413a36252": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.245,
-   "share": null,
-   "reward": 33.47972908827801,
+   "mid": 0.3,
+   "share": 1.0,
+   "reward": 33.87050157672637,
    "fills": 0,
    "q": "Will UK GDP growth in Q4 2026 be between 0.2% and 0.3%?"
   },
@@ -24045,7 +24045,7 @@
    "cash": 0.0,
    "mid": 0.705,
    "share": 1.0,
-   "reward": 42.12522975796378,
+   "reward": 42.135715630126484,
    "fills": 0,
    "q": "Will Off Campus rank in Google\u2019s Top 5 Most Searched TV Shows of 2026?"
   },
@@ -25654,9 +25654,9 @@
   "0xf1fdd4cc9408c089de7e537e405e09c8835e38afdc36b9e4c3e5337985212ffa": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.675,
+   "mid": 0.6699999999999999,
    "share": 1.0,
-   "reward": 41.402136444576634,
+   "reward": 41.423108188902056,
    "fills": 0,
    "q": "Will Trump speak to Jensen Huang by December 31?"
   },
@@ -25933,9 +25933,9 @@
   "0xd048dcc10550c39b05edb4906e9c567b60f50ea56579c8708004c81f163985e6": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.425,
+   "mid": 0.43,
    "share": 1.0,
-   "reward": 41.59218501553351,
+   "reward": 41.61665205057984,
    "fills": 0,
    "q": "Will Russia capture all of Bilohirya by January 31, 2027?"
   },
@@ -26014,9 +26014,9 @@
   "0xacbf0646e778be3fc5fa682fffcb6bdacb1f6a4527274dd6b90bfa675f55f103": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.32,
+   "mid": 0.325,
    "share": 1.0,
-   "reward": 29.812733387650866,
+   "reward": 29.83370513197629,
    "fills": 0,
    "q": "Will Trump meet with Jensen Huang by December 31, 2026?"
   },
@@ -26052,7 +26052,7 @@
    "cash": 0.0,
    "mid": 0.435,
    "share": 1.0,
-   "reward": 28.766075046986625,
+   "reward": 28.78704679131205,
    "fills": 0,
    "q": "Will Trump meet with Sam Altman by December 31, 2026?"
   },
@@ -26160,7 +26160,7 @@
    "cash": 0.0,
    "mid": 0.45,
    "share": 1.0,
-   "reward": 35.1190871449161,
+   "reward": 35.14355417996243,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by January 31, 2027?"
   },
@@ -26169,16 +26169,16 @@
    "cash": 0.0,
    "mid": 0.29000000000000004,
    "share": 1.0,
-   "reward": 36.13233180774996,
+   "reward": 36.156798842796285,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by December 31, 2026?"
   },
   "0x281b46e94032429941e1ab9479f11fe483e3d171818fc8bd6c4c59563e663bc3": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.675,
+   "mid": 0.6799999999999999,
    "share": 1.0,
-   "reward": 35.98368928995954,
+   "reward": 36.00815632500587,
    "fills": 0,
    "q": "Will Russia capture all of Lobkove by March 31, 2027?"
   },
@@ -26214,7 +26214,7 @@
    "cash": 0.0,
    "mid": 0.254,
    "share": 1.0,
-   "reward": 174.3549283668525,
+   "reward": 174.44580592559603,
    "fills": 0,
    "q": "Will There be 0-169 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -27618,7 +27618,7 @@
    "cash": 0.0,
    "mid": 0.44,
    "share": 1.0,
-   "reward": 90.11499297732547,
+   "reward": 90.40859739788144,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -27735,7 +27735,7 @@
    "cash": 0.0,
    "mid": 0.6799999999999999,
    "share": 1.0,
-   "reward": 126.89316820495446,
+   "reward": 126.9008526030327,
    "fills": 0,
    "q": "Will Partido Popular (PP) win the La Rioja regional election?"
   },
@@ -27751,9 +27751,9 @@
   "0x02bba7877d7324092067d3bc8a34627941008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.355,
+   "mid": 0.365,
    "share": 1.0,
-   "reward": 83.64303224196604,
+   "reward": 84.0065424769401,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -27904,9 +27904,9 @@
   "0x019fc34bfd2bea503addb68da849586601000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.29,
+   "mid": 0.305,
    "share": 1.0,
-   "reward": 83.44151303945257,
+   "reward": 83.58132466828876,
    "fills": 0,
    "q": "Will Pallas or Vesta be broken by June 30, 2027?"
   },
@@ -27960,7 +27960,7 @@
    "cash": 0.0,
    "mid": 0.39,
    "share": 1.0,
-   "reward": 73.56905079565598,
+   "reward": 73.92557044918824,
    "fills": 0,
    "q": "Will Emir Zild\u017eovi\u0107 be the next Serbian Minister of Finance?"
   },
@@ -28041,7 +28041,7 @@
    "cash": 0.0,
    "mid": 0.415,
    "share": 1.0,
-   "reward": 62.30096895097992,
+   "reward": 62.97905535083536,
    "fills": 0,
    "q": "Will Yuji Kuroiwa win the 2027 Kanagawa gubernatorial election?"
   },
@@ -28093,9 +28093,9 @@
   "0x0219d61bdaa87a305b01acca2323fd8b40008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.575,
+   "mid": 0.6,
    "share": 1.0,
-   "reward": 54.573655939559906,
+   "reward": 55.24123025971396,
    "fills": 0,
    "q": "Will Partido Popular (PP) win the Madrid regional election?"
   },
@@ -28122,7 +28122,7 @@
    "cash": 0.0,
    "mid": 0.515,
    "share": 1.0,
-   "reward": 112.07040734118982,
+   "reward": 112.59400713268901,
    "fills": 0,
    "q": "Will Partido Socialista Obrero Espa\u00f1ol (PSOE) win the Castilla-La Mancha regiona"
   },
@@ -28509,7 +28509,7 @@
    "cash": 0.0,
    "mid": 0.485,
    "share": 1.0,
-   "reward": 45.64846421491801,
+   "reward": 45.96933714460477,
    "fills": 0,
    "q": "Will Partido Popular (PP) win the Cantabria regional election?"
   },
@@ -28536,7 +28536,7 @@
    "cash": 0.0,
    "mid": 0.28500000000000003,
    "share": 1.0,
-   "reward": 33.62002114371011,
+   "reward": 33.67594579524457,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
@@ -28545,7 +28545,7 @@
    "cash": 0.0,
    "mid": 0.646,
    "share": 1.0,
-   "reward": 67.64592700740224,
+   "reward": 68.0234184052599,
    "fills": 0,
    "q": "Will stavn have the most AWP kills at PGL Major Singapore 2026?"
   },
@@ -28608,7 +28608,7 @@
    "cash": 0.0,
    "mid": 0.49,
    "share": 1.0,
-   "reward": 30.162110172281622,
+   "reward": 30.218034823816094,
    "fills": 0,
    "q": "Will a Google AI model reach 1570 Overall Arena Score by March 31, 2027?"
   },
@@ -28617,7 +28617,7 @@
    "cash": 0.0,
    "mid": 0.455,
    "share": 1.0,
-   "reward": 30.263813781120184,
+   "reward": 30.319738432654656,
    "fills": 0,
    "q": "Will a Google AI model reach 1625 Overall Arena Score by December 31, 2027?"
   },
@@ -28626,7 +28626,7 @@
    "cash": 0.0,
    "mid": 0.497,
    "share": 1.0,
-   "reward": 31.792906518815887,
+   "reward": 31.84883117035036,
    "fills": 0,
    "q": "Will an Anthropic AI model reach 1550 Overall Arena Score by March 31, 2027?"
   },
@@ -28644,7 +28644,7 @@
    "cash": 0.0,
    "mid": 0.59,
    "share": 1.0,
-   "reward": 97.05415934149593,
+   "reward": 97.48688157425161,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -28698,7 +28698,7 @@
    "cash": 0.0,
    "mid": 0.785,
    "share": 1.0,
-   "reward": 8.128462022451883,
+   "reward": 8.184386673986351,
    "fills": 0,
    "q": "Will any AI model reach 1580 Overall Arena Score by December 31, 2027?"
   },
@@ -28860,7 +28860,7 @@
    "cash": 0.0,
    "mid": 0.45,
    "share": 1.0,
-   "reward": 8.628744389991512,
+   "reward": 9.013226369290987,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -28869,7 +28869,7 @@
    "cash": 0.0,
    "mid": 0.385,
    "share": 1.0,
-   "reward": 2.6675031967295557,
+   "reward": 2.6744937781713647,
    "fills": 0,
    "q": "Will Partido Socialista Obrero Espa\u00f1ol (PSOE) win the Canary Islands regional el"
   },
@@ -28914,7 +28914,7 @@
    "cash": 0.0,
    "mid": 0.505,
    "share": 1.0,
-   "reward": 6.196007914565225,
+   "reward": 6.545536986655657,
    "fills": 0,
    "q": "Will Trump pardon John Bolton before 2028?"
   },
@@ -28923,7 +28923,7 @@
    "cash": 0.0,
    "mid": 0.4,
    "share": 1.0,
-   "reward": 5.226515005929052,
+   "reward": 5.4921571007177805,
    "fills": 0,
    "q": "Will David Lisnard win the most votes in the first round of the 2027 French pres"
   },
@@ -28932,16 +28932,16 @@
    "cash": 0.0,
    "mid": 0.31,
    "share": 1.0,
-   "reward": 4.984680322806043,
+   "reward": 5.264303580478389,
    "fills": 0,
    "q": "Israel military action on Damascus by January 31, 2027?"
   },
   "0x01f1b3d2a3b846f0935ec703d0f909585c000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.19999999999999998,
+   "mid": 0.16999999999999998,
    "share": 1.0,
-   "reward": 4.984680322806043,
+   "reward": 5.236455225723764,
    "fills": 0,
    "q": "FDA approves zovegalisib by December 31, 2027?"
   },
@@ -28950,7 +28950,7 @@
    "cash": 0.0,
    "mid": 0.515,
    "share": 1.0,
-   "reward": 4.984680322806043,
+   "reward": 5.264303580478389,
    "fills": 0,
    "q": "Israel military action against Syria by March 31, 2027?"
   },
@@ -28958,8 +28958,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.51,
-   "share": 0.38438210765731756,
-   "reward": 3.80450327492016,
+   "share": null,
+   "reward": 3.8146187324235075,
    "fills": 0,
    "q": "Will a Chinese AI model reach 1510 Overall Arena Score by March 31, 2027?"
   },
@@ -28968,7 +28968,7 @@
    "cash": 0.0,
    "mid": 0.49,
    "share": 1.0,
-   "reward": 3.9648212321102636,
+   "reward": 4.329719100357206,
    "fills": 0,
    "q": "Will Partido Popular (PP) win the Asturias regional election?"
   },
@@ -28984,11 +28984,20 @@
   "0x02c85c9edc933ac21241f91805c003e804008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.66,
-   "share": 0.08536077808622121,
-   "reward": 1.9168123339490721,
+   "mid": 0.655,
+   "share": null,
+   "reward": 1.9198920198017613,
    "fills": 0,
    "q": "Will Valdas Benkunskas win the 2027 Vilnius mayoral election?"
+  },
+  "0x025abc582dfaa58de8e9a5f3c2b208ee8c008000000000000000000000000000": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.615,
+   "share": 1.0,
+   "reward": 0.22043576271445664,
+   "fills": 0,
+   "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   }
  },
  "history": [
@@ -138882,17 +138891,30 @@
    "w": 2994528
   },
   {
-   "ts": "2026-12-08T08:15:20.914466+00:00",
-   "dt_h": 0.102,
-   "reward_tick": 4.2364,
-   "reward_total": 71695.19,
+   "ts": "2026-12-08T08:19:24.529249+00:00",
+   "dt_h": 0.17,
+   "reward_tick": 7.1426,
+   "reward_total": 71698.1,
    "mm_value": -688.26,
-   "net": 71006.93,
-   "avg_share": 0.9597,
+   "net": 71009.84,
+   "avg_share": 1.0,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2994529
+  },
+  {
+   "ts": "2026-12-08T08:25:24.900703+00:00",
+   "dt_h": 0.102,
+   "reward_tick": 4.604,
+   "reward_total": 71702.7,
+   "mm_value": -688.26,
+   "net": 71014.44,
+   "avg_share": 1.0,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2994530
   }
  ],
  "fills": [
@@ -144828,8 +144850,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 71695.18893526356,
- "last_ts": 1796717720.9144661,
+ "reward_total": 71702.69914914173,
+ "last_ts": 1796718324.9007027,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -144840,7 +144862,7 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-08T08:15:20.914466+00:00",
+  "ts": "2026-12-08T08:25:24.900703+00:00",
   "dt_h": 0.017,
   "markets": [
    {
@@ -144899,7 +144921,7 @@
    },
    {
     "q": "Will Dune: Part Three win Best Sound at the 99th A",
-    "mid": 0.435,
+    "mid": 0.43,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -144933,21 +144955,21 @@
    },
    {
     "q": "Will Trump speak to Jensen Huang by December 31?",
-    "mid": 0.675,
+    "mid": 0.67,
     "share": 1.0,
     "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Bilohirya by January 31",
-    "mid": 0.425,
+    "mid": 0.43,
     "share": 1.0,
     "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Jensen Huang by December 31, ",
-    "mid": 0.32,
+    "mid": 0.325,
     "share": 1.0,
     "earned": 0.0021,
     "inv": 0.0
@@ -144975,7 +144997,7 @@
    },
    {
     "q": "Will Russia capture all of Lobkove by March 31, 20",
-    "mid": 0.675,
+    "mid": 0.68,
     "share": 1.0,
     "earned": 0.0024,
     "inv": 0.0
@@ -144984,12 +145006,12 @@
     "q": "Will There be 0-169 HE Grenade Kills at PGL Major ",
     "mid": 0.254,
     "share": 1.0,
-    "earned": 0.009,
+    "earned": 0.0091,
     "inv": 0.0
    },
    {
     "q": "Will Pallas or Vesta be broken by June 30, 2027?",
-    "mid": 0.29,
+    "mid": 0.305,
     "share": 1.0,
     "earned": 0.0139,
     "inv": 0.0
@@ -145026,7 +145048,7 @@
     "q": "Will Marine Le Pen win the most votes in the first",
     "mid": 0.59,
     "share": 1.0,
-    "earned": 0.0424,
+    "earned": 0.0432,
     "inv": 0.0
    },
    {
@@ -145040,56 +145062,56 @@
     "q": "Will Marine Le Pen win the most votes in the first",
     "mid": 0.44,
     "share": 1.0,
-    "earned": 0.0292,
+    "earned": 0.0293,
     "inv": 0.0
    },
    {
     "q": "Will stavn have the most AWP kills at PGL Major Si",
     "mid": 0.646,
     "share": 1.0,
-    "earned": 0.0375,
+    "earned": 0.0376,
     "inv": 0.0
    },
    {
     "q": "Will Partido Popular (PP) win the Cantabria region",
     "mid": 0.485,
     "share": 1.0,
-    "earned": 0.0313,
+    "earned": 0.0321,
     "inv": 0.0
    },
    {
     "q": "Will Partido Socialista Obrero Espa\u00f1ol (PSOE) win ",
     "mid": 0.515,
     "share": 1.0,
-    "earned": 0.0515,
+    "earned": 0.0523,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
-    "mid": 0.355,
+    "mid": 0.365,
     "share": 1.0,
-    "earned": 0.0362,
+    "earned": 0.0363,
     "inv": 0.0
    },
    {
     "q": "Will Partido Popular (PP) win the Madrid regional ",
-    "mid": 0.575,
+    "mid": 0.6,
     "share": 1.0,
-    "earned": 0.0695,
+    "earned": 0.0662,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
     "mid": 0.45,
     "share": 1.0,
-    "earned": 0.0382,
+    "earned": 0.0383,
     "inv": 0.0
    },
    {
     "q": "Will Partido Popular (PP) win the La Rioja regiona",
     "mid": 0.68,
     "share": 1.0,
-    "earned": 0.0014,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
@@ -145103,99 +145125,83 @@
     "q": "Will Trump pardon John Bolton before 2028?",
     "mid": 0.505,
     "share": 1.0,
-    "earned": 0.0348,
+    "earned": 0.0349,
     "inv": 0.0
    },
    {
     "q": "Will Emir Zild\u017eovi\u0107 be the next Serbian Minister o",
     "mid": 0.39,
     "share": 1.0,
-    "earned": 0.0355,
+    "earned": 0.0356,
     "inv": 0.0
    },
    {
     "q": "Will David Lisnard win the most votes in the first",
     "mid": 0.4,
     "share": 1.0,
-    "earned": 0.0264,
+    "earned": 0.0265,
     "inv": 0.0
    },
    {
     "q": "Israel military action on Damascus by January 31, ",
     "mid": 0.31,
     "share": 1.0,
-    "earned": 0.0278,
+    "earned": 0.0279,
     "inv": 0.0
    },
    {
     "q": "FDA approves zovegalisib by December 31, 2027?",
-    "mid": 0.2,
+    "mid": 0.17,
     "share": 1.0,
-    "earned": 0.0278,
+    "earned": 0.0279,
     "inv": 0.0
    },
    {
     "q": "Israel military action against Syria by March 31, ",
     "mid": 0.515,
     "share": 1.0,
-    "earned": 0.0278,
-    "inv": 0.0
-   },
-   {
-    "q": "Will a Chinese AI model reach 1510 Overall Arena S",
-    "mid": 0.51,
-    "share": 0.3844,
-    "earned": 0.0107,
+    "earned": 0.0279,
     "inv": 0.0
    },
    {
     "q": "Will Partido Popular (PP) win the Asturias regiona",
     "mid": 0.49,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0363,
     "inv": 0.0
    },
    {
     "q": "Will Yuji Kuroiwa win the 2027 Kanagawa gubernator",
     "mid": 0.415,
     "share": 1.0,
-    "earned": 0.0674,
+    "earned": 0.0676,
     "inv": 0.0
    },
    {
-    "q": "Will Valdas Benkunskas win the 2027 Vilnius mayora",
-    "mid": 0.66,
-    "share": 0.0854,
-    "earned": 0.0027,
+    "q": "Will UK GDP growth in Q4 2026 be between 0.2% and ",
+    "mid": 0.3,
+    "share": 1.0,
+    "earned": 0.0544,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Marine Le Pen win the most votes in the first",
+    "mid": 0.615,
+    "share": 1.0,
+    "earned": 0.0307,
     "inv": 0.0
    }
   ],
-  "reward_tick": 0.6666,
-  "reward_total": 71695.19,
+  "reward_tick": 0.7742,
+  "reward_total": 71702.7,
   "mm_value": -688.26,
-  "net": 71006.93,
-  "avg_share": 0.9597,
+  "net": 71014.44,
+  "avg_share": 1.0,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-17T08:01:19.306519+00:00",
-   "swapped": 4,
-   "out": [
-    "Will NVIDIA's next CEO be an external candidate?",
-    "Will Germany GDP growth in Q4 2026 be at least 1.9",
-    "Will NVIDIA's next CEO be an internal candidate?",
-    "Will the median home value in the DC Metro be less"
-   ],
-   "in": [
-    "Jon Ossoff 2028 presidential odds leader on Decemb",
-    "Will the median home value in the Chicago Metro be",
-    "Will the median home value in NYC be between $458,",
-    "Marco Rubio Republican nomination odds leader on M"
-   ]
-  },
   {
    "ts": "2026-11-17T09:02:07.527793+00:00",
    "swapped": 4,
@@ -153331,7 +153337,19 @@
     "Will Yuji Kuroiwa win the 2027 Kanagawa gubernator",
     "Will Valdas Benkunskas win the 2027 Vilnius mayora"
    ]
+  },
+  {
+   "ts": "2026-12-08T08:18:12.045023+00:00",
+   "swapped": 2,
+   "out": [
+    "Will Valdas Benkunskas win the 2027 Vilnius mayora",
+    "Will a Chinese AI model reach 1510 Overall Arena S"
+   ],
+   "in": [
+    "Will UK GDP growth in Q4 2026 be between 0.2% and ",
+    "Will Marine Le Pen win the most votes in the first"
+   ]
   }
  ],
- "reviewed_at": 1796714241.123232
+ "reviewed_at": 1796717892.0450232
 }

@@ -458,7 +458,7 @@
    "question": "Will any AI model reach 1580 Overall Arena Score by December 31, 2027?",
    "yes": "840097212114835369495637525344850087055709143460055623301797756439086759936",
    "no": "840097212114835369495637525344850087055709143460055623301797756439086759937",
-   "rate": 6.0,
+   "rate": 3.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -473,7 +473,7 @@
    "question": "Will There be 15-19 Knife Kills at PGL Major Singapore 2026?",
    "yes": "115583430208293277252626561711338384899541642418277395794927508784928821140442",
    "no": "55779068912961236890708509405077616556942942967932715223898078067482606994236",
-   "rate": 38.0,
+   "rate": 37.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
@@ -563,7 +563,7 @@
    "question": "Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs?",
    "yes": "1246704992065353380247163256117151215204591256064857156170645871612290662656",
    "no": "1246704992065353380247163256117151215204591256064857156170645871612290662657",
-   "rate": 51.0,
+   "rate": 50.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -578,7 +578,7 @@
    "question": "Will Pablo Isla be the next Spanish Minister of Economy?",
    "yes": "911325210697560555239246512089744666345045919044569960778795407748167107328",
    "no": "911325210697560555239246512089744666345045919044569960778795407748167107329",
-   "rate": 31.0,
+   "rate": 41.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -608,7 +608,7 @@
    "question": "Will There be 20-24 Knife Kills at PGL Major Singapore 2026?",
    "yes": "45157298181725078000245961966242933531208962511520288497134599004466589734174",
    "no": "22785487261920845218494061568443579989355673029587068078436959989699756412089",
-   "rate": 32.0,
+   "rate": 33.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
@@ -623,7 +623,7 @@
    "question": "Will the Central Bank of Colombia make no change to the monetary policy interest rate at the March meeting?",
    "yes": "1314628870096568031734340883982875659026213420298387206377994758208213746176",
    "no": "1314628870096568031734340883982875659026213420298387206377994758208213746177",
-   "rate": 24.0,
+   "rate": 33.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
@@ -634,26 +634,11 @@
    "rate0": 46.0
   },
   {
-   "cond": "0x014668ce2e8a040628dce4ebe9d28bbc4c000000000000000000000000000000",
-   "question": "Will GPT Astra 6.3+ debut at a score of at least 1410 by June 30, 2027?",
-   "yes": "576715483387974733507800155653156156791889540991975848788920658984848850944",
-   "no": "576715483387974733507800155653156156791889540991975848788920658984848850945",
-   "rate": 40.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.699999999999996,
-   "est_reward_day": 40.0,
-   "end": "2027-07-01T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 40.0
-  },
-  {
    "cond": "0x028fd6599b798af7a35ed58af795c1cc4f008000000000000000000000000200",
    "question": "Will Connor Storrie be named People's Sexiest Man Alive in 2027?",
    "yes": "1158764216956713326319911105968929207413183491392390886530821466275585196544",
    "no": "1158764216956713326319911105968929207413183491392390886530821466275585196545",
-   "rate": 33.0,
+   "rate": 43.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -662,36 +647,6 @@
    "end": "2028-01-01T04:59:00Z",
    "share0": 1.0,
    "rate0": 32.0
-  },
-  {
-   "cond": "0x02f49f36ce00884ed66d1df5af24e47290008000000000000000000000000000",
-   "question": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Nouvelle-Aquitaine?",
-   "yes": "1336835236173269401110175058425155254811955275957330078953774554584528715776",
-   "no": "1336835236173269401110175058425155254811955275957330078953774554584528715777",
-   "rate": 63.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 60.0,
-   "end": "2027-04-19T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 60.0
-  },
-  {
-   "cond": "0x9dce17598f3e81c2f7c349c4591403efc0e01d69ac48aa95b07f5b3fc58650a1",
-   "question": "Will Mexico GDP growth in Q4 2026 be between 2.0% and 2.5%?",
-   "yes": "32293446459884657896838858910784228175189928179903744319201950740155723771305",
-   "no": "36668182654090600048460369913300050638713853567518966062036964881763442318060",
-   "rate": 4.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 103.0,
-   "end": "2027-01-29T12:00:00Z",
-   "share0": 1.0,
-   "rate0": 103.0
   },
   {
    "cond": "0x02762baa9f9ad99de2b1ef6e103013855f008000000000000000000000000000",
@@ -709,36 +664,6 @@
    "rate0": 76.0
   },
   {
-   "cond": "0xf1bf3837fa8ceddb0484550c73caf79e0b59ec43c94e6255006ff7dc3bb70a22",
-   "question": "Will the 7-day average ship traffic through the Panama Canal be 27+ on January 31?",
-   "yes": "89016436900536340159059132912151626729464421604007328494112879676429605932122",
-   "no": "86580702574586714926386655401465287815915924668936676629153015525408387515493",
-   "rate": 5.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 40.0,
-   "end": "2027-02-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 40.0
-  },
-  {
-   "cond": "0x01ee9996ee15aa0dcb19f8520844c12ea9000000000000000000000000000000",
-   "question": "Mohammad Reza Sheibani leaves Lebanon by March 31, 2027?",
-   "yes": "873882486256818469762021985986989719177062899296100308723845853971046465536",
-   "no": "873882486256818469762021985986989719177062899296100308723845853971046465537",
-   "rate": 40.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 40.0,
-   "end": "2027-04-01T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 40.0
-  },
-  {
    "cond": "0x016de3159d57d258de85bb97c12b70b028000000000000000000000000000000",
    "question": "Will the next GPT Sol model (6.3+) debut at a score of at least 1410 by June 30, 2027?",
    "yes": "646466457793869279356781827470009361418944500141475363423751254622162911232",
@@ -754,36 +679,6 @@
    "rate0": 40.0
   },
   {
-   "cond": "0x013529f8fc52eec41f7256dce6287925f4000000000000000000000000000000",
-   "question": "Will the next GPT Sol model (6.3+) debut in the top 20 of the Text Arena leaderboard by June 30, 2027?",
-   "yes": "546245427256326650554231695616713786040362647436280971055438990551478697984",
-   "no": "546245427256326650554231695616713786040362647436280971055438990551478697985",
-   "rate": 40.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 40.0,
-   "end": "2027-07-01T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 40.0
-  },
-  {
-   "cond": "0x02c491044f9b2a4d751bbd7707126efc05008000000000000000000000000200",
-   "question": "Will Yutaka Arai win the 2027 Sapporo mayoral election?",
-   "yes": "1251928591306669726715107460409542254570857205894187737014786607733467513344",
-   "no": "1251928591306669726715107460409542254570857205894187737014786607733467513345",
-   "rate": 3.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 38.909643788010484,
-   "end": "2027-04-12T03:59:00Z",
-   "share0": 0.7341442224152922,
-   "rate0": 53.0
-  },
-  {
    "cond": "0x54fa169d775ecd5953f7eea3865e9530f500318a59d058df420f21cbee9b0e56",
    "question": "Will Rafael Fiziev fight Dan Hooker next?",
    "yes": "101863006280868354797212292182005187722686748964334063517950091915812533250876",
@@ -797,6 +692,111 @@
    "end": "2027-06-28T03:59:00Z",
    "share0": 1.0,
    "rate0": 36.0
+  },
+  {
+   "cond": "0x0289db1ec8d60e05995af94c5fd6889bc8000500000000000000000000000200",
+   "question": "Will the Central Bank of Colombia make no change to the monetary policy interest rate at the April meeting?",
+   "yes": "1148196057440033937694714940201302581879177243682053141421094555152247947776",
+   "no": "1148196057440033937694714940201302581879177243682053141421094555152247947777",
+   "rate": 34.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.1,
+   "est_reward_day": 53.0,
+   "end": "2027-04-30T00:00:00Z",
+   "share0": 1.0,
+   "rate0": 53.0
+  },
+  {
+   "cond": "0x5a14673c9b5ad4020541a6d427e6dcad0d8a050b55dfa130c19481f8cfad494b",
+   "question": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 34+ by January 31?",
+   "yes": "25033326478514574858467996642187799443235323545743123435514186214520698497320",
+   "no": "36486390152764070583892576614437660723196689968804240284790184876587771719111",
+   "rate": 40.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.7,
+   "est_reward_day": 40.0,
+   "end": "2027-02-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 40.0
+  },
+  {
+   "cond": "0xc23fdf34eede9fb47841c4773c3937a56c1b6359b74da025979a32b9201e9afe",
+   "question": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 32+ by January 31?",
+   "yes": "78396210765134885642410883688522901595460511929398335779988791392734000827541",
+   "no": "95614034067800198049765946695028661064925496466051208215659969344884846460490",
+   "rate": 40.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 40.0,
+   "end": "2027-02-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 40.0
+  },
+  {
+   "cond": "0x012fdae5ba92ffa88b7894d3b233536faf000000000000000000000000000000",
+   "question": "Will GPT Astra 6.3+ debut at a score of at least 1430 by June 30, 2027?",
+   "yes": "536865434807795566133970714294033299444390519468353045696194119198337662976",
+   "no": "536865434807795566133970714294033299444390519468353045696194119198337662977",
+   "rate": 40.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 40.0,
+   "end": "2027-07-01T03:59:00Z",
+   "share0": 1.0,
+   "rate0": 40.0
+  },
+  {
+   "cond": "0x0150113585abfdf71e1aaee3c6be6759e2000000000000000000000000000000",
+   "question": "Will the next GPT Sol model (6.3+) debut at a score of at least 1430 by June 30, 2027?",
+   "yes": "593779386407894151559350621520127321746214022540778115640228910316595970048",
+   "no": "593779386407894151559350621520127321746214022540778115640228910316595970049",
+   "rate": 40.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 40.0,
+   "end": "2027-07-01T03:59:00Z",
+   "share0": 1.0,
+   "rate0": 40.0
+  },
+  {
+   "cond": "0x016d0cf7405fb4d1e7993f9cd89f272112000000000000000000000000000000",
+   "question": "Will the next GPT Sol model (6.3+) debut at a score of at least 1450 by June 30, 2027?",
+   "yes": "644988665486456519736431801807259373869026618492364157570892608151591321600",
+   "no": "644988665486456519736431801807259373869026618492364157570892608151591321601",
+   "rate": 40.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 40.0,
+   "end": "2027-07-01T03:59:00Z",
+   "share0": 1.0,
+   "rate0": 40.0
+  },
+  {
+   "cond": "0x01f3d3fffb0479d4571559d1c7d3d8ef34000000000000000000000000000000",
+   "question": "Will Oracle (ORCL) Q2 remaining performance obligations be above $687.5B?",
+   "yes": "883119855025213198583738932196410847851983775749094183210269942735674802176",
+   "no": "883119855025213198583738932196410847851983775749094183210269942735674802177",
+   "rate": 1.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 40.0,
+   "end": "2027-02-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 40.0
   }
  ],
  "positions": {
@@ -4523,7 +4523,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4685,
+   "mid": 0.4675,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -24998,8 +24998,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.435,
-   "share": 0.018212635646417074,
-   "reward": 51.87814885794244,
+   "share": null,
+   "reward": 51.87833941689281,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Panama Canal be 27+ on January 3"
   },
@@ -25159,9 +25159,9 @@
   "0x5a14673c9b5ad4020541a6d427e6dcad0d8a050b55dfa130c19481f8cfad494b": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.26,
-   "share": null,
-   "reward": 29.868184486623925,
+   "mid": 0.425,
+   "share": 1.0,
+   "reward": 30.002997802404003,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 34+ b"
   },
@@ -25177,9 +25177,9 @@
   "0xc23fdf34eede9fb47841c4773c3937a56c1b6359b74da025979a32b9201e9afe": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.48,
-   "share": null,
-   "reward": 52.38761043087381,
+   "mid": 0.51,
+   "share": 1.0,
+   "reward": 52.549051360300055,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 32+ b"
   },
@@ -25656,7 +25656,7 @@
    "cash": 0.0,
    "mid": 0.6599999999999999,
    "share": 1.0,
-   "reward": 45.37827306820589,
+   "reward": 45.40088492753079,
    "fills": 0,
    "q": "Will Trump speak to Jensen Huang by December 31?"
   },
@@ -25933,9 +25933,9 @@
   "0xd048dcc10550c39b05edb4906e9c567b60f50ea56579c8708004c81f163985e6": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.425,
+   "mid": 0.42,
    "share": 1.0,
-   "reward": 46.18986757076015,
+   "reward": 46.216248073305884,
    "fills": 0,
    "q": "Will Russia capture all of Bilohirya by January 31, 2027?"
   },
@@ -26014,9 +26014,9 @@
   "0xacbf0646e778be3fc5fa682fffcb6bdacb1f6a4527274dd6b90bfa675f55f103": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.22999999999999998,
+   "mid": 0.25,
    "share": 1.0,
-   "reward": 33.70215029561245,
+   "reward": 33.72266760131938,
    "fills": 0,
    "q": "Will Trump meet with Jensen Huang by December 31, 2026?"
   },
@@ -26025,7 +26025,7 @@
    "cash": 0.0,
    "mid": 0.285,
    "share": 1.0,
-   "reward": 51.596152139928805,
+   "reward": 51.83863276196484,
    "fills": 0,
    "q": "Will There be 20-24 Knife Kills at PGL Major Singapore 2026?"
   },
@@ -26052,7 +26052,7 @@
    "cash": 0.0,
    "mid": 0.49,
    "share": 1.0,
-   "reward": 32.72762321688763,
+   "reward": 32.750235076212526,
    "fills": 0,
    "q": "Will Trump meet with Sam Altman by December 31, 2026?"
   },
@@ -26158,9 +26158,9 @@
   "0x289e6de99db019aa0178c1d14094073ef4f8682318257728f392ff9c6a312045": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.445,
+   "mid": 0.41500000000000004,
    "share": 1.0,
-   "reward": 39.491732189747694,
+   "reward": 39.51811269229343,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by January 31, 2027?"
   },
@@ -26169,7 +26169,7 @@
    "cash": 0.0,
    "mid": 0.275,
    "share": 1.0,
-   "reward": 40.74929886780799,
+   "reward": 40.77567937035372,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by December 31, 2026?"
   },
@@ -26178,7 +26178,7 @@
    "cash": 0.0,
    "mid": 0.6799999999999999,
    "share": 1.0,
-   "reward": 40.14041919303698,
+   "reward": 40.16679969558272,
    "fills": 0,
    "q": "Will Russia capture all of Lobkove by March 31, 2027?"
   },
@@ -26214,7 +26214,7 @@
    "cash": 0.0,
    "mid": 0.254,
    "share": 1.0,
-   "reward": 191.14219825738743,
+   "reward": 191.2401829811287,
    "fills": 0,
    "q": "Will There be 0-169 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -26781,7 +26781,7 @@
    "cash": 0.0,
    "mid": 0.685,
    "share": 1.0,
-   "reward": 40.70414788826033,
+   "reward": 40.989277317138765,
    "fills": 0,
    "q": "Will There be 15-19 Knife Kills at PGL Major Singapore 2026?"
   },
@@ -27699,7 +27699,7 @@
    "cash": 0.0,
    "mid": 0.81,
    "share": 1.0,
-   "reward": 31.639727920312634,
+   "reward": 31.64726520675427,
    "fills": 0,
    "q": "Will Rolando Figueroa win the 2027 Neuqu\u00e9n gubernatorial election?"
   },
@@ -27924,7 +27924,7 @@
    "cash": 0.0,
    "mid": 0.26,
    "share": 1.0,
-   "reward": 134.34939758799587,
+   "reward": 134.73251174061556,
    "fills": 0,
    "q": "Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs?"
   },
@@ -27960,7 +27960,7 @@
    "cash": 0.0,
    "mid": 0.31,
    "share": 1.0,
-   "reward": 108.09210434558572,
+   "reward": 108.37852123036784,
    "fills": 0,
    "q": "Will Emir Zild\u017eovi\u0107 be the next Serbian Minister of Finance?"
   },
@@ -27995,8 +27995,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.29500000000000004,
-   "share": 0.08310283411443146,
-   "reward": 8.851676199037584,
+   "share": null,
+   "reward": 8.85237180352443,
    "fills": 0,
    "q": "Will Mexico GDP growth in Q4 2026 be between 2.0% and 2.5%?"
   },
@@ -28536,7 +28536,7 @@
    "cash": 0.0,
    "mid": 0.29000000000000004,
    "share": 1.0,
-   "reward": 43.52156319910741,
+   "reward": 43.56678691775723,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
@@ -28606,9 +28606,9 @@
   "0x01c85f7594940368b74ac0b1753fdd4197000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.52,
+   "mid": 0.505,
    "share": 1.0,
-   "reward": 40.12705599329325,
+   "reward": 40.17227971194306,
    "fills": 0,
    "q": "Will a Google AI model reach 1570 Overall Arena Score by March 31, 2027?"
   },
@@ -28617,16 +28617,16 @@
    "cash": 0.0,
    "mid": 0.45,
    "share": 1.0,
-   "reward": 40.307087264579906,
+   "reward": 40.35231098322972,
    "fills": 0,
    "q": "Will a Google AI model reach 1625 Overall Arena Score by December 31, 2027?"
   },
   "0x011a3fa342540117a476d35c55af5ed6c3000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.49450000000000005,
+   "mid": 0.49350000000000005,
    "share": 1.0,
-   "reward": 41.8028431082326,
+   "reward": 41.848066826882416,
    "fills": 0,
    "q": "Will an Anthropic AI model reach 1550 Overall Arena Score by March 31, 2027?"
   },
@@ -28696,9 +28696,9 @@
   "0x01db7a6976a90d45e41b550b45098122d5000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.81,
+   "mid": 0.805,
    "share": 1.0,
-   "reward": 15.496480971522319,
+   "reward": 15.537842322460998,
    "fills": 0,
    "q": "Will any AI model reach 1580 Overall Arena Score by December 31, 2027?"
   },
@@ -28770,7 +28770,7 @@
    "cash": 0.0,
    "mid": 0.2795,
    "share": 1.0,
-   "reward": 48.19786929394438,
+   "reward": 48.491823465168146,
    "fills": 0,
    "q": "Will Lu Shiow-yen be the next KMT Chairperson?"
   },
@@ -28859,8 +28859,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.53,
-   "share": 0.07413971607559644,
-   "reward": 20.10062613457494,
+   "share": null,
+   "reward": 20.11003898796393,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -28903,9 +28903,9 @@
   "0x0289db1ec8d60e05995af94c5fd6889bc8000500000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.535,
-   "share": null,
-   "reward": 4.370152636697976,
+   "mid": 0.47,
+   "share": 1.0,
+   "reward": 4.54339424604266,
    "fills": 0,
    "q": "Will the Central Bank of Colombia make no change to the monetary policy interest"
   },
@@ -28948,9 +28948,9 @@
   "0x01778d1fefc8943e522943c108279358f0000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.455,
+   "mid": 0.45,
    "share": 1.0,
-   "reward": 44.951237950712304,
+   "reward": 45.25272940837771,
    "fills": 0,
    "q": "Israel military action against Syria by March 31, 2027?"
   },
@@ -29182,9 +29182,9 @@
   "0x01fd84453b9bccb4eba1209c20eeab799f000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.455,
+   "mid": 0.475,
    "share": 1.0,
-   "reward": 31.330484673407838,
+   "reward": 31.63197613107325,
    "fills": 0,
    "q": "Israel military action against Syria by January 31, 2027?"
   },
@@ -29317,9 +29317,9 @@
   "0x4e9a16fab2586067ed75c2c94273d6cc07ceb8bf85c25b84f80c891fff2c6805": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.494,
+   "mid": 0.4905,
    "share": 1.0,
-   "reward": 25.929544159177595,
+   "reward": 26.148125465985018,
    "fills": 0,
    "q": "Will There be 210-229 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -29337,7 +29337,7 @@
    "cash": 0.0,
    "mid": 0.4655,
    "share": 1.0,
-   "reward": 24.73455457671773,
+   "reward": 24.945598597083517,
    "fills": 0,
    "q": "Will There be 230-249 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -29371,9 +29371,9 @@
   "0x012fdae5ba92ffa88b7894d3b233536faf000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.32999999999999996,
-   "share": null,
-   "reward": 8.292352053270633,
+   "mid": 0.5,
+   "share": 1.0,
+   "reward": 8.482502517293234,
    "fills": 0,
    "q": "Will GPT Astra 6.3+ debut at a score of at least 1430 by June 30, 2027?"
   },
@@ -29416,9 +29416,9 @@
   "0x014668ce2e8a040628dce4ebe9d28bbc4c000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.595,
-   "share": 0.840796019900499,
-   "reward": 6.506319995981693,
+   "mid": 0.6,
+   "share": null,
+   "reward": 6.536015905225861,
    "fills": 0,
    "q": "Will GPT Astra 6.3+ debut at a score of at least 1410 by June 30, 2027?"
   },
@@ -29453,8 +29453,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.21000000000000002,
-   "share": 0.07585618744108792,
-   "reward": 3.4591269334250523,
+   "share": null,
+   "reward": 3.465299575295931,
    "fills": 0,
    "q": "Will the next GPT Sol model (6.3+) debut in the top 20 of the Text Arena leaderb"
   },
@@ -29526,7 +29526,7 @@
    "cash": 0.0,
    "mid": 0.29500000000000004,
    "share": 1.0,
-   "reward": 15.678067926924546,
+   "reward": 15.924598365652349,
    "fills": 0,
    "q": "Will Pablo Isla be the next Spanish Minister of Economy?"
   },
@@ -29578,9 +29578,9 @@
   "0x02e80db6e8889b4ec03d5ee1000d5ca9b2000500000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.38,
+   "mid": 0.35,
    "share": 1.0,
-   "reward": 5.690435568427149,
+   "reward": 5.866184690720608,
    "fills": 0,
    "q": "Will the Central Bank of Colombia make no change to the monetary policy interest"
   },
@@ -29614,9 +29614,9 @@
   "0x028fd6599b798af7a35ed58af795c1cc4f008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.335,
-   "share": 1.0,
-   "reward": 5.319435769972581,
+   "mid": 0.24,
+   "share": 0.9135135135135143,
+   "reward": 5.553370426929859,
    "fills": 0,
    "q": "Will Connor Storrie be named People's Sexiest Man Alive in 2027?"
   },
@@ -29660,8 +29660,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.185,
-   "share": 0.0045429667884934405,
-   "reward": 0.196603984349159,
+   "share": null,
+   "reward": 0.1969409447061327,
    "fills": 0,
    "q": "Mohammad Reza Sheibani leaves Lebanon by March 31, 2027?"
   },
@@ -29670,27 +29670,54 @@
    "cash": 0.0,
    "mid": 0.595,
    "share": 1.0,
-   "reward": 0.9308858079501564,
+   "reward": 1.2323772656155645,
    "fills": 0,
    "q": "Will the next GPT Sol model (6.3+) debut at a score of at least 1410 by June 30,"
   },
   "0x02c491044f9b2a4d751bbd7707126efc05008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.5449999999999999,
-   "share": 0.13067145022113708,
-   "reward": 0.029557596365682327,
+   "mid": 0.53,
+   "share": null,
+   "reward": 0.030653258732704133,
    "fills": 0,
    "q": "Will Yutaka Arai win the 2027 Sapporo mayoral election?"
   },
   "0x54fa169d775ecd5953f7eea3865e9530f500318a59d058df420f21cbee9b0e56": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.47100000000000003,
+   "mid": 0.47700000000000004,
    "share": 1.0,
-   "reward": 1.3002030473064492,
+   "reward": 1.5464877663939087,
    "fills": 0,
    "q": "Will Rafael Fiziev fight Dan Hooker next?"
+  },
+  "0x0150113585abfdf71e1aaee3c6be6759e2000000000000000000000000000000": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.35,
+   "share": 1.0,
+   "reward": 0.1901504640226011,
+   "fills": 0,
+   "q": "Will the next GPT Sol model (6.3+) debut at a score of at least 1430 by June 30,"
+  },
+  "0x016d0cf7405fb4d1e7993f9cd89f272112000000000000000000000000000000": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.21000000000000002,
+   "share": 1.0,
+   "reward": 0.1901504640226011,
+   "fills": 0,
+   "q": "Will the next GPT Sol model (6.3+) debut at a score of at least 1450 by June 30,"
+  },
+  "0x01f3d3fffb0479d4571559d1c7d3d8ef34000000000000000000000000000000": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.48,
+   "share": 1.0,
+   "reward": 0.13993968377786656,
+   "fills": 0,
+   "q": "Will Oracle (ORCL) Q2 remaining performance obligations be above $687.5B?"
   }
  },
  "history": [
@@ -142093,17 +142120,30 @@
    "w": 2994721
   },
   {
-   "ts": "2026-12-09T16:24:53.427421+00:00",
-   "dt_h": 0.085,
-   "reward_tick": 1.9591,
-   "reward_total": 72634.64,
+   "ts": "2026-12-09T16:29:53.940042+00:00",
+   "dt_h": 0.17,
+   "reward_tick": 4.163,
+   "reward_total": 72636.84,
    "mm_value": -688.26,
-   "net": 71946.38,
-   "avg_share": 0.8481,
+   "net": 71948.59,
+   "avg_share": 1.0,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2994722
+  },
+  {
+   "ts": "2026-12-09T16:35:44.648969+00:00",
+   "dt_h": 0.098,
+   "reward_tick": 3.2504,
+   "reward_total": 72640.09,
+   "mm_value": -688.26,
+   "net": 71951.84,
+   "avg_share": 0.9977,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2994723
   }
  ],
  "fills": [
@@ -148039,8 +148079,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 72634.63718873514,
- "last_ts": 1796833493.4274209,
+ "reward_total": 72640.09141102324,
+ "last_ts": 1796834144.6489694,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -148051,12 +148091,12 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-09T16:24:53.427421+00:00",
-  "dt_h": 0.017,
+  "ts": "2026-12-09T16:35:44.648969+00:00",
+  "dt_h": 0.031,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
-    "mid": 0.469,
+    "mid": 0.468,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -148139,272 +148179,258 @@
     "q": "Will Trump speak to Jensen Huang by December 31?",
     "mid": 0.66,
     "share": 1.0,
-    "earned": 0.0021,
+    "earned": 0.0039,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Bilohirya by January 31",
-    "mid": 0.425,
+    "mid": 0.42,
     "share": 1.0,
-    "earned": 0.0024,
+    "earned": 0.0045,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Jensen Huang by December 31, ",
-    "mid": 0.23,
+    "mid": 0.25,
     "share": 1.0,
-    "earned": 0.0021,
+    "earned": 0.0039,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Sam Altman by December 31, 20",
     "mid": 0.49,
     "share": 1.0,
-    "earned": 0.0021,
+    "earned": 0.0039,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by January 31, ",
-    "mid": 0.445,
+    "mid": 0.415,
     "share": 1.0,
-    "earned": 0.0024,
+    "earned": 0.0045,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by December 31,",
     "mid": 0.275,
     "share": 1.0,
-    "earned": 0.0024,
+    "earned": 0.0045,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Lobkove by March 31, 20",
     "mid": 0.68,
     "share": 1.0,
-    "earned": 0.0024,
+    "earned": 0.0045,
     "inv": 0.0
    },
    {
     "q": "Will There be 0-169 HE Grenade Kills at PGL Major ",
     "mid": 0.254,
     "share": 1.0,
-    "earned": 0.009,
+    "earned": 0.0167,
     "inv": 0.0
    },
    {
     "q": "Will any AI model reach 90% on HLE-Diamond by Marc",
     "mid": 0.29,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0077,
     "inv": 0.0
    },
    {
     "q": "Will a Google AI model reach 1570 Overall Arena Sc",
-    "mid": 0.52,
+    "mid": 0.505,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0077,
     "inv": 0.0
    },
    {
     "q": "Will a Google AI model reach 1625 Overall Arena Sc",
     "mid": 0.45,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0077,
     "inv": 0.0
    },
    {
     "q": "Will an Anthropic AI model reach 1550 Overall Aren",
-    "mid": 0.495,
+    "mid": 0.494,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0077,
     "inv": 0.0
    },
    {
     "q": "Will any AI model reach 1580 Overall Arena Score b",
-    "mid": 0.81,
+    "mid": 0.805,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0039,
     "inv": 0.0
    },
    {
     "q": "Will There be 15-19 Knife Kills at PGL Major Singa",
     "mid": 0.685,
     "share": 1.0,
-    "earned": 0.0264,
+    "earned": 0.0476,
     "inv": 0.0
    },
    {
     "q": "Will There be 210-229 HE Grenade Kills at PGL Majo",
-    "mid": 0.494,
+    "mid": 0.49,
     "share": 1.0,
-    "earned": 0.0201,
+    "earned": 0.0373,
     "inv": 0.0
    },
    {
     "q": "Will There be 230-249 HE Grenade Kills at PGL Majo",
     "mid": 0.466,
     "share": 1.0,
-    "earned": 0.0194,
+    "earned": 0.036,
     "inv": 0.0
    },
    {
     "q": "Will Emir Zild\u017eovi\u0107 be the next Serbian Minister o",
     "mid": 0.31,
     "share": 1.0,
-    "earned": 0.0264,
+    "earned": 0.0489,
     "inv": 0.0
    },
    {
     "q": "Israel military action against Syria by January 31",
-    "mid": 0.455,
+    "mid": 0.475,
     "share": 1.0,
-    "earned": 0.0278,
+    "earned": 0.0515,
     "inv": 0.0
    },
    {
     "q": "Israel military action against Syria by March 31, ",
-    "mid": 0.455,
+    "mid": 0.45,
     "share": 1.0,
-    "earned": 0.0278,
+    "earned": 0.0515,
     "inv": 0.0
    },
    {
     "q": "Will Aleksandar Baucal be the next Serbian Ministe",
     "mid": 0.26,
     "share": 1.0,
-    "earned": 0.0354,
+    "earned": 0.0644,
     "inv": 0.0
    },
    {
     "q": "Will Pablo Isla be the next Spanish Minister of Ec",
     "mid": 0.295,
     "share": 1.0,
-    "earned": 0.0215,
+    "earned": 0.0528,
     "inv": 0.0
    },
    {
     "q": "Will Lu Shiow-yen be the next KMT Chairperson?",
     "mid": 0.28,
     "share": 1.0,
-    "earned": 0.0271,
+    "earned": 0.0502,
     "inv": 0.0
    },
    {
     "q": "Will There be 20-24 Knife Kills at PGL Major Singa",
     "mid": 0.285,
     "share": 1.0,
-    "earned": 0.0222,
+    "earned": 0.0425,
     "inv": 0.0
    },
    {
     "q": "Will the Central Bank of Colombia make no change t",
-    "mid": 0.38,
+    "mid": 0.35,
     "share": 1.0,
-    "earned": 0.0167,
-    "inv": 0.0
-   },
-   {
-    "q": "Will GPT Astra 6.3+ debut at a score of at least 1",
-    "mid": 0.595,
-    "share": 0.8408,
-    "earned": 0.0233,
+    "earned": 0.0425,
     "inv": 0.0
    },
    {
     "q": "Will Connor Storrie be named People's Sexiest Man ",
-    "mid": 0.335,
-    "share": 1.0,
-    "earned": 0.0229,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Marine Le Pen win the most votes in the first",
-    "mid": 0.53,
-    "share": 0.0741,
-    "earned": 0.0032,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Mexico GDP growth in Q4 2026 be between 2.0% ",
-    "mid": 0.295,
-    "share": 0.0831,
-    "earned": 0.0002,
+    "mid": 0.24,
+    "share": 0.9135,
+    "earned": 0.0506,
     "inv": 0.0
    },
    {
     "q": "Will Rolando Figueroa win the 2027 Neuqu\u00e9n guberna",
     "mid": 0.81,
     "share": 1.0,
-    "earned": 0.0007,
-    "inv": 0.0
-   },
-   {
-    "q": "Will the 7-day average ship traffic through the Pa",
-    "mid": 0.435,
-    "share": 0.0182,
-    "earned": 0.0001,
-    "inv": 0.0
-   },
-   {
-    "q": "Mohammad Reza Sheibani leaves Lebanon by March 31,",
-    "mid": 0.185,
-    "share": 0.0045,
-    "earned": 0.0001,
+    "earned": 0.0013,
     "inv": 0.0
    },
    {
     "q": "Will the next GPT Sol model (6.3+) debut at a scor",
     "mid": 0.595,
     "share": 1.0,
-    "earned": 0.0278,
-    "inv": 0.0
-   },
-   {
-    "q": "Will the next GPT Sol model (6.3+) debut in the to",
-    "mid": 0.21,
-    "share": 0.0759,
-    "earned": 0.0019,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Yutaka Arai win the 2027 Sapporo mayoral elec",
-    "mid": 0.545,
-    "share": 0.1307,
-    "earned": 0.0003,
+    "earned": 0.0515,
     "inv": 0.0
    },
    {
     "q": "Will Rafael Fiziev fight Dan Hooker next?",
-    "mid": 0.471,
+    "mid": 0.477,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0515,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the Central Bank of Colombia make no change t",
+    "mid": 0.47,
+    "share": 1.0,
+    "earned": 0.0438,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the 7-day average ship traffic through the Ba",
+    "mid": 0.425,
+    "share": 1.0,
+    "earned": 0.0515,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the 7-day average ship traffic through the Ba",
+    "mid": 0.51,
+    "share": 1.0,
+    "earned": 0.0515,
+    "inv": 0.0
+   },
+   {
+    "q": "Will GPT Astra 6.3+ debut at a score of at least 1",
+    "mid": 0.5,
+    "share": 1.0,
+    "earned": 0.0515,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the next GPT Sol model (6.3+) debut at a scor",
+    "mid": 0.35,
+    "share": 1.0,
+    "earned": 0.0515,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the next GPT Sol model (6.3+) debut at a scor",
+    "mid": 0.21,
+    "share": 1.0,
+    "earned": 0.0515,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Oracle (ORCL) Q2 remaining performance obliga",
+    "mid": 0.48,
+    "share": 1.0,
+    "earned": 0.0013,
     "inv": 0.0
    }
   ],
-  "reward_tick": 0.3971,
-  "reward_total": 72634.64,
+  "reward_tick": 1.0638,
+  "reward_total": 72640.09,
   "mm_value": -688.26,
-  "net": 71946.38,
-  "avg_share": 0.8481,
+  "net": 71951.84,
+  "avg_share": 0.9977,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-18T16:15:24.125508+00:00",
-   "swapped": 3,
-   "out": [
-    "Will the 7-day average ship traffic through the Ma",
-    "Will the 2-year Treasury yield dip below 4.40% bef",
-    "Will Israel have an Alternate Prime Minister by Fe"
-   ],
-   "in": [
-    "Will Anthropic raise between $65B and $75B in its ",
-    "Will Anthropic raise between $75B and $85B in its ",
-    "Will Drew Mestemaker be the 2026 D1 Passing Yards "
-   ]
-  },
   {
    "ts": "2026-11-18T17:16:05.093621+00:00",
    "swapped": 1,
@@ -156666,7 +156692,29 @@
     "Will Yutaka Arai win the 2027 Sapporo mayoral elec",
     "Will Rafael Fiziev fight Dan Hooker next?"
    ]
+  },
+  {
+   "ts": "2026-12-09T16:28:53.923967+00:00",
+   "swapped": 7,
+   "out": [
+    "Will the 7-day average ship traffic through the Pa",
+    "Mohammad Reza Sheibani leaves Lebanon by March 31,",
+    "Will Mexico GDP growth in Q4 2026 be between 2.0% ",
+    "Will Yutaka Arai win the 2027 Sapporo mayoral elec",
+    "Will the next GPT Sol model (6.3+) debut in the to",
+    "Will Marine Le Pen win the most votes in the first",
+    "Will GPT Astra 6.3+ debut at a score of at least 1"
+   ],
+   "in": [
+    "Will the Central Bank of Colombia make no change t",
+    "Will the 7-day average ship traffic through the Ba",
+    "Will the 7-day average ship traffic through the Ba",
+    "Will GPT Astra 6.3+ debut at a score of at least 1",
+    "Will the next GPT Sol model (6.3+) debut at a scor",
+    "Will the next GPT Sol model (6.3+) debut at a scor",
+    "Will Oracle (ORCL) Q2 remaining performance obliga"
+   ]
   }
  ],
- "reviewed_at": 1796830133.5934699
+ "reviewed_at": 1796833733.9239671
 }

@@ -649,36 +649,6 @@
    "rate0": 53.0
   },
   {
-   "cond": "0x5a14673c9b5ad4020541a6d427e6dcad0d8a050b55dfa130c19481f8cfad494b",
-   "question": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 34+ by January 31?",
-   "yes": "25033326478514574858467996642187799443235323545743123435514186214520698497320",
-   "no": "36486390152764070583892576614437660723196689968804240284790184876587771719111",
-   "rate": 5.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.7,
-   "est_reward_day": 40.0,
-   "end": "2027-02-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 40.0
-  },
-  {
-   "cond": "0x0150113585abfdf71e1aaee3c6be6759e2000000000000000000000000000000",
-   "question": "Will the next GPT Sol model (6.3+) debut at a score of at least 1430 by June 30, 2027?",
-   "yes": "593779386407894151559350621520127321746214022540778115640228910316595970048",
-   "no": "593779386407894151559350621520127321746214022540778115640228910316595970049",
-   "rate": 40.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 40.0,
-   "end": "2027-07-01T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 40.0
-  },
-  {
    "cond": "0x01f3d3fffb0479d4571559d1c7d3d8ef34000000000000000000000000000000",
    "question": "Will Oracle (ORCL) Q2 remaining performance obligations be above $687.5B?",
    "yes": "883119855025213198583738932196410847851983775749094183210269942735674802176",
@@ -739,64 +709,94 @@
    "rate0": 200.0
   },
   {
-   "cond": "0x013dbf37a3de84a281a7f8a2908baf22d0000000000000000000000000000000",
-   "question": "Will Inception Labs be acquired or acquihired before 2028?",
-   "yes": "561410253141493704244124983209332611581540401536435223748249840452661936128",
-   "no": "561410253141493704244124983209332611581540401536435223748249840452661936129",
-   "rate": 200.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 200.0,
-   "end": "2028-01-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 200.0
-  },
-  {
-   "cond": "0x0106d839d1dfe4e93028e32e2e775fca51000000000000000000000000000000",
-   "question": "Will Microsoft acquire or acquihire an AI lab before 2028?",
-   "yes": "464406267002177167134155612589872272339574795100106475688224436479686868992",
-   "no": "464406267002177167134155612589872272339574795100106475688224436479686868993",
-   "rate": 200.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.7,
-   "est_reward_day": 155.15025399351245,
-   "end": "2028-01-01T04:59:00Z",
-   "share0": 0.7757512699675623,
-   "rate0": 200.0
-  },
-  {
-   "cond": "0x0138a2dfd1357f63a9f88b830674a22663000000000000000000000000000000",
-   "question": "Will Google acquire or acquihire an AI lab before 2028?",
-   "yes": "552380401219419357601551977348271416747863184718690976534403891085671661568",
-   "no": "552380401219419357601551977348271416747863184718690976534403891085671661569",
-   "rate": 200.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 107.61589403973484,
-   "end": "2028-01-01T04:59:00Z",
-   "share0": 0.5380794701986742,
-   "rate0": 200.0
-  },
-  {
-   "cond": "0xccdda72e8306018ecca67bb9e051c79183fb5a9d5bd323bf3dacb0c1839ed9c1",
-   "question": "Will Eurozone annual GDP growth in 2026 be between 1.0% and 2.0%?",
-   "yes": "63183900851144669068632840473568903248190855775922665602023225030642855432420",
-   "no": "108093021396011966693954176476747835080285522300341496568183785724880943064862",
-   "rate": 111.0,
+   "cond": "0x029c5e1f16693a03d64c51c71707ed207c008000000000000000000000000200",
+   "question": "Will there be no change in Fed interest rates after the June 2027 meeting?",
+   "yes": "1180903441547063864657881908193757077125185972110402534765919020329721659904",
+   "no": "1180903441547063864657881908193757077125185972110402534765919020329721659905",
+   "rate": 156.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
    "collateral": 19.1,
-   "est_reward_day": 107.0,
-   "end": "2027-02-01T04:59:00Z",
+   "est_reward_day": 156.0,
+   "end": "2027-06-09T23:59:00Z",
    "share0": 1.0,
-   "rate0": 107.0
+   "rate0": 156.0
+  },
+  {
+   "cond": "0x029c5e1f16693a03d64c51c71707ed207c008000000000000000000000000100",
+   "question": "Will the Fed decrease interest rates by 25 bps after the June 2027 meeting?",
+   "yes": "1180903441547063864657881908193757077125185972110402534765919020329721659648",
+   "no": "1180903441547063864657881908193757077125185972110402534765919020329721659649",
+   "rate": 76.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.1,
+   "est_reward_day": 76.0,
+   "end": "2027-06-09T23:59:00Z",
+   "share0": 1.0,
+   "rate0": 76.0
+  },
+  {
+   "cond": "0x026072893236d5868e4f53e94196e9ad29008000000000000000000000000000",
+   "question": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Occitanie?",
+   "yes": "1075033513269657213672247595681413405806785550703415395614934752582457884672",
+   "no": "1075033513269657213672247595681413405806785550703415395614934752582457884673",
+   "rate": 55.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 55.0,
+   "end": "2027-04-19T03:59:00Z",
+   "share0": 1.0,
+   "rate0": 55.0
+  },
+  {
+   "cond": "0xf82367d38dfff25a7c481c464578bbaa48a13bc7ea12445d050f46dc0fcec858",
+   "question": "Will between 60 and 62 Knesset members vote \u201cFor\u201d the new Israeli government?",
+   "yes": "110921577535471822044020767558811316925834289170618293163816590929812346142280",
+   "no": "38112589392441916177044760730298731748462011113173074549857072032594838568376",
+   "rate": 54.999359999999996,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 54.99936,
+   "end": "2027-03-01T04:59:00Z",
+   "share0": 1.0000000000000002,
+   "rate0": 54.999359999999996
+  },
+  {
+   "cond": "0xb39fd813a67abf686c5e78a2cbc7f32a1b099925a86dec95a9301af5066c9e4e",
+   "question": "Will between 57 and 59 Knesset members vote \u201cFor\u201d the new Israeli government?",
+   "yes": "8575786700498855909494538122172041875610058087352601927341912386579521241438",
+   "no": "75492534069192029251630518187669112895923401622627863657401931622908249792427",
+   "rate": 44.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 44.0,
+   "end": "2027-03-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 44.0
+  },
+  {
+   "cond": "0xb8e453f1147b9ed4b0303476ca53d065137dee9ab0286e9b281e1c9eb1e3b627",
+   "question": "Will world GDP growth be 3.3% in 2026?",
+   "yes": "58989505451624243456992539235625961813128194106438737162363295666520839951240",
+   "no": "105278041614499489805207965921161957909198885444805675468453208524931937380249",
+   "rate": 44.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.1,
+   "est_reward_day": 44.0,
+   "end": "2027-01-15T00:00:00Z",
+   "share0": 1.0,
+   "rate0": 44.0
   }
  ],
  "positions": {
@@ -14828,8 +14828,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.84,
-   "share": 0.023520174502272426,
-   "reward": 20.022214473512474,
+   "share": null,
+   "reward": 20.02965612813282,
    "fills": 0,
    "q": "Will Eurozone annual GDP growth in 2026 be between 1.0% and 2.0%?"
   },
@@ -25160,8 +25160,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.275,
-   "share": 0.49636974552973345,
-   "reward": 30.48036178094376,
+   "share": null,
+   "reward": 30.48933754455666,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 34+ b"
   },
@@ -25411,9 +25411,9 @@
   "0x41ba9c18ccc3bfa71aec0c0c4491eb71c72eec4982e3a37601bf58231640c962": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.605,
+   "mid": 0.5700000000000001,
    "share": 1.0,
-   "reward": 5.136683564764232,
+   "reward": 5.399765791888893,
    "fills": 0,
    "q": "Will Navajo Stirling fight Magomed Ankalaev next?"
   },
@@ -25656,7 +25656,7 @@
    "cash": 0.0,
    "mid": 0.64,
    "share": 1.0,
-   "reward": 45.75077271488282,
+   "reward": 45.76579730738673,
    "fills": 0,
    "q": "Will Trump speak to Jensen Huang by December 31?"
   },
@@ -25935,7 +25935,7 @@
    "cash": 0.0,
    "mid": 0.5,
    "share": 1.0,
-   "reward": 46.617671556100014,
+   "reward": 46.63520024735457,
    "fills": 0,
    "q": "Will Russia capture all of Bilohirya by January 31, 2027?"
   },
@@ -26014,18 +26014,18 @@
   "0xacbf0646e778be3fc5fa682fffcb6bdacb1f6a4527274dd6b90bfa675f55f103": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.195,
-   "share": 1.0,
-   "reward": 34.02205755090987,
+   "mid": 0.17,
+   "share": 0.8603019031846451,
+   "reward": 34.03649891756497,
    "fills": 0,
    "q": "Will Trump meet with Jensen Huang by December 31, 2026?"
   },
   "0x54e49ee6a32ff53f5b0bba5bc55904936274495a3a5ba191f0f12d620a6545c2": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.32,
+   "mid": 0.285,
    "share": 1.0,
-   "reward": 55.25642487627677,
+   "reward": 55.41597909935283,
    "fills": 0,
    "q": "Will There be 20-24 Knife Kills at PGL Major Singapore 2026?"
   },
@@ -26052,7 +26052,7 @@
    "cash": 0.0,
    "mid": 0.46499999999999997,
    "share": 1.0,
-   "reward": 33.10012286356456,
+   "reward": 33.11514745606846,
    "fills": 0,
    "q": "Will Trump meet with Sam Altman by December 31, 2026?"
   },
@@ -26158,27 +26158,27 @@
   "0x289e6de99db019aa0178c1d14094073ef4f8682318257728f392ff9c6a312045": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.48500000000000004,
+   "mid": 0.29000000000000004,
    "share": 1.0,
-   "reward": 39.909266798628614,
+   "reward": 39.92436901692844,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by January 31, 2027?"
   },
   "0x1678e14f1b435578807e493830fad7bb8954d27f0d0ac5325262ec9f8550faca": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.26,
+   "mid": 0.255,
    "share": 1.0,
-   "reward": 41.18388178893102,
+   "reward": 41.20141048018557,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by December 31, 2026?"
   },
   "0x281b46e94032429941e1ab9479f11fe483e3d171818fc8bd6c4c59563e663bc3": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.625,
+   "mid": 0.53,
    "share": 1.0,
-   "reward": 40.524824437998326,
+   "reward": 40.532628632717476,
    "fills": 0,
    "q": "Will Russia capture all of Lobkove by March 31, 2027?"
   },
@@ -26212,9 +26212,9 @@
   "0xa7eca903e0ef4fdf663244851e63c46925b73a6fca58bf34e154ba362462565f": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.252,
+   "mid": 0.253,
    "share": 1.0,
-   "reward": 192.77217777334033,
+   "reward": 192.84229253835855,
    "fills": 0,
    "q": "Will There be 0-169 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -26781,7 +26781,7 @@
    "cash": 0.0,
    "mid": 0.685,
    "share": 1.0,
-   "reward": 45.29962544163181,
+   "reward": 45.46489595917477,
    "fills": 0,
    "q": "Will There be 15-19 Knife Kills at PGL Major Singapore 2026?"
   },
@@ -27699,7 +27699,7 @@
    "cash": 0.0,
    "mid": 0.835,
    "share": 0.2881795239069629,
-   "reward": 31.68723172745255,
+   "reward": 31.688674987424108,
    "fills": 0,
    "q": "Will Rolando Figueroa win the 2027 Neuqu\u00e9n gubernatorial election?"
   },
@@ -27958,9 +27958,9 @@
   "0x020b91cc93206024af56aab6670fa3e14a008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.48,
-   "share": 0.253237139848837,
-   "reward": 112.75422425851386,
+   "mid": 0.475,
+   "share": 1.0,
+   "reward": 112.92091290642541,
    "fills": 0,
    "q": "Will Emir Zild\u017eovi\u0107 be the next Serbian Minister of Finance?"
   },
@@ -28174,9 +28174,9 @@
   "0xb8e453f1147b9ed4b0303476ca53d065137dee9ab0286e9b281e1c9eb1e3b627": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.2175,
-   "share": null,
-   "reward": 0.9688163286037502,
+   "mid": 0.1585,
+   "share": 1.0,
+   "reward": 0.9994517623747423,
    "fills": 0,
    "q": "Will world GDP growth be 3.3% in 2026?"
   },
@@ -28363,9 +28363,9 @@
   "0x026072893236d5868e4f53e94196e9ad29008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.745,
-   "share": null,
-   "reward": 13.129807019246165,
+   "mid": 0.265,
+   "share": 1.0,
+   "reward": 13.168101311459905,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -28536,7 +28536,7 @@
    "cash": 0.0,
    "mid": 0.29000000000000004,
    "share": 1.0,
-   "reward": 44.266562492461226,
+   "reward": 44.296611677469045,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
@@ -28606,9 +28606,9 @@
   "0x01c85f7594940368b74ac0b1753fdd4197000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.495,
+   "mid": 0.525,
    "share": 1.0,
-   "reward": 40.84703205169689,
+   "reward": 40.87708123670471,
    "fills": 0,
    "q": "Will a Google AI model reach 1570 Overall Arena Score by March 31, 2027?"
   },
@@ -28617,16 +28617,16 @@
    "cash": 0.0,
    "mid": 0.485,
    "share": 1.0,
-   "reward": 41.0437688701077,
+   "reward": 41.07381805511552,
    "fills": 0,
    "q": "Will a Google AI model reach 1625 Overall Arena Score by December 31, 2027?"
   },
   "0x011a3fa342540117a476d35c55af5ed6c3000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.486,
+   "mid": 0.4455,
    "share": 1.0,
-   "reward": 42.43206652573986,
+   "reward": 42.457955169335776,
    "fills": 0,
    "q": "Will an Anthropic AI model reach 1550 Overall Arena Score by March 31, 2027?"
   },
@@ -28698,7 +28698,7 @@
    "cash": 0.0,
    "mid": 0.835,
    "share": 1.0,
-   "reward": 15.887730109813,
+   "reward": 15.902754702316907,
    "fills": 0,
    "q": "Will any AI model reach 1580 Overall Arena Score by December 31, 2027?"
   },
@@ -28903,9 +28903,9 @@
   "0x0289db1ec8d60e05995af94c5fd6889bc8000500000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.355,
+   "mid": 0.375,
    "share": 1.0,
-   "reward": 7.878171725543133,
+   "reward": 8.018401255579583,
    "fills": 0,
    "q": "Will the Central Bank of Colombia make no change to the monetary policy interest"
   },
@@ -28948,9 +28948,9 @@
   "0x01778d1fefc8943e522943c108279358f0000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.435,
+   "mid": 0.43,
    "share": 1.0,
-   "reward": 49.83462935265667,
+   "reward": 50.034957252708736,
    "fills": 0,
    "q": "Israel military action against Syria by March 31, 2027?"
   },
@@ -29182,9 +29182,9 @@
   "0x01fd84453b9bccb4eba1209c20eeab799f000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.43,
+   "mid": 0.41500000000000004,
    "share": 1.0,
-   "reward": 36.21371613500791,
+   "reward": 36.41404403505997,
    "fills": 0,
    "q": "Israel military action against Syria by January 31, 2027?"
   },
@@ -29319,7 +29319,7 @@
    "cash": 0.0,
    "mid": 0.491,
    "share": 1.0,
-   "reward": 29.530374077054418,
+   "reward": 29.675611804592165,
    "fills": 0,
    "q": "Will There be 210-229 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -29335,9 +29335,9 @@
   "0x800740809aa26981a5dd97cb89f34e6d19cdfe0c1f69dcdff8be217edea3400d": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.463,
+   "mid": 0.4615,
    "share": 1.0,
-   "reward": 28.195403565348986,
+   "reward": 28.330624897884128,
    "fills": 0,
    "q": "Will There be 230-249 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -29526,7 +29526,7 @@
    "cash": 0.0,
    "mid": 0.29500000000000004,
    "share": 1.0,
-   "reward": 20.666483469343312,
+   "reward": 20.886844159400585,
    "fills": 0,
    "q": "Will Pablo Isla be the next Spanish Minister of Economy?"
   },
@@ -29614,9 +29614,9 @@
   "0x028fd6599b798af7a35ed58af795c1cc4f008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.255,
+   "mid": 0.235,
    "share": 1.0,
-   "reward": 5.821680493138367,
+   "reward": 5.826688690639669,
    "fills": 0,
    "q": "Will Connor Storrie be named People's Sexiest Man Alive in 2027?"
   },
@@ -29686,18 +29686,18 @@
   "0x54fa169d775ecd5953f7eea3865e9530f500318a59d058df420f21cbee9b0e56": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.48700000000000004,
+   "mid": 0.493,
    "share": 1.0,
-   "reward": 5.43746050429565,
+   "reward": 5.592797606808168,
    "fills": 0,
    "q": "Will Rafael Fiziev fight Dan Hooker next?"
   },
   "0x0150113585abfdf71e1aaee3c6be6759e2000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.61,
-   "share": 0.14919136514513084,
-   "reward": 3.50892559087654,
+   "mid": 0.605,
+   "share": null,
+   "reward": 3.5194206010862072,
    "fills": 0,
    "q": "Will the next GPT Sol model (6.3+) debut at a score of at least 1430 by June 30,"
   },
@@ -29713,9 +29713,9 @@
   "0x01f3d3fffb0479d4571559d1c7d3d8ef34000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.39999999999999997,
+   "mid": 0.33499999999999996,
    "share": 1.0,
-   "reward": 0.2288900293823746,
+   "reward": 0.23042523089934283,
    "fills": 0,
    "q": "Will Oracle (ORCL) Q2 remaining performance obligations be above $687.5B?"
   },
@@ -29740,9 +29740,9 @@
   "0x01fedf0cf291cff81b16dde2cf45b18363000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.35,
-   "share": 0.4105263157894724,
-   "reward": 6.277531678889687,
+   "mid": 0.265,
+   "share": 0.2481644640234948,
+   "reward": 6.699513172971136,
    "fills": 0,
    "q": "Will Apple acquire or acquihire an AI lab before 2028?"
   },
@@ -29751,16 +29751,16 @@
    "cash": 0.0,
    "mid": 0.5650000000000001,
    "share": 1.0,
-   "reward": 7.471239357082932,
+   "reward": 8.472878857343284,
    "fills": 0,
    "q": "Will Nvidia acquire or acquihire an AI lab before 2028?"
   },
   "0x013dbf37a3de84a281a7f8a2908baf22d0000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.655,
-   "share": 0.018022083770910892,
-   "reward": 3.8321062928876035,
+   "mid": 0.665,
+   "share": null,
+   "reward": 3.84598758967687,
    "fills": 0,
    "q": "Will Inception Labs be acquired or acquihired before 2028?"
   },
@@ -29768,8 +29768,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.345,
-   "share": 0.013631450741260535,
-   "reward": 1.231882710649296,
+   "share": null,
+   "reward": 1.2414846269965314,
    "fills": 0,
    "q": "Will Microsoft acquire or acquihire an AI lab before 2028?"
   },
@@ -29777,10 +29777,46 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.31,
-   "share": 0.022247966088307303,
-   "reward": 1.0306370900800965,
+   "share": null,
+   "reward": 1.0458530689756056,
    "fills": 0,
    "q": "Will Google acquire or acquihire an AI lab before 2028?"
+  },
+  "0x029c5e1f16693a03d64c51c71707ed207c008000000000000000000000000200": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.38,
+   "share": 1.0,
+   "reward": 0.10861653791533576,
+   "fills": 0,
+   "q": "Will there be no change in Fed interest rates after the June 2027 meeting?"
+  },
+  "0x029c5e1f16693a03d64c51c71707ed207c008000000000000000000000000100": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.16999999999999998,
+   "share": 1.0,
+   "reward": 0.0529157492408046,
+   "fills": 0,
+   "q": "Will the Fed decrease interest rates by 25 bps after the June 2027 meeting?"
+  },
+  "0xf82367d38dfff25a7c481c464578bbaa48a13bc7ea12445d050f46dc0fcec858": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.3555,
+   "share": 1.0,
+   "reward": 0.03829384660743077,
+   "fills": 0,
+   "q": "Will between 60 and 62 Knesset members vote \u201cFor\u201d the new Israeli government?"
+  },
+  "0xb39fd813a67abf686c5e78a2cbc7f32a1b099925a86dec95a9301af5066c9e4e": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.405,
+   "share": 1.0,
+   "reward": 0.03063543377099214,
+   "fills": 0,
+   "q": "Will between 57 and 59 Knesset members vote \u201cFor\u201d the new Israeli government?"
   }
  },
  "history": [
@@ -142417,17 +142453,30 @@
    "w": 2994739
   },
   {
-   "ts": "2026-12-09T19:23:41.417245+00:00",
-   "dt_h": 0.064,
-   "reward_tick": 1.8448,
-   "reward_total": 72727.41,
+   "ts": "2026-12-09T19:29:53.968657+00:00",
+   "dt_h": 0.169,
+   "reward_tick": 5.0712,
+   "reward_total": 72730.63,
    "mm_value": -688.26,
-   "net": 72039.15,
-   "avg_share": 0.8072,
+   "net": 72042.38,
+   "avg_share": 0.9578,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2994740
+  },
+  {
+   "ts": "2026-12-09T19:30:54.125509+00:00",
+   "dt_h": 0.017,
+   "reward_tick": 0.8254,
+   "reward_total": 72731.46,
+   "mm_value": -688.26,
+   "net": 72043.2,
+   "avg_share": 0.9578,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2994741
   }
  ],
  "fills": [
@@ -148363,8 +148412,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 72727.40570715413,
- "last_ts": 1796844221.4172451,
+ "reward_total": 72731.45758542321,
+ "last_ts": 1796844654.1255093,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -148375,8 +148424,8 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-09T19:23:41.417245+00:00",
-  "dt_h": 0.03,
+  "ts": "2026-12-09T19:30:54.125509+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
@@ -148463,270 +148512,258 @@
     "q": "Will Trump speak to Jensen Huang by December 31?",
     "mid": 0.64,
     "share": 1.0,
-    "earned": 0.0037,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Bilohirya by January 31",
     "mid": 0.5,
     "share": 1.0,
-    "earned": 0.0043,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Jensen Huang by December 31, ",
-    "mid": 0.195,
-    "share": 1.0,
-    "earned": 0.0037,
+    "mid": 0.17,
+    "share": 0.8603,
+    "earned": 0.0018,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Sam Altman by December 31, 20",
     "mid": 0.465,
     "share": 1.0,
-    "earned": 0.0037,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by January 31, ",
-    "mid": 0.485,
+    "mid": 0.29,
     "share": 1.0,
-    "earned": 0.0043,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by December 31,",
-    "mid": 0.26,
+    "mid": 0.255,
     "share": 1.0,
-    "earned": 0.0043,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Lobkove by March 31, 20",
-    "mid": 0.625,
+    "mid": 0.53,
     "share": 1.0,
-    "earned": 0.0043,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will There be 0-169 HE Grenade Kills at PGL Major ",
-    "mid": 0.252,
+    "mid": 0.253,
     "share": 1.0,
-    "earned": 0.0174,
+    "earned": 0.0097,
     "inv": 0.0
    },
    {
     "q": "Will any AI model reach 90% on HLE-Diamond by Marc",
     "mid": 0.29,
     "share": 1.0,
-    "earned": 0.0075,
+    "earned": 0.0042,
     "inv": 0.0
    },
    {
     "q": "Will a Google AI model reach 1570 Overall Arena Sc",
-    "mid": 0.495,
+    "mid": 0.525,
     "share": 1.0,
-    "earned": 0.0075,
+    "earned": 0.0042,
     "inv": 0.0
    },
    {
     "q": "Will a Google AI model reach 1625 Overall Arena Sc",
     "mid": 0.485,
     "share": 1.0,
-    "earned": 0.0075,
+    "earned": 0.0042,
     "inv": 0.0
    },
    {
     "q": "Will an Anthropic AI model reach 1550 Overall Aren",
-    "mid": 0.486,
+    "mid": 0.446,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0042,
     "inv": 0.0
    },
    {
     "q": "Will any AI model reach 1580 Overall Arena Score b",
     "mid": 0.835,
     "share": 1.0,
-    "earned": 0.0037,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will There be 15-19 Knife Kills at PGL Major Singa",
     "mid": 0.685,
     "share": 1.0,
-    "earned": 0.041,
+    "earned": 0.023,
     "inv": 0.0
    },
    {
     "q": "Will There be 210-229 HE Grenade Kills at PGL Majo",
     "mid": 0.491,
     "share": 1.0,
-    "earned": 0.036,
+    "earned": 0.0202,
     "inv": 0.0
    },
    {
     "q": "Will There be 230-249 HE Grenade Kills at PGL Majo",
-    "mid": 0.463,
+    "mid": 0.462,
     "share": 1.0,
-    "earned": 0.0335,
+    "earned": 0.0188,
     "inv": 0.0
    },
    {
     "q": "Will Emir Zild\u017eovi\u0107 be the next Serbian Minister o",
-    "mid": 0.48,
-    "share": 0.2532,
-    "earned": 0.0,
+    "mid": 0.475,
+    "share": 1.0,
+    "earned": 0.0453,
     "inv": 0.0
    },
    {
     "q": "Israel military action against Syria by January 31",
-    "mid": 0.43,
+    "mid": 0.415,
     "share": 1.0,
-    "earned": 0.0497,
+    "earned": 0.0279,
     "inv": 0.0
    },
    {
     "q": "Israel military action against Syria by March 31, ",
-    "mid": 0.435,
+    "mid": 0.43,
     "share": 1.0,
-    "earned": 0.0497,
+    "earned": 0.0279,
     "inv": 0.0
    },
    {
     "q": "Will Pablo Isla be the next Spanish Minister of Ec",
     "mid": 0.295,
     "share": 1.0,
-    "earned": 0.0547,
+    "earned": 0.0306,
     "inv": 0.0
    },
    {
     "q": "Will There be 20-24 Knife Kills at PGL Major Singa",
-    "mid": 0.32,
+    "mid": 0.285,
     "share": 1.0,
-    "earned": 0.046,
+    "earned": 0.0258,
     "inv": 0.0
    },
    {
     "q": "Will Connor Storrie be named People's Sexiest Man ",
-    "mid": 0.255,
+    "mid": 0.235,
     "share": 1.0,
-    "earned": 0.0012,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will Rolando Figueroa win the 2027 Neuqu\u00e9n guberna",
     "mid": 0.835,
     "share": 0.2882,
-    "earned": 0.0004,
+    "earned": 0.0002,
     "inv": 0.0
    },
    {
     "q": "Will Rafael Fiziev fight Dan Hooker next?",
-    "mid": 0.487,
+    "mid": 0.493,
     "share": 1.0,
-    "earned": 0.0447,
+    "earned": 0.0251,
     "inv": 0.0
    },
    {
     "q": "Will the Central Bank of Colombia make no change t",
-    "mid": 0.355,
+    "mid": 0.375,
     "share": 1.0,
-    "earned": 0.0348,
-    "inv": 0.0
-   },
-   {
-    "q": "Will the 7-day average ship traffic through the Ba",
-    "mid": 0.275,
-    "share": 0.4964,
-    "earned": 0.0031,
-    "inv": 0.0
-   },
-   {
-    "q": "Will the next GPT Sol model (6.3+) debut at a scor",
-    "mid": 0.61,
-    "share": 0.1492,
-    "earned": 0.0063,
+    "earned": 0.0195,
     "inv": 0.0
    },
    {
     "q": "Will Oracle (ORCL) Q2 remaining performance obliga",
-    "mid": 0.4,
+    "mid": 0.335,
     "share": 1.0,
-    "earned": 0.0012,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will Navajo Stirling fight Magomed Ankalaev next?",
-    "mid": 0.605,
+    "mid": 0.57,
     "share": 1.0,
-    "earned": 0.0758,
+    "earned": 0.0425,
     "inv": 0.0
    },
    {
     "q": "Will Apple acquire or acquihire an AI lab before 2",
-    "mid": 0.35,
-    "share": 0.4105,
-    "earned": 0.0,
+    "mid": 0.265,
+    "share": 0.2482,
+    "earned": 0.0346,
     "inv": 0.0
    },
    {
     "q": "Will Nvidia acquire or acquihire an AI lab before ",
     "mid": 0.565,
     "share": 1.0,
-    "earned": 0.2485,
+    "earned": 0.1393,
     "inv": 0.0
    },
    {
-    "q": "Will Inception Labs be acquired or acquihired befo",
-    "mid": 0.655,
-    "share": 0.018,
-    "earned": 0.0045,
+    "q": "Will there be no change in Fed interest rates afte",
+    "mid": 0.38,
+    "share": 1.0,
+    "earned": 0.1086,
     "inv": 0.0
    },
    {
-    "q": "Will Microsoft acquire or acquihire an AI lab befo",
-    "mid": 0.345,
-    "share": 0.0136,
-    "earned": 0.0034,
+    "q": "Will the Fed decrease interest rates by 25 bps aft",
+    "mid": 0.17,
+    "share": 1.0,
+    "earned": 0.0529,
     "inv": 0.0
    },
    {
-    "q": "Will Google acquire or acquihire an AI lab before ",
-    "mid": 0.31,
-    "share": 0.0222,
-    "earned": 0.0055,
+    "q": "Will Marine Le Pen win the most votes in the first",
+    "mid": 0.265,
+    "share": 1.0,
+    "earned": 0.0383,
     "inv": 0.0
    },
    {
-    "q": "Will Eurozone annual GDP growth in 2026 be between",
-    "mid": 0.84,
-    "share": 0.0235,
-    "earned": 0.0032,
+    "q": "Will between 60 and 62 Knesset members vote \u201cFor\u201d ",
+    "mid": 0.355,
+    "share": 1.0,
+    "earned": 0.0383,
+    "inv": 0.0
+   },
+   {
+    "q": "Will between 57 and 59 Knesset members vote \u201cFor\u201d ",
+    "mid": 0.405,
+    "share": 1.0,
+    "earned": 0.0306,
+    "inv": 0.0
+   },
+   {
+    "q": "Will world GDP growth be 3.3% in 2026?",
+    "mid": 0.159,
+    "share": 1.0,
+    "earned": 0.0306,
     "inv": 0.0
    }
   ],
-  "reward_tick": 0.8154,
-  "reward_total": 72727.41,
+  "reward_tick": 0.8254,
+  "reward_total": 72731.46,
   "mm_value": -688.26,
-  "net": 72039.15,
-  "avg_share": 0.8072,
+  "net": 72043.2,
+  "avg_share": 0.9578,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-18T19:17:40.479265+00:00",
-   "swapped": 2,
-   "out": [
-    "Will the 2026-27 Arctic sea ice max be between 14.",
-    "Will Avigdor Lieberman be the next Israeli Ministe"
-   ],
-   "in": [
-    "Will Trump call for Jensen Huang's return as NVIDI",
-    "Marco Rubio Republican nomination odds runner-up o"
-   ]
-  },
   {
    "ts": "2026-11-18T20:17:51.221646+00:00",
    "swapped": 5,
@@ -157014,7 +157051,27 @@
     "Will Google acquire or acquihire an AI lab before ",
     "Will Eurozone annual GDP growth in 2026 be between"
    ]
+  },
+  {
+   "ts": "2026-12-09T19:29:53.968657+00:00",
+   "swapped": 6,
+   "out": [
+    "Will Eurozone annual GDP growth in 2026 be between",
+    "Will the next GPT Sol model (6.3+) debut at a scor",
+    "Will the 7-day average ship traffic through the Ba",
+    "Will Inception Labs be acquired or acquihired befo",
+    "Will Microsoft acquire or acquihire an AI lab befo",
+    "Will Google acquire or acquihire an AI lab before "
+   ],
+   "in": [
+    "Will there be no change in Fed interest rates afte",
+    "Will the Fed decrease interest rates by 25 bps aft",
+    "Will Marine Le Pen win the most votes in the first",
+    "Will between 60 and 62 Knesset members vote \u201cFor\u201d ",
+    "Will between 57 and 59 Knesset members vote \u201cFor\u201d ",
+    "Will world GDP growth be 3.3% in 2026?"
+   ]
   }
  ],
- "reviewed_at": 1796840993.841843
+ "reviewed_at": 1796844593.9686575
 }

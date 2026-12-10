@@ -679,21 +679,6 @@
    "rate0": 100.0
   },
   {
-   "cond": "0x02bdde2d9db04b731894a374346847a8b4008000000000000000000000000400",
-   "question": "Will December 2026 Core CPI YoY be 2.8%?",
-   "yes": "1240093209902788177285838221824009081583999780502457462384643805946010665984",
-   "no": "1240093209902788177285838221824009081583999780502457462384643805946010665985",
-   "rate": 73.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 59.0,
-   "end": "2027-01-13T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 59.0
-  },
-  {
    "cond": "0x026ad5bc178a2bf7e9e04adb7964f3e9e4008000000000000000000000000300",
    "question": "Will December 2026 Core CPI MoM be 0.3%?",
    "yes": "1093386628953904600208537856824154539959363763366618550953937070417539760896",
@@ -769,21 +754,6 @@
    "rate0": 100.0
   },
   {
-   "cond": "0x01d843bc09a8d2a9ed16cc95c6e46749b6000000000000000000000000000000",
-   "question": "Gadi Eisenkot announced resignation or removal by December 31, 2027?",
-   "yes": "834419301067866135714755765443817134604698241074311455475512240639620153344",
-   "no": "834419301067866135714755765443817134604698241074311455475512240639620153345",
-   "rate": 500.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.7,
-   "est_reward_day": 100.0,
-   "end": "2028-01-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 100.0
-  },
-  {
    "cond": "0x603ee1b507a30bd1aa04fd851795e2b836fe7f792ae47cb77eca7bde2b6fc9dc",
    "question": "Will the US confirm that aliens exist by December 31, 2027?",
    "yes": "17560112543511718994120471179096208057004057956396289872149157668928954690730",
@@ -795,6 +765,36 @@
    "collateral": 18.700000000000003,
    "est_reward_day": 100.0,
    "end": "2028-01-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 100.0
+  },
+  {
+   "cond": "0x8ad49a3159de973099f593521357466364ab6642bfa904ddb90d4d65b334fa08",
+   "question": "Will the US confirm that aliens exist by March 31, 2027?",
+   "yes": "75156809478747682956999183899276303724803782507352485072763036529920573299064",
+   "no": "66450812919450616727406607382613120900659715110817607021764664477933272264929",
+   "rate": 100.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 100.0,
+   "end": "2027-04-01T03:59:00Z",
+   "share0": 1.0,
+   "rate0": 100.0
+  },
+  {
+   "cond": "0x1eef3649f7e0c06180f3660324d4e14fce75e6d729ffc102b064fa793ab15e50",
+   "question": "Will the US confirm that aliens exist by June 30, 2027?",
+   "yes": "68442589002707090869026323473122307396706777818199067425985031121937055041328",
+   "no": "65923414104342969341161369915747924967861017495174369949041165884133250400633",
+   "rate": 100.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 100.0,
+   "end": "2027-07-01T03:59:00Z",
    "share0": 1.0,
    "rate0": 100.0
   }
@@ -4523,7 +4523,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.479,
+   "mid": 0.4755,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -16024,7 +16024,7 @@
   "0x8ea966333094c05db58c2c5af2a21262aad3d3ea3ecae518fa671366978841d2": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.45499999999999996,
+   "mid": 0.44999999999999996,
    "share": 1.0,
    "reward": 101.06796161997823,
    "fills": 0,
@@ -25935,7 +25935,7 @@
    "cash": 0.0,
    "mid": 0.51,
    "share": 1.0,
-   "reward": 50.4265702403983,
+   "reward": 50.4513818305839,
    "fills": 0,
    "q": "Will Russia capture all of Bilohirya by January 31, 2027?"
   },
@@ -26023,9 +26023,9 @@
   "0x54e49ee6a32ff53f5b0bba5bc55904936274495a3a5ba191f0f12d620a6545c2": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.29,
+   "mid": 0.285,
    "share": 1.0,
-   "reward": 85.9051329220627,
+   "reward": 86.08235856624553,
    "fills": 0,
    "q": "Will There be 20-24 Knife Kills at PGL Major Singapore 2026?"
   },
@@ -26050,9 +26050,9 @@
   "0xaecdb06a7b14922aad322f453704725a4da4a2d97050f5c0831cf723f9a3945f": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.46499999999999997,
+   "mid": 0.455,
    "share": 1.0,
-   "reward": 36.362802345824214,
+   "reward": 36.38406942312616,
    "fills": 0,
    "q": "Will Trump meet with Sam Altman by December 31, 2026?"
   },
@@ -26160,7 +26160,7 @@
    "cash": 0.0,
    "mid": 0.365,
    "share": 1.0,
-   "reward": 43.638326047806466,
+   "reward": 43.663137637992065,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by January 31, 2027?"
   },
@@ -26169,7 +26169,7 @@
    "cash": 0.0,
    "mid": 0.255,
    "share": 1.0,
-   "reward": 45.007344353241564,
+   "reward": 45.03215594342716,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by December 31, 2026?"
   },
@@ -26178,7 +26178,7 @@
    "cash": 0.0,
    "mid": 0.495,
    "share": 1.0,
-   "reward": 43.92714075943644,
+   "reward": 43.95195234962204,
    "fills": 0,
    "q": "Will Russia capture all of Lobkove by March 31, 2027?"
   },
@@ -26214,7 +26214,7 @@
    "cash": 0.0,
    "mid": 0.252,
    "share": 1.0,
-   "reward": 209.12104940883464,
+   "reward": 209.21320674380965,
    "fills": 0,
    "q": "Will There be 0-169 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -26781,7 +26781,7 @@
    "cash": 0.0,
    "mid": 0.6799999999999999,
    "share": 1.0,
-   "reward": 80.30983563528689,
+   "reward": 80.51541738253897,
    "fills": 0,
    "q": "Will There be 15-19 Knife Kills at PGL Major Singapore 2026?"
   },
@@ -28534,9 +28534,9 @@
   "0x01fca37db8b80db527f4f91af4f2ca9ddb000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.335,
+   "mid": 0.33,
    "share": 1.0,
-   "reward": 49.87038959662814,
+   "reward": 49.89604078528234,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
@@ -28608,7 +28608,7 @@
    "cash": 0.0,
    "mid": 0.41000000000000003,
    "share": 1.0,
-   "reward": 46.39117510597522,
+   "reward": 46.42307572192813,
    "fills": 0,
    "q": "Will a Google AI model reach 1570 Overall Arena Score by March 31, 2027?"
   },
@@ -28617,7 +28617,7 @@
    "cash": 0.0,
    "mid": 0.2,
    "share": 1.0,
-   "reward": 46.72288156657316,
+   "reward": 46.754782182526064,
    "fills": 0,
    "q": "Will a Google AI model reach 1625 Overall Arena Score by December 31, 2027?"
   },
@@ -28626,7 +28626,7 @@
    "cash": 0.0,
    "mid": 0.473,
    "share": 1.0,
-   "reward": 47.81693908674588,
+   "reward": 47.84883970269879,
    "fills": 0,
    "q": "Will an Anthropic AI model reach 1550 Overall Arena Score by March 31, 2027?"
   },
@@ -28698,7 +28698,7 @@
    "cash": 0.0,
    "mid": 0.8049999999999999,
    "share": 1.0,
-   "reward": 18.814796247567802,
+   "reward": 18.828974299102434,
    "fills": 0,
    "q": "Will any AI model reach 1580 Overall Arena Score by December 31, 2027?"
   },
@@ -28768,9 +28768,9 @@
   "0x023ff3dd04b1b53390771073ab6b31cfda008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.241,
+   "mid": 0.2405,
    "share": 1.0,
-   "reward": 62.78200769863016,
+   "reward": 62.987589445882236,
    "fills": 0,
    "q": "Will Lu Shiow-yen be the next KMT Chairperson?"
   },
@@ -28903,9 +28903,9 @@
   "0x0289db1ec8d60e05995af94c5fd6889bc8000500000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.38,
+   "mid": 0.41000000000000003,
    "share": 1.0,
-   "reward": 21.64385505118776,
+   "reward": 21.842164354174525,
    "fills": 0,
    "q": "Will the Central Bank of Colombia make no change to the monetary policy interest"
   },
@@ -28948,9 +28948,9 @@
   "0x01778d1fefc8943e522943c108279358f0000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.65,
+   "mid": 0.6599999999999999,
    "share": 1.0,
-   "reward": 70.8177004884692,
+   "reward": 70.84251207865479,
    "fills": 0,
    "q": "Israel military action against Syria by March 31, 2027?"
   },
@@ -29218,9 +29218,9 @@
   "0x02ef101becdf636ef533351c40d699332f008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.395,
+   "mid": 0.375,
    "share": 1.0,
-   "reward": 19.65961151627943,
+   "reward": 19.922789313070314,
    "fills": 0,
    "q": "Will El\u00edas Bendodo be the next Spanish Minister of Labour?"
   },
@@ -29337,7 +29337,7 @@
    "cash": 0.0,
    "mid": 0.47950000000000004,
    "share": 1.0,
-   "reward": 61.902143255283136,
+   "reward": 62.100635976767904,
    "fills": 0,
    "q": "Will There be 230-249 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -29614,9 +29614,9 @@
   "0x028fd6599b798af7a35ed58af795c1cc4f008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.36,
+   "mid": 0.35500000000000004,
    "share": 1.0,
-   "reward": 19.580944168920333,
+   "reward": 19.907039354216735,
    "fills": 0,
    "q": "Will Connor Storrie be named People's Sexiest Man Alive in 2027?"
   },
@@ -29686,9 +29686,9 @@
   "0x54fa169d775ecd5953f7eea3865e9530f500318a59d058df420f21cbee9b0e56": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.441,
+   "mid": 0.5055,
    "share": 1.0,
-   "reward": 16.828916289825706,
+   "reward": 17.056983015468298,
    "fills": 0,
    "q": "Will Rafael Fiziev fight Dan Hooker next?"
   },
@@ -29713,9 +29713,9 @@
   "0x01f3d3fffb0479d4571559d1c7d3d8ef34000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.46499999999999997,
+   "mid": 0.45499999999999996,
    "share": 1.0,
-   "reward": 1.215853152780071,
+   "reward": 1.220164914064939,
    "fills": 0,
    "q": "Will Oracle (ORCL) Q2 remaining performance obligations be above $687.5B?"
   },
@@ -30147,7 +30147,7 @@
    "cash": 0.0,
    "mid": 0.184,
    "share": 1.0,
-   "reward": 12.775177903624492,
+   "reward": 13.349388990776852,
    "fills": 0,
    "q": "Will Neboj\u0161a Vukanovi\u0107 be the next Chairman of the Council of Ministers\u00a0of Bosni"
   },
@@ -30181,9 +30181,9 @@
   "0x019e4a352769f61ac437af6f7cf93c8624000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.34500000000000003,
+   "mid": 0.34,
    "share": 1.0,
-   "reward": 12.579012650560639,
+   "reward": 12.862573681253163,
    "fills": 0,
    "q": "Pakistan military action against India by March 31, 2027?"
   },
@@ -30280,9 +30280,9 @@
   "0x02f11517245b88ebfbbe861bd62bee7050008000000000000000000000000600": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.2285,
+   "mid": 0.2315,
    "share": 1.0,
-   "reward": 9.482682686318402,
+   "reward": 9.624463201664664,
    "fills": 0,
    "q": "Will Jorge Buxad\u00e9 be the next Spanish Minister of the Interior?"
   },
@@ -30307,9 +30307,9 @@
   "0x01be2222cb756297144102664e0588f227000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.785,
-   "share": 0.1285562148181956,
-   "reward": 14.452854821551265,
+   "mid": 0.655,
+   "share": 1.0,
+   "reward": 14.626221134913807,
    "fills": 0,
    "q": "Cho Jung-tai announced resignation or removal by December 31, 2027?"
   },
@@ -30354,7 +30354,7 @@
    "cash": 0.0,
    "mid": 0.28,
    "share": 1.0,
-   "reward": 1.6200562865730421,
+   "reward": 1.6271453123403556,
    "fills": 0,
    "q": "Will Takuya Irisawa win the 2027 Sapporo mayoral election?"
   },
@@ -30381,16 +30381,16 @@
    "cash": 0.0,
    "mid": 0.435,
    "share": 1.0,
-   "reward": 10.169333224876064,
+   "reward": 10.878235801607378,
    "fills": 0,
    "q": "Will December 2026 Core CPI MoM be 0.2%?"
   },
   "0xbe60132eea84d3e2a6c8aaafb3000b4444f501c192891e8d158c35eef89bc68e": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.29500000000000004,
+   "mid": 0.22,
    "share": 1.0,
-   "reward": 5.738402358359759,
+   "reward": 6.378031878283729,
    "fills": 0,
    "q": "Robert Downey Jr. as Iron Man?"
   },
@@ -30398,8 +30398,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.32,
-   "share": 0.05824823817057383,
-   "reward": 4.9658060666878026,
+   "share": null,
+   "reward": 4.982168554697008,
    "fills": 0,
    "q": "Will December 2026 Core CPI YoY be 2.8%?"
   },
@@ -30408,7 +30408,7 @@
    "cash": 0.0,
    "mid": 0.225,
    "share": 1.0,
-   "reward": 4.343210981115701,
+   "reward": 4.669306166412105,
    "fills": 0,
    "q": "Will December 2026 Core CPI MoM be 0.3%?"
   },
@@ -30417,7 +30417,7 @@
    "cash": 0.0,
    "mid": 0.235,
    "share": 1.0,
-   "reward": 4.455805738938076,
+   "reward": 4.859880207674923,
    "fills": 0,
    "q": "Will December 2026 CPI MoM be 0.0%?"
   },
@@ -30426,16 +30426,16 @@
    "cash": 0.0,
    "mid": 0.27,
    "share": 0.6683011705156605,
-   "reward": 2.5668610545480663,
+   "reward": 2.7563652232725078,
    "fills": 0,
    "q": "Youlin Chen leaves China by June 30, 2027?"
   },
   "0x1bd80dc6deb06e52d227376bcb4e0334e296cc6a10a16768a3f2fb040da3d8d9": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.3,
+   "mid": 0.33999999999999997,
    "share": 1.0,
-   "reward": 3.5181308598430077,
+   "reward": 4.2270334365743185,
    "fills": 0,
    "q": "Will the US confirm that aliens exist by September 30, 2027?"
   },
@@ -30443,8 +30443,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.21000000000000002,
-   "share": 0.0032889103392442867,
-   "reward": 0.8867627252169263,
+   "share": null,
+   "reward": 0.8936834947462151,
    "fills": 0,
    "q": "Gadi Eisenkot announced resignation or removal by December 31, 2027?"
   },
@@ -30453,9 +30453,27 @@
    "cash": 0.0,
    "mid": 0.325,
    "share": 1.0,
-   "reward": 3.656225982363578,
+   "reward": 4.365128559094889,
    "fills": 0,
    "q": "Will the US confirm that aliens exist by December 31, 2027?"
+  },
+  "0x8ad49a3159de973099f593521357466364ab6642bfa904ddb90d4d65b334fa08": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.23049999999999998,
+   "share": 1.0,
+   "reward": 0.20841250044328197,
+   "fills": 0,
+   "q": "Will the US confirm that aliens exist by March 31, 2027?"
+  },
+  "0x1eef3649f7e0c06180f3660324d4e14fce75e6d729ffc102b064fa793ab15e50": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.265,
+   "share": 0.7253218884120157,
+   "reward": 0.18938470801551427,
+   "fills": 0,
+   "q": "Will the US confirm that aliens exist by June 30, 2027?"
   }
  },
  "history": [
@@ -145133,17 +145151,30 @@
    "w": 2994896
   },
   {
-   "ts": "2026-12-10T21:36:46.321690+00:00",
-   "dt_h": 0.115,
-   "reward_tick": 4.7006,
-   "reward_total": 73734.54,
+   "ts": "2026-12-10T21:39:58.888681+00:00",
+   "dt_h": 0.17,
+   "reward_tick": 6.9265,
+   "reward_total": 73736.77,
    "mm_value": -688.26,
-   "net": 73046.29,
-   "avg_share": 0.9173,
+   "net": 73048.51,
+   "avg_share": 0.9157,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2994897
+  },
+  {
+   "ts": "2026-12-10T21:46:58.813516+00:00",
+   "dt_h": 0.119,
+   "reward_tick": 5.2411,
+   "reward_total": 73742.01,
+   "mm_value": -688.26,
+   "net": 73053.76,
+   "avg_share": 0.984,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2994898
   }
  ],
  "fills": [
@@ -151079,8 +151110,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 73734.54455109258,
- "last_ts": 1796938606.3216898,
+ "reward_total": 73742.01150668722,
+ "last_ts": 1796939218.8135161,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -151091,12 +151122,12 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-10T21:36:46.321690+00:00",
-  "dt_h": 0.03,
+  "ts": "2026-12-10T21:46:58.813516+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
-    "mid": 0.479,
+    "mid": 0.475,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -151111,7 +151142,7 @@
    },
    {
     "q": "Will Marine Le Pen hit 42% in any poll before the ",
-    "mid": 0.455,
+    "mid": 0.45,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -151179,280 +151210,258 @@
     "q": "Will Russia capture all of Bilohirya by January 31",
     "mid": 0.51,
     "share": 1.0,
-    "earned": 0.0044,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Sam Altman by December 31, 20",
-    "mid": 0.465,
+    "mid": 0.455,
     "share": 1.0,
-    "earned": 0.0037,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by January 31, ",
     "mid": 0.365,
     "share": 1.0,
-    "earned": 0.0044,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by December 31,",
     "mid": 0.255,
     "share": 1.0,
-    "earned": 0.0044,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Lobkove by March 31, 20",
     "mid": 0.495,
     "share": 1.0,
-    "earned": 0.0044,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will There be 0-169 HE Grenade Kills at PGL Major ",
     "mid": 0.252,
     "share": 1.0,
-    "earned": 0.0162,
+    "earned": 0.009,
     "inv": 0.0
    },
    {
     "q": "Will any AI model reach 90% on HLE-Diamond by Marc",
-    "mid": 0.335,
+    "mid": 0.33,
     "share": 1.0,
-    "earned": 0.0056,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
     "q": "Will a Google AI model reach 1570 Overall Arena Sc",
     "mid": 0.41,
     "share": 1.0,
-    "earned": 0.0056,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
     "q": "Will a Google AI model reach 1625 Overall Arena Sc",
     "mid": 0.2,
     "share": 1.0,
-    "earned": 0.0056,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
     "q": "Will an Anthropic AI model reach 1550 Overall Aren",
     "mid": 0.473,
     "share": 1.0,
-    "earned": 0.0056,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
     "q": "Will any AI model reach 1580 Overall Arena Score b",
     "mid": 0.805,
     "share": 1.0,
-    "earned": 0.0025,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will There be 15-19 Knife Kills at PGL Major Singa",
     "mid": 0.68,
     "share": 1.0,
-    "earned": 0.0361,
+    "earned": 0.0201,
     "inv": 0.0
    },
    {
     "q": "Will There be 230-249 HE Grenade Kills at PGL Majo",
     "mid": 0.48,
     "share": 1.0,
-    "earned": 0.0349,
+    "earned": 0.0194,
     "inv": 0.0
    },
    {
     "q": "Israel military action against Syria by March 31, ",
-    "mid": 0.65,
+    "mid": 0.66,
     "share": 1.0,
-    "earned": 0.0044,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will There be 20-24 Knife Kills at PGL Major Singa",
-    "mid": 0.29,
+    "mid": 0.285,
     "share": 1.0,
-    "earned": 0.0312,
+    "earned": 0.0173,
     "inv": 0.0
    },
    {
     "q": "Will Oracle (ORCL) Q2 remaining performance obliga",
-    "mid": 0.465,
+    "mid": 0.455,
     "share": 1.0,
-    "earned": 0.0012,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will El\u00edas Bendodo be the next Spanish Minister of",
-    "mid": 0.395,
+    "mid": 0.375,
     "share": 1.0,
-    "earned": 0.0474,
+    "earned": 0.0259,
     "inv": 0.0
    },
    {
     "q": "Will Lu Shiow-yen be the next KMT Chairperson?",
-    "mid": 0.241,
+    "mid": 0.24,
     "share": 1.0,
-    "earned": 0.0361,
+    "earned": 0.0201,
     "inv": 0.0
    },
    {
     "q": "Will Jorge Buxad\u00e9 be the next Spanish Minister of ",
-    "mid": 0.229,
+    "mid": 0.232,
     "share": 1.0,
-    "earned": 0.0249,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Pakistan military action against India by March 31",
-    "mid": 0.345,
+    "mid": 0.34,
     "share": 1.0,
-    "earned": 0.0499,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Cho Jung-tai announced resignation or removal by D",
-    "mid": 0.785,
-    "share": 0.1286,
-    "earned": 0.0046,
+    "mid": 0.655,
+    "share": 1.0,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will Rafael Fiziev fight Dan Hooker next?",
-    "mid": 0.441,
+    "mid": 0.505,
     "share": 1.0,
-    "earned": 0.0499,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Takuya Irisawa win the 2027 Sapporo mayoral e",
     "mid": 0.28,
     "share": 1.0,
-    "earned": 0.0012,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will the Central Bank of Colombia make no change t",
-    "mid": 0.38,
+    "mid": 0.41,
     "share": 1.0,
-    "earned": 0.0386,
+    "earned": 0.0215,
     "inv": 0.0
    },
    {
     "q": "Will Neboj\u0161a Vukanovi\u0107 be the next Chairman of the",
     "mid": 0.184,
     "share": 1.0,
-    "earned": 0.101,
+    "earned": 0.0561,
     "inv": 0.0
    },
    {
     "q": "Will December 2026 Core CPI MoM be 0.2%?",
     "mid": 0.435,
     "share": 1.0,
-    "earned": 0.1246,
+    "earned": 0.0693,
     "inv": 0.0
    },
    {
     "q": "Robert Downey Jr. as Iron Man?",
-    "mid": 0.295,
+    "mid": 0.22,
     "share": 1.0,
-    "earned": 0.1246,
-    "inv": 0.0
-   },
-   {
-    "q": "Will December 2026 Core CPI YoY be 2.8%?",
-    "mid": 0.32,
-    "share": 0.0582,
-    "earned": 0.0053,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will December 2026 Core CPI MoM be 0.3%?",
     "mid": 0.225,
     "share": 1.0,
-    "earned": 0.0573,
+    "earned": 0.0319,
     "inv": 0.0
    },
    {
     "q": "Will December 2026 CPI MoM be 0.0%?",
     "mid": 0.235,
     "share": 1.0,
-    "earned": 0.071,
+    "earned": 0.0395,
     "inv": 0.0
    },
    {
     "q": "Will Connor Storrie be named People's Sexiest Man ",
-    "mid": 0.36,
+    "mid": 0.355,
     "share": 1.0,
-    "earned": 0.0573,
+    "earned": 0.0319,
     "inv": 0.0
    },
    {
     "q": "Youlin Chen leaves China by June 30, 2027?",
     "mid": 0.27,
     "share": 0.6683,
-    "earned": 0.0333,
+    "earned": 0.0185,
     "inv": 0.0
    },
    {
     "q": "Will the US confirm that aliens exist by September",
-    "mid": 0.3,
+    "mid": 0.34,
     "share": 1.0,
-    "earned": 0.1246,
-    "inv": 0.0
-   },
-   {
-    "q": "Gadi Eisenkot announced resignation or removal by ",
-    "mid": 0.21,
-    "share": 0.0033,
-    "earned": 0.0019,
+    "earned": 0.0693,
     "inv": 0.0
    },
    {
     "q": "Will the US confirm that aliens exist by December ",
     "mid": 0.325,
     "share": 1.0,
-    "earned": 0.1246,
+    "earned": 0.0693,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the US confirm that aliens exist by March 31,",
+    "mid": 0.23,
+    "share": 1.0,
+    "earned": 0.0693,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the US confirm that aliens exist by June 30, ",
+    "mid": 0.265,
+    "share": 0.7253,
+    "earned": 0.0502,
     "inv": 0.0
    }
   ],
-  "reward_tick": 1.2484,
-  "reward_total": 73734.54,
+  "reward_tick": 0.7372,
+  "reward_total": 73742.01,
   "mm_value": -688.26,
-  "net": 73046.29,
-  "avg_share": 0.9173,
+  "net": 73053.76,
+  "avg_share": 0.984,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-19T21:27:58.567574+00:00",
-   "swapped": 7,
-   "out": [
-    "Will Anthropic stock rise between 20% and 30% on I",
-    "Will Omie be the first of these Kick streamers to ",
-    "Will the 7-day average ship traffic through the Su",
-    "Will the 7-day average ship traffic through the Ba",
-    "Will xQc be the first of these Kick streamers to f",
-    "Will the 7-day average ship traffic through the Pa",
-    "Will IShowSpeed be the first of these streamers to"
-   ],
-   "in": [
-    "Will \"Jumanji: Open World\" score at least 75 on th",
-    "Will \"Avengers: Doomsday\" score at least 65 on the",
-    "Will \"The Angry Birds Movie 3\" score at least 45 o",
-    "Will \"Avengers: Doomsday\" score at least 75 on the",
-    "Will \"Dune: Part Three\" score at least 87 on the R",
-    "Will \"Dune: Part Three\" score at least 92 on the R",
-    "Will \"The Angry Birds Movie 3\" score at least 50 o"
-   ]
-  },
   {
    "ts": "2026-11-19T22:28:04.320795+00:00",
    "swapped": 6,
@@ -159776,7 +159785,19 @@
     "Gadi Eisenkot announced resignation or removal by ",
     "Will the US confirm that aliens exist by December "
    ]
+  },
+  {
+   "ts": "2026-12-10T21:43:58.745116+00:00",
+   "swapped": 2,
+   "out": [
+    "Gadi Eisenkot announced resignation or removal by ",
+    "Will December 2026 Core CPI YoY be 2.8%?"
+   ],
+   "in": [
+    "Will the US confirm that aliens exist by March 31,",
+    "Will the US confirm that aliens exist by June 30, "
+   ]
   }
  ],
- "reviewed_at": 1796935387.0539927
+ "reviewed_at": 1796939038.7451158
 }

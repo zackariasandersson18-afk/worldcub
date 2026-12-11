@@ -649,36 +649,6 @@
    "rate0": 27.0
   },
   {
-   "cond": "0x014d6c52afe2d36cf204e62a21b387a2e4000000000000000000000000000000",
-   "question": "Roman Gofman out as director of Mossad by June 30, 2027?",
-   "yes": "589107690415243866267518039212640659507677317856505439468935174374847152128",
-   "no": "589107690415243866267518039212640659507677317856505439468935174374847152129",
-   "rate": 40.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 40.0,
-   "end": "2027-07-01T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 40.0
-  },
-  {
-   "cond": "0x02f11517245b88ebfbbe861bd62bee7050008000000000000000000000000000",
-   "question": "Will Cuca Gamarra be the next Spanish Minister of the Interior?",
-   "yes": "1330581400359077100093268275106007235704558528237264604087335634961183014912",
-   "no": "1330581400359077100093268275106007235704558528237264604087335634961183014913",
-   "rate": 34.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.7,
-   "est_reward_day": 33.0,
-   "end": "2027-04-01T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 33.0
-  },
-  {
    "cond": "0x028d84046d69f2486c8d910b8b7eda8218008000000000000000000000000100",
    "question": "Will Cayetana \u00c1lvarez de Toledo be the next Spanish Minister of Foreign Affairs?",
    "yes": "1154662283180471610362556145978146788189221692411134827874995590867915374848",
@@ -797,6 +767,36 @@
    "end": "2027-02-05T23:00:00Z",
    "share0": 1.0,
    "rate0": 100.0
+  },
+  {
+   "cond": "0x019e48a52598f8d1ad784c5176cd1ba68b000000000000000000000000000000",
+   "question": "Will Anglo American (AAL) Q4 2026 De Beers price index be above 63?",
+   "yes": "731976062905903914613277178325609503786264055663834617218235881488501440512",
+   "no": "731976062905903914613277178325609503786264055663834617218235881488501440513",
+   "rate": 40.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.7,
+   "est_reward_day": 40.0,
+   "end": "2027-02-05T23:00:00Z",
+   "share0": 1.0,
+   "rate0": 40.0
+  },
+  {
+   "cond": "0x0156a412280edba487050ec032891c7820000000000000000000000000000000",
+   "question": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $80?",
+   "yes": "605394072052724986770107152617545895659511526713252488817906160258623995904",
+   "no": "605394072052724986770107152617545895659511526713252488817906160258623995905",
+   "rate": 40.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.7,
+   "est_reward_day": 40.0,
+   "end": "2027-02-05T23:00:00Z",
+   "share0": 1.0,
+   "rate0": 40.0
   }
  ],
  "positions": {
@@ -3482,9 +3482,9 @@
   "0xa2de081b448e0774f4182d666f6114b5724a8e7011234255f18250f41210eccb": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.8,
+   "mid": 0.8069999999999999,
    "share": 1.0,
-   "reward": 14.370761604653365,
+   "reward": 14.659787089506684,
    "fills": 0,
    "q": "Will Caio Borralho fight Gregory Rodrigues next?"
   },
@@ -4129,7 +4129,7 @@
   "0xfafaa706aa77ca7becd5741282e7455659580cbfe62a3881d5020b4b453d5753": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.44000000000000006,
+   "mid": 0.44500000000000006,
    "share": 1.0,
    "reward": 9.29485488192705,
    "fills": 0,
@@ -16024,7 +16024,7 @@
   "0x8ea966333094c05db58c2c5af2a21262aad3d3ea3ecae518fa671366978841d2": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.45499999999999996,
+   "mid": 0.48,
    "share": 1.0,
    "reward": 101.06796161997823,
    "fills": 0,
@@ -25935,7 +25935,7 @@
    "cash": 0.0,
    "mid": 0.45,
    "share": 1.0,
-   "reward": 53.21517317189088,
+   "reward": 53.240462901815555,
    "fills": 0,
    "q": "Will Russia capture all of Bilohirya by January 31, 2027?"
   },
@@ -26023,9 +26023,9 @@
   "0x54e49ee6a32ff53f5b0bba5bc55904936274495a3a5ba191f0f12d620a6545c2": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.26,
+   "mid": 0.27,
    "share": 1.0,
-   "reward": 102.30431333848347,
+   "reward": 102.44436685524228,
    "fills": 0,
    "q": "Will There be 20-24 Knife Kills at PGL Major Singapore 2026?"
   },
@@ -26052,7 +26052,7 @@
    "cash": 0.0,
    "mid": 0.4,
    "share": 1.0,
-   "reward": 38.75929100701905,
+   "reward": 38.78096791838306,
    "fills": 0,
    "q": "Will Trump meet with Sam Altman by December 31, 2026?"
   },
@@ -26160,7 +26160,7 @@
    "cash": 0.0,
    "mid": 0.38,
    "share": 1.0,
-   "reward": 46.43424920189013,
+   "reward": 46.459538931814805,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by January 31, 2027?"
   },
@@ -26169,16 +26169,16 @@
    "cash": 0.0,
    "mid": 0.245,
    "share": 1.0,
-   "reward": 47.81054473721573,
+   "reward": 47.8358344671404,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by December 31, 2026?"
   },
   "0x281b46e94032429941e1ab9479f11fe483e3d171818fc8bd6c4c59563e663bc3": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.48000000000000004,
+   "mid": 0.465,
    "share": 1.0,
-   "reward": 46.571728741938955,
+   "reward": 46.59701847186363,
    "fills": 0,
    "q": "Will Russia capture all of Lobkove by March 31, 2027?"
   },
@@ -26214,7 +26214,7 @@
    "cash": 0.0,
    "mid": 0.252,
    "share": 1.0,
-   "reward": 219.59299136278435,
+   "reward": 219.69415028248304,
    "fills": 0,
    "q": "Will There be 0-169 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -26779,9 +26779,9 @@
   "0x815ee64d4d65bbd12c281d7d9a36070c341c94cba6a31134b8ced14c613e2a60": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.7250000000000001,
-   "share": 1.0,
-   "reward": 97.08667525533625,
+   "mid": 0.56,
+   "share": 0.528169014084506,
+   "reward": 97.25660265872223,
    "fills": 0,
    "q": "Will There be 15-19 Knife Kills at PGL Major Singapore 2026?"
   },
@@ -28525,7 +28525,7 @@
   "0x028d84046d69f2486c8d910b8b7eda8218008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.2755,
+   "mid": 0.2875,
    "share": 1.0,
    "reward": 6.156168640926585,
    "fills": 0,
@@ -28536,7 +28536,7 @@
    "cash": 0.0,
    "mid": 0.29500000000000004,
    "share": 1.0,
-   "reward": 53.130622366487586,
+   "reward": 53.16313773353358,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
@@ -28608,7 +28608,7 @@
    "cash": 0.0,
    "mid": 0.47000000000000003,
    "share": 1.0,
-   "reward": 49.9528598985511,
+   "reward": 49.98537526559709,
    "fills": 0,
    "q": "Will a Google AI model reach 1570 Overall Arena Score by March 31, 2027?"
   },
@@ -28624,9 +28624,9 @@
   "0x011a3fa342540117a476d35c55af5ed6c3000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4665,
+   "mid": 0.46699999999999997,
    "share": 1.0,
-   "reward": 51.42105386614139,
+   "reward": 51.45356923318739,
    "fills": 0,
    "q": "Will an Anthropic AI model reach 1550 Overall Arena Score by March 31, 2027?"
   },
@@ -28950,7 +28950,7 @@
    "cash": 0.0,
    "mid": 0.655,
    "share": 1.0,
-   "reward": 73.56926442942233,
+   "reward": 73.594554159347,
    "fills": 0,
    "q": "Israel military action against Syria by March 31, 2027?"
   },
@@ -29272,9 +29272,9 @@
   "0x02ef101becdf636ef533351c40d699332f008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.175,
-   "share": 0.8407960199004976,
-   "reward": 20.32479873016703,
+   "mid": 0.2,
+   "share": 0.06883629994704897,
+   "reward": 20.35300742394594,
    "fills": 0,
    "q": "Will Alma Ezcurra be the next Spanish Minister of Labour?"
   },
@@ -29319,7 +29319,7 @@
    "cash": 0.0,
    "mid": 0.5065,
    "share": 1.0,
-   "reward": 56.26204322029609,
+   "reward": 56.47158669681475,
    "fills": 0,
    "q": "Will There be 210-229 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -29337,7 +29337,7 @@
    "cash": 0.0,
    "mid": 0.46,
    "share": 1.0,
-   "reward": 84.28227404199949,
+   "reward": 84.47736624427547,
    "fills": 0,
    "q": "Will There be 230-249 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -29569,9 +29569,9 @@
   "0x09fce1a38498531884ead431df43af995c311f32f8138cb305f332fcede39e8f": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.55,
+   "mid": 0.525,
    "share": 1.0,
-   "reward": 15.631630923862941,
+   "reward": 15.642469379544941,
    "fills": 0,
    "q": "Another critical Cloudflare incident by January 31, 2027?"
   },
@@ -29686,9 +29686,9 @@
   "0x54fa169d775ecd5953f7eea3865e9530f500318a59d058df420f21cbee9b0e56": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4605,
+   "mid": 0.41650000000000004,
    "share": 1.0,
-   "reward": 40.85972302530375,
+   "reward": 41.14874851015706,
    "fills": 0,
    "q": "Will Rafael Fiziev fight Dan Hooker next?"
   },
@@ -29715,7 +29715,7 @@
    "cash": 0.0,
    "mid": 0.48,
    "share": 1.0,
-   "reward": 1.9295661136397597,
+   "reward": 1.9367917507610926,
    "fills": 0,
    "q": "Will Oracle (ORCL) Q2 remaining performance obligations be above $687.5B?"
   },
@@ -29902,9 +29902,9 @@
   "0x01b4b672913f351048b2cef16ccd968b53000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.43500000000000005,
-   "share": 1.0,
-   "reward": 74.8625807171663,
+   "mid": 0.485,
+   "share": 0.3382254836557714,
+   "reward": 75.16612148507367,
    "fills": 0,
    "q": "Any candidate's Democratic nomination odds hit 40% by June 30, 2027?"
   },
@@ -30253,9 +30253,9 @@
   "0x02f11517245b88ebfbbe861bd62bee7050008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.22,
+   "mid": 0.225,
    "share": 1.0,
-   "reward": 10.817668405808165,
+   "reward": 10.962181148234825,
    "fills": 0,
    "q": "Will Miguel Tellado be the next Spanish Minister of the Interior?"
   },
@@ -30568,9 +30568,9 @@
   "0x023bf3ac6343c9d238eacb2394fe8eca2d008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.225,
+   "mid": 0.26,
    "share": 1.0,
-   "reward": 7.2199983412082505,
+   "reward": 7.348328009573393,
    "fills": 0,
    "q": "Will \"Godzilla x Kong: Supernova\" Opening Weekend Box Office be less than 50m?"
   },
@@ -30588,7 +30588,7 @@
    "cash": 0.0,
    "mid": 0.38,
    "share": 1.0,
-   "reward": 10.31387241954604,
+   "reward": 10.501738984700701,
    "fills": 0,
    "q": "Will Cuca Gamarra be the next Spanish Minister of Defence?"
   },
@@ -30597,7 +30597,7 @@
    "cash": 0.0,
    "mid": 0.5549999999999999,
    "share": 1.0,
-   "reward": 7.818886646818779,
+   "reward": 7.999527574852104,
    "fills": 0,
    "q": "Will the Republicans win the Kansas Senate race in 2028?"
   },
@@ -30605,8 +30605,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.475,
-   "share": 0.0248785514500221,
-   "reward": 3.820223537727426,
+   "share": null,
+   "reward": 3.821102291285269,
    "fills": 0,
    "q": "Roman Gofman out as director of Mossad by June 30, 2027?"
   },
@@ -30624,7 +30624,7 @@
    "cash": 0.0,
    "mid": 0.495,
    "share": 1.0,
-   "reward": 8.23153371891214,
+   "reward": 8.441077195430797,
    "fills": 0,
    "q": "Will Winston Peters be the next New Zealand Minister of Foreign Affairs?"
   },
@@ -30632,8 +30632,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.39,
-   "share": 0.031104187617514958,
-   "reward": 4.002245941273759,
+   "share": null,
+   "reward": 4.003179797018917,
    "fills": 0,
    "q": "Will Cuca Gamarra be the next Spanish Minister of the Interior?"
   },
@@ -30651,7 +30651,7 @@
    "cash": 0.0,
    "mid": 0.895,
    "share": 1.0,
-   "reward": 2.124573149173348,
+   "reward": 2.413598634026669,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price index be above 61?"
   },
@@ -30660,7 +30660,7 @@
    "cash": 0.0,
    "mid": 0.865,
    "share": 1.0,
-   "reward": 2.124573149173348,
+   "reward": 2.413598634026669,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price index be above 62?"
   },
@@ -30669,7 +30669,7 @@
    "cash": 0.0,
    "mid": 0.725,
    "share": 1.0,
-   "reward": 2.129720499780443,
+   "reward": 2.418745984633764,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price index be above 64?"
   },
@@ -30678,7 +30678,7 @@
    "cash": 0.0,
    "mid": 0.13,
    "share": 1.0,
-   "reward": 2.129720499780443,
+   "reward": 2.418745984633764,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price index be above 65?"
   },
@@ -30690,6 +30690,24 @@
    "reward": 0.074486603891408,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price index be above 66?"
+  },
+  "0x019e48a52598f8d1ad784c5176cd1ba68b000000000000000000000000000000": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.815,
+   "share": 1.0,
+   "reward": 0.22595890992217593,
+   "fills": 0,
+   "q": "Will Anglo American (AAL) Q4 2026 De Beers price index be above 63?"
+  },
+  "0x0156a412280edba487050ec032891c7820000000000000000000000000000000": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.78,
+   "share": 1.0,
+   "reward": 0.22595890992217593,
+   "fills": 0,
+   "q": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $80?"
   }
  },
  "history": [
@@ -146875,17 +146893,30 @@
    "w": 2995012
   },
   {
-   "ts": "2026-12-11T16:50:05.325454+00:00",
-   "dt_h": 0.029,
-   "reward_tick": 0.5851,
-   "reward_total": 74287.54,
+   "ts": "2026-12-11T16:59:30.007287+00:00",
+   "dt_h": 0.189,
+   "reward_tick": 4.6277,
+   "reward_total": 74291.58,
    "mm_value": -688.26,
-   "net": 73599.28,
-   "avg_share": 0.9447,
+   "net": 73603.32,
+   "avg_share": 0.9755,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2995013
+  },
+  {
+   "ts": "2026-12-11T17:00:29.620502+00:00",
+   "dt_h": 0.017,
+   "reward_tick": 0.4074,
+   "reward_total": 74291.99,
+   "mm_value": -688.26,
+   "net": 73603.73,
+   "avg_share": 0.9457,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2995014
   }
  ],
  "fills": [
@@ -152821,8 +152852,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 74287.53709078235,
- "last_ts": 1797007805.3254542,
+ "reward_total": 74291.98712823636,
+ "last_ts": 1797008429.6205015,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -152833,8 +152864,8 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-11T16:50:05.325454+00:00",
-  "dt_h": 0.029,
+  "ts": "2026-12-11T17:00:29.620502+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
@@ -152853,7 +152884,7 @@
    },
    {
     "q": "Will Marine Le Pen hit 42% in any poll before the ",
-    "mid": 0.455,
+    "mid": 0.48,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -152892,7 +152923,7 @@
    },
    {
     "q": "Will Dune: Part Three win Best Sound at the 99th A",
-    "mid": 0.44,
+    "mid": 0.445,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -152921,56 +152952,56 @@
     "q": "Will Russia capture all of Bilohirya by January 31",
     "mid": 0.45,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Sam Altman by December 31, 20",
     "mid": 0.4,
     "share": 1.0,
-    "earned": 0.0036,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by January 31, ",
     "mid": 0.38,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by December 31,",
     "mid": 0.245,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Lobkove by March 31, 20",
-    "mid": 0.48,
+    "mid": 0.465,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will There be 0-169 HE Grenade Kills at PGL Major ",
     "mid": 0.252,
     "share": 1.0,
-    "earned": 0.0168,
+    "earned": 0.0097,
     "inv": 0.0
    },
    {
     "q": "Will any AI model reach 90% on HLE-Diamond by Marc",
     "mid": 0.295,
     "share": 1.0,
-    "earned": 0.0054,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
     "q": "Will a Google AI model reach 1570 Overall Arena Sc",
     "mid": 0.47,
     "share": 1.0,
-    "earned": 0.0054,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
@@ -152984,7 +153015,7 @@
     "q": "Will an Anthropic AI model reach 1550 Overall Aren",
     "mid": 0.467,
     "share": 1.0,
-    "earned": 0.0054,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
@@ -152998,161 +153029,147 @@
     "q": "Will There be 230-249 HE Grenade Kills at PGL Majo",
     "mid": 0.46,
     "share": 1.0,
-    "earned": 0.0324,
+    "earned": 0.0186,
     "inv": 0.0
    },
    {
     "q": "Israel military action against Syria by March 31, ",
     "mid": 0.655,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will There be 20-24 Knife Kills at PGL Major Singa",
-    "mid": 0.26,
+    "mid": 0.27,
     "share": 1.0,
-    "earned": 0.0288,
+    "earned": 0.0166,
     "inv": 0.0
    },
    {
     "q": "Will Oracle (ORCL) Q2 remaining performance obliga",
     "mid": 0.48,
     "share": 1.0,
-    "earned": 0.0012,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will Rafael Fiziev fight Dan Hooker next?",
-    "mid": 0.461,
+    "mid": 0.417,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0276,
     "inv": 0.0
    },
    {
     "q": "Any candidate's Democratic nomination odds hit 40%",
-    "mid": 0.435,
-    "share": 1.0,
-    "earned": 0.0,
+    "mid": 0.485,
+    "share": 0.3382,
+    "earned": 0.0117,
     "inv": 0.0
    },
    {
     "q": "Another critical Cloudflare incident by January 31",
-    "mid": 0.55,
+    "mid": 0.525,
     "share": 1.0,
-    "earned": 0.0018,
+    "earned": 0.001,
     "inv": 0.0
    },
    {
     "q": "Will There be 210-229 HE Grenade Kills at PGL Majo",
     "mid": 0.506,
     "share": 1.0,
-    "earned": 0.0348,
+    "earned": 0.02,
     "inv": 0.0
    },
    {
     "q": "Will Miguel Tellado be the next Spanish Minister o",
-    "mid": 0.22,
+    "mid": 0.225,
     "share": 1.0,
-    "earned": 0.024,
+    "earned": 0.0138,
     "inv": 0.0
    },
    {
     "q": "Will \"Godzilla x Kong: Supernova\" Opening Weekend ",
-    "mid": 0.225,
+    "mid": 0.26,
     "share": 1.0,
-    "earned": 0.0264,
+    "earned": 0.0152,
     "inv": 0.0
    },
    {
     "q": "Will Cuca Gamarra be the next Spanish Minister of ",
     "mid": 0.38,
     "share": 1.0,
-    "earned": 0.0312,
+    "earned": 0.0179,
     "inv": 0.0
    },
    {
     "q": "Will the Republicans win the Kansas Senate race in",
     "mid": 0.555,
     "share": 1.0,
-    "earned": 0.03,
+    "earned": 0.0172,
     "inv": 0.0
    },
    {
     "q": "Will Winston Peters be the next New Zealand Minist",
     "mid": 0.495,
     "share": 1.0,
-    "earned": 0.0348,
+    "earned": 0.02,
     "inv": 0.0
    },
    {
     "q": "Will There be 15-19 Knife Kills at PGL Major Singa",
-    "mid": 0.725,
-    "share": 1.0,
-    "earned": 0.0312,
-    "inv": 0.0
-   },
-   {
-    "q": "Roman Gofman out as director of Mossad by June 30,",
-    "mid": 0.475,
-    "share": 0.0249,
-    "earned": 0.0012,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Cuca Gamarra be the next Spanish Minister of ",
-    "mid": 0.39,
-    "share": 0.0311,
-    "earned": 0.0013,
+    "mid": 0.56,
+    "share": 0.5282,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Cayetana \u00c1lvarez de Toledo be the next Spanis",
-    "mid": 0.276,
+    "mid": 0.287,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Caio Borralho fight Gregory Rodrigues next?",
-    "mid": 0.8,
+    "mid": 0.807,
     "share": 1.0,
-    "earned": 0.048,
+    "earned": 0.0276,
     "inv": 0.0
    },
    {
     "q": "Will Alma Ezcurra be the next Spanish Minister of ",
-    "mid": 0.175,
-    "share": 0.8408,
-    "earned": 0.0088,
+    "mid": 0.2,
+    "share": 0.0688,
+    "earned": 0.0008,
     "inv": 0.0
    },
    {
     "q": "Will Anglo American (AAL) Q4 2026 De Beers price i",
     "mid": 0.895,
     "share": 1.0,
-    "earned": 0.048,
+    "earned": 0.0276,
     "inv": 0.0
    },
    {
     "q": "Will Anglo American (AAL) Q4 2026 De Beers price i",
     "mid": 0.865,
     "share": 1.0,
-    "earned": 0.048,
+    "earned": 0.0276,
     "inv": 0.0
    },
    {
     "q": "Will Anglo American (AAL) Q4 2026 De Beers price i",
     "mid": 0.725,
     "share": 1.0,
-    "earned": 0.048,
+    "earned": 0.0276,
     "inv": 0.0
    },
    {
     "q": "Will Anglo American (AAL) Q4 2026 De Beers price i",
     "mid": 0.13,
     "share": 1.0,
-    "earned": 0.048,
+    "earned": 0.0276,
     "inv": 0.0
    },
    {
@@ -153161,42 +153178,32 @@
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
+   },
+   {
+    "q": "Will Anglo American (AAL) Q4 2026 De Beers price i",
+    "mid": 0.815,
+    "share": 1.0,
+    "earned": 0.0276,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Anglo American (AAL) Q4 2026 De Beers price p",
+    "mid": 0.78,
+    "share": 1.0,
+    "earned": 0.0276,
+    "inv": 0.0
    }
   ],
-  "reward_tick": 0.5851,
-  "reward_total": 74287.54,
+  "reward_tick": 0.4074,
+  "reward_total": 74291.99,
   "mm_value": -688.26,
-  "net": 73599.28,
-  "avg_share": 0.9447,
+  "net": 73603.73,
+  "avg_share": 0.9457,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-20T16:40:15.354631+00:00",
-   "swapped": 8,
-   "out": [
-    "Will Johanna Elise win Eesti Laul 2027?",
-    "0 ships transit Hormuz on any date by January 31, ",
-    "Will OLLIE win Eesti Laul 2027?",
-    "Moscow air traffic suspended by December 31?",
-    "Will Iran target Oman by December 31, 2026?",
-    "Will Anthropic close below its IPO price by Decemb",
-    "Will David Lisnard receive less than 7% of the vot",
-    "David Lisnard French presidential odds runner-up o"
-   ],
-   "in": [
-    "Will the Ornn H100 Index hit $2.25 (LOW) by Decemb",
-    "Will the 7-day average ship traffic through the Ba",
-    "Will the 7-day average ship traffic through the Ba",
-    "GTA VI story DLC announced by December 31, 2027?",
-    "Will Diable play for Bilibili Gaming in 2027?",
-    "Will IlloJuan be the second of these streamers to ",
-    "Will Kai Cenat be the second of these streamers to",
-    "Will RRaenee be the second of these streamers to f"
-   ]
-  },
   {
    "ts": "2026-11-20T17:40:15.506833+00:00",
    "swapped": 7,
@@ -161444,7 +161451,19 @@
     "Will Anglo American (AAL) Q4 2026 De Beers price i",
     "Will Anglo American (AAL) Q4 2026 De Beers price i"
    ]
+  },
+  {
+   "ts": "2026-12-11T16:52:21.549256+00:00",
+   "swapped": 2,
+   "out": [
+    "Roman Gofman out as director of Mossad by June 30,",
+    "Will Cuca Gamarra be the next Spanish Minister of "
+   ],
+   "in": [
+    "Will Anglo American (AAL) Q4 2026 De Beers price i",
+    "Will Anglo American (AAL) Q4 2026 De Beers price p"
+   ]
   }
  ],
- "reviewed_at": 1797004322.2795038
+ "reviewed_at": 1797007941.549256
 }

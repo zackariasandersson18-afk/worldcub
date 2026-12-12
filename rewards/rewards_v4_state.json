@@ -664,21 +664,6 @@
    "rate0": 26.0
   },
   {
-   "cond": "0x7ee638f74c63d14c57a57798a7346ef47ec64daea30aaa0241bec30c0f025f20",
-   "question": "NVIDIA (NVDA) Q4 adjusted gross margin from 71.25% to under 71.75%?",
-   "yes": "81767175967724543579064544353775677342029458677912076730238253866141760942345",
-   "no": "61647063737165669685974142446836050433737967129160554650069697300988728715974",
-   "rate": 57.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 47.71764705882353,
-   "end": "2027-02-25T23:00:00Z",
-   "share0": 0.8521008403361344,
-   "rate0": 56.0
-  },
-  {
    "cond": "0x02ef101becdf636ef533351c40d699332f008000000000000000000000000400",
    "question": "Will Alicia Garc\u00eda be the next Spanish Minister of Labour?",
    "yes": "1327013326454272789814942885969308939640129800369397437034428468135005783040",
@@ -769,21 +754,6 @@
    "rate0": 21.0
   },
   {
-   "cond": "0x02da7a29f23d9698cae982f0e2ca60f7fb008000000000000000000000000000",
-   "question": "Will Partido Popular (PP) win the La Rioja regional election?",
-   "yes": "1290641501211252890645587542683020998779170645211472080725866360762896744448",
-   "no": "1290641501211252890645587542683020998779170645211472080725866360762896744449",
-   "rate": 64.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 65.0,
-   "end": "2027-05-24T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 65.0
-  },
-  {
    "cond": "0x020b91cc93206024af56aab6670fa3e14a008000000000000000000000000000",
    "question": "Will Emir Zild\u017eovi\u0107 be the next Serbian Minister of Finance?",
    "yes": "925067283422725142915436723567376081556050713885015210548700459285698576384",
@@ -797,6 +767,36 @@
    "end": "2027-04-01T03:59:00Z",
    "share0": 1.0,
    "rate0": 57.0
+  },
+  {
+   "cond": "0x0203cab2c498f654b9ba8dd0e90b57c187008000000000000000000000000100",
+   "question": "Will Francisco Conde be the next Spanish Minister of Economy?",
+   "yes": "911325210697560555239246512089744666345045919044569960778795407748167106816",
+   "no": "911325210697560555239246512089744666345045919044569960778795407748167106817",
+   "rate": 45.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 45.0,
+   "end": "2027-04-01T03:59:00Z",
+   "share0": 1.0,
+   "rate0": 45.0
+  },
+  {
+   "cond": "0x02051d10115f4c942b471792903e5b8c4d008000000000000000000000000300",
+   "question": "Will the Reserve Bank of New Zealand increase the official cash rate by 25 bps at the May meeting?",
+   "yes": "913660516323141048120074668934506387447570483754894847996657354532305502976",
+   "no": "913660516323141048120074668934506387447570483754894847996657354532305502977",
+   "rate": 39.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.1,
+   "est_reward_day": 39.0,
+   "end": "2027-05-05T23:59:00Z",
+   "share0": 1.0,
+   "rate0": 39.0
   }
  ],
  "positions": {
@@ -4523,7 +4523,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.444,
+   "mid": 0.432,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -25935,7 +25935,7 @@
    "cash": 0.0,
    "mid": 0.43000000000000005,
    "share": 1.0,
-   "reward": 55.978455119324586,
+   "reward": 56.003113458134315,
    "fills": 0,
    "q": "Will Russia capture all of Bilohirya by January 31, 2027?"
   },
@@ -26025,7 +26025,7 @@
    "cash": 0.0,
    "mid": 0.25,
    "share": 1.0,
-   "reward": 115.28658195416853,
+   "reward": 115.399686890925,
    "fills": 0,
    "q": "Will There be 20-24 Knife Kills at PGL Major Singapore 2026?"
   },
@@ -26050,9 +26050,9 @@
   "0xaecdb06a7b14922aad322f453704725a4da4a2d97050f5c0831cf723f9a3945f": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.265,
+   "mid": 0.26,
    "share": 1.0,
-   "reward": 41.13651811072092,
+   "reward": 41.1576538297007,
    "fills": 0,
    "q": "Will Trump meet with Sam Altman by December 31, 2026?"
   },
@@ -26160,7 +26160,7 @@
    "cash": 0.0,
    "mid": 0.51,
    "share": 1.0,
-   "reward": 49.19125453772777,
+   "reward": 49.2159128765375,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by January 31, 2027?"
   },
@@ -26169,16 +26169,16 @@
    "cash": 0.0,
    "mid": 0.37,
    "share": 1.0,
-   "reward": 50.57425618962263,
+   "reward": 50.59891452843236,
    "fills": 0,
    "q": "Will Russia capture all of Stepove by December 31, 2026?"
   },
   "0x281b46e94032429941e1ab9479f11fe483e3d171818fc8bd6c4c59563e663bc3": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.5549999999999999,
+   "mid": 0.56,
    "share": 1.0,
-   "reward": 49.340298068901305,
+   "reward": 49.364956407711034,
    "fills": 0,
    "q": "Will Russia capture all of Lobkove by March 31, 2027?"
   },
@@ -26212,9 +26212,9 @@
   "0xa7eca903e0ef4fdf663244851e63c46925b73a6fca58bf34e154ba362462565f": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.2305,
+   "mid": 0.187,
    "share": 1.0,
-   "reward": 228.3595884472234,
+   "reward": 228.4500321196508,
    "fills": 0,
    "q": "Will There be 0-169 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -27330,7 +27330,7 @@
    "cash": 0.0,
    "mid": 0.53,
    "share": 1.0,
-   "reward": 118.11520101368441,
+   "reward": 118.42519155872104,
    "fills": 0,
    "q": "Will no one be elected KMT Chairperson by June 30, 2028?"
   },
@@ -27733,9 +27733,9 @@
   "0x02da7a29f23d9698cae982f0e2ca60f7fb008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.655,
-   "share": 1.0,
-   "reward": 134.78502745521195,
+   "mid": 0.7150000000000001,
+   "share": null,
+   "reward": 135.04108754465733,
    "fills": 0,
    "q": "Will Partido Popular (PP) win the La Rioja regional election?"
   },
@@ -27958,9 +27958,9 @@
   "0x020b91cc93206024af56aab6670fa3e14a008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.44500000000000006,
+   "mid": 0.44000000000000006,
    "share": 1.0,
-   "reward": 139.15507938562783,
+   "reward": 139.55665804624346,
    "fills": 0,
    "q": "Will Emir Zild\u017eovi\u0107 be the next Serbian Minister of Finance?"
   },
@@ -28534,9 +28534,9 @@
   "0x01fca37db8b80db527f4f91af4f2ca9ddb000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.435,
+   "mid": 0.43,
    "share": 1.0,
-   "reward": 56.56054716663521,
+   "reward": 56.586022499173495,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
@@ -28608,14 +28608,14 @@
    "cash": 0.0,
    "mid": 0.47000000000000003,
    "share": 1.0,
-   "reward": 53.45516430864114,
+   "reward": 53.48686788711079,
    "fills": 0,
    "q": "Will a Google AI model reach 1570 Overall Arena Score by March 31, 2027?"
   },
   "0x01443241f12d2d842293864c001b04cf37000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.55,
+   "mid": 0.545,
    "share": 1.0,
    "reward": 47.88981854386781,
    "fills": 0,
@@ -28624,9 +28624,9 @@
   "0x011a3fa342540117a476d35c55af5ed6c3000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.46699999999999997,
+   "mid": 0.46799999999999997,
    "share": 1.0,
-   "reward": 54.9430721426068,
+   "reward": 54.974775721076455,
    "fills": 0,
    "q": "Will an Anthropic AI model reach 1550 Overall Arena Score by March 31, 2027?"
   },
@@ -28768,9 +28768,9 @@
   "0x023ff3dd04b1b53390771073ab6b31cfda008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.28400000000000003,
+   "mid": 0.269,
    "share": 1.0,
-   "reward": 69.599740403612,
+   "reward": 69.76882615545017,
    "fills": 0,
    "q": "Will Lu Shiow-yen be the next KMT Chairperson?"
   },
@@ -29317,9 +29317,9 @@
   "0x4e9a16fab2586067ed75c2c94273d6cc07ceb8bf85c25b84f80c891fff2c6805": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4535,
+   "mid": 0.1895,
    "share": 1.0,
-   "reward": 73.31405765087536,
+   "reward": 73.39315940242419,
    "fills": 0,
    "q": "Will There be 210-229 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -29335,9 +29335,9 @@
   "0x800740809aa26981a5dd97cb89f34e6d19cdfe0c1f69dcdff8be217edea3400d": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.7735,
+   "mid": 0.7805,
    "share": 1.0,
-   "reward": 103.01171529238776,
+   "reward": 103.11739388728661,
    "fills": 0,
    "q": "Will There be 230-249 HE Grenade Kills at PGL Major Singapore 2026?"
   },
@@ -29571,7 +29571,7 @@
    "cash": 0.0,
    "mid": 0.52,
    "share": 1.0,
-   "reward": 16.82024447571388,
+   "reward": 16.83081233520377,
    "fills": 0,
    "q": "Another critical Cloudflare incident by January 31, 2027?"
   },
@@ -29614,9 +29614,9 @@
   "0x028fd6599b798af7a35ed58af795c1cc4f008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.33499999999999996,
-   "share": 1.0,
-   "reward": 70.89134219386219,
+   "mid": 0.345,
+   "share": 0.03847029364898706,
+   "reward": 71.09096001005796,
    "fills": 0,
    "q": "Will Connor Storrie be named People's Sexiest Man Alive in 2027?"
   },
@@ -29632,9 +29632,9 @@
   "0x02f87f4711023671b0d8bc3ab8324deb25000900000000000000000000000500": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.32,
+   "mid": 0.3,
    "share": 1.0,
-   "reward": 10.743540114150933,
+   "reward": 10.757630593470779,
    "fills": 0,
    "q": "Will the total domestic gross for \"Dune: Part Three\" be between $325M and $350M "
   },
@@ -29688,7 +29688,7 @@
    "cash": 0.0,
    "mid": 0.28250000000000003,
    "share": 1.0,
-   "reward": 66.87822115324548,
+   "reward": 67.11071406202295,
    "fills": 0,
    "q": "Will Rafael Fiziev fight Dan Hooker next?"
   },
@@ -29713,9 +29713,9 @@
   "0x01f3d3fffb0479d4571559d1c7d3d8ef34000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.425,
+   "mid": 0.49,
    "share": 1.0,
-   "reward": 2.6781452647375823,
+   "reward": 2.6844950368172578,
    "fills": 0,
    "q": "Will Oracle (ORCL) Q2 remaining performance obligations be above $687.5B?"
   },
@@ -30244,16 +30244,16 @@
   "0x02ef101becdf636ef533351c40d699332f008000000000000000000000000400": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.195,
+   "mid": 0.19,
    "share": 1.0,
-   "reward": 18.18989771122378,
+   "reward": 18.30262154578255,
    "fills": 0,
    "q": "Will Alicia Garc\u00eda be the next Spanish Minister of Labour?"
   },
   "0x02f11517245b88ebfbbe861bd62bee7050008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.245,
+   "mid": 0.165,
    "share": 1.0,
    "reward": 15.844755573755418,
    "fills": 0,
@@ -30597,7 +30597,7 @@
    "cash": 0.0,
    "mid": 0.54,
    "share": 1.0,
-   "reward": 27.676198753436157,
+   "reward": 27.859374984594155,
    "fills": 0,
    "q": "Will the Republicans win the Kansas Senate race in 2028?"
   },
@@ -30622,9 +30622,9 @@
   "0x02eb55f925b8f738a8fbc3c62ece239708008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.47,
+   "mid": 0.46499999999999997,
    "share": 1.0,
-   "reward": 32.28023829934218,
+   "reward": 32.53386692709941,
    "fills": 0,
    "q": "Will Winston Peters be the next New Zealand Minister of Foreign Affairs?"
   },
@@ -30757,9 +30757,9 @@
   "0x02eb55f925b8f738a8fbc3c62ece239708008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.375,
+   "mid": 0.365,
    "share": 1.0,
-   "reward": 13.76486172842759,
+   "reward": 13.962128438905435,
    "fills": 0,
    "q": "Will Todd McClay be the next New Zealand Minister of Foreign Affairs?"
   },
@@ -30811,8 +30811,8 @@
   "0x0203cab2c498f654b9ba8dd0e90b57c187008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.275,
-   "share": null,
+   "mid": 0.38999999999999996,
+   "share": 1.0,
    "reward": 12.066194656014694,
    "fills": 0,
    "q": "Will Francisco Conde be the next Spanish Minister of Economy?"
@@ -30822,7 +30822,7 @@
    "cash": 0.0,
    "mid": 0.54,
    "share": 0.9548022598870065,
-   "reward": 0.42632693356389295,
+   "reward": 0.43305374431263316,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $85?"
   },
@@ -30838,18 +30838,18 @@
   "0x016ed2d918ea7097d7252557272eef3319000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.36,
-   "share": 1.0,
-   "reward": 9.161348466625244,
+   "mid": 0.35,
+   "share": 0.9844660194174757,
+   "reward": 9.33086170684842,
    "fills": 0,
    "q": "OpenAI reports another AI sandbox escape by January 31, 2027?"
   },
   "0x029d25ad33a6e0f416015fc8826a60dfd9008000000000000000000000000400": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.17500000000000002,
+   "mid": 0.17,
    "share": 1.0,
-   "reward": 8.02843859746776,
+   "reward": 8.127071952706686,
    "fills": 0,
    "q": "Will Pete Hegseth be the next to leave the Trump Cabinet before 2029?"
   },
@@ -30857,8 +30857,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.47,
-   "share": 0.006448008221706481,
-   "reward": 1.585454814817641,
+   "share": null,
+   "reward": 1.5873140833977675,
    "fills": 0,
    "q": "NVIDIA (NVDA) Q4 adjusted gross margin from 71.25% to under 71.75%?"
   },
@@ -30883,9 +30883,9 @@
   "0x027c5f2c558e023193bfd758f5900098f3008000000000000000000000000c00": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.10700000000000001,
+   "mid": 0.1015,
    "share": 1.0,
-   "reward": 5.5145048685592615,
+   "reward": 5.613138223798184,
    "fills": 0,
    "q": "Will Scott Bessent be the Financial Times Person of the Year for 2026?"
   },
@@ -30901,20 +30901,29 @@
   "0x0282fa5cf71b93686119cf68e4801cdbc3008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.2725,
+   "mid": 0.2735,
    "share": 1.0,
-   "reward": 4.912844983866371,
+   "reward": 5.074885496044604,
    "fills": 0,
    "q": "Will Fulgencio Coll be the next Spanish Minister of Defence?"
   },
   "0x0282fa5cf71b93686119cf68e4801cdbc3008000000000000000000000000500": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.188,
+   "mid": 0.18,
    "share": 1.0,
-   "reward": 3.2585622530678866,
+   "reward": 3.3571956083068106,
    "fills": 0,
    "q": "Will Jorge Buxad\u00e9 be the next Spanish Minister of Defence?"
+  },
+  "0x02051d10115f4c942b471792903e5b8c4d008000000000000000000000000300": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.25,
+   "share": 1.0,
+   "reward": 0.0,
+   "fills": 0,
+   "q": "Will the Reserve Bank of New Zealand increase the official cash rate by 25 bps a"
   }
  },
  "history": [
@@ -148582,17 +148591,30 @@
    "w": 2995126
   },
   {
-   "ts": "2026-12-12T11:51:09.466041+00:00",
-   "dt_h": 0.046,
-   "reward_tick": 1.0353,
-   "reward_total": 74707.07,
+   "ts": "2026-12-12T11:59:18.330069+00:00",
+   "dt_h": 0.184,
+   "reward_tick": 3.9643,
+   "reward_total": 74710.0,
    "mm_value": -688.26,
-   "net": 74018.81,
-   "avg_share": 0.9727,
+   "net": 74021.74,
+   "avg_share": 0.9509,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2995127
+  },
+  {
+   "ts": "2026-12-12T12:01:18.174747+00:00",
+   "dt_h": 0.034,
+   "reward_tick": 0.6507,
+   "reward_total": 74710.65,
+   "mm_value": -688.26,
+   "net": 74022.39,
+   "avg_share": 0.9731,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2995128
   }
  ],
  "fills": [
@@ -154528,8 +154550,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 74707.07058405029,
- "last_ts": 1797076269.4660408,
+ "reward_total": 74710.6502337538,
+ "last_ts": 1797076878.1747475,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -154540,12 +154562,12 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-12T11:51:09.466041+00:00",
-  "dt_h": 0.046,
+  "ts": "2026-12-12T12:01:18.174747+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
-    "mid": 0.444,
+    "mid": 0.432,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -154628,70 +154650,70 @@
     "q": "Will Russia capture all of Bilohirya by January 31",
     "mid": 0.43,
     "share": 1.0,
-    "earned": 0.0068,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Sam Altman by December 31, 20",
-    "mid": 0.265,
+    "mid": 0.26,
     "share": 1.0,
-    "earned": 0.0058,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by January 31, ",
     "mid": 0.51,
     "share": 1.0,
-    "earned": 0.0068,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Stepove by December 31,",
     "mid": 0.37,
     "share": 1.0,
-    "earned": 0.0068,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Lobkove by March 31, 20",
-    "mid": 0.555,
+    "mid": 0.56,
     "share": 1.0,
-    "earned": 0.0068,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will There be 0-169 HE Grenade Kills at PGL Major ",
-    "mid": 0.231,
+    "mid": 0.187,
     "share": 1.0,
-    "earned": 0.0309,
+    "earned": 0.0111,
     "inv": 0.0
    },
    {
     "q": "Will any AI model reach 90% on HLE-Diamond by Marc",
-    "mid": 0.435,
+    "mid": 0.43,
     "share": 1.0,
-    "earned": 0.0087,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
     "q": "Will a Google AI model reach 1570 Overall Arena Sc",
     "mid": 0.47,
     "share": 1.0,
-    "earned": 0.0087,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
     "q": "Will a Google AI model reach 1625 Overall Arena Sc",
-    "mid": 0.55,
+    "mid": 0.545,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will an Anthropic AI model reach 1550 Overall Aren",
-    "mid": 0.467,
+    "mid": 0.468,
     "share": 1.0,
-    "earned": 0.0087,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
@@ -154703,49 +154725,49 @@
    },
    {
     "q": "Will There be 230-249 HE Grenade Kills at PGL Majo",
-    "mid": 0.773,
+    "mid": 0.78,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0104,
     "inv": 0.0
    },
    {
     "q": "Will There be 20-24 Knife Kills at PGL Major Singa",
     "mid": 0.25,
     "share": 1.0,
-    "earned": 0.0387,
+    "earned": 0.0138,
     "inv": 0.0
    },
    {
     "q": "Will Oracle (ORCL) Q2 remaining performance obliga",
-    "mid": 0.425,
+    "mid": 0.49,
     "share": 1.0,
-    "earned": 0.0019,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will Rafael Fiziev fight Dan Hooker next?",
     "mid": 0.283,
     "share": 1.0,
-    "earned": 0.0638,
+    "earned": 0.0228,
     "inv": 0.0
    },
    {
     "q": "Another critical Cloudflare incident by January 31",
     "mid": 0.52,
     "share": 1.0,
-    "earned": 0.0029,
+    "earned": 0.001,
     "inv": 0.0
    },
    {
     "q": "Will There be 210-229 HE Grenade Kills at PGL Majo",
-    "mid": 0.454,
+    "mid": 0.19,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0131,
     "inv": 0.0
    },
    {
     "q": "Will Miguel Tellado be the next Spanish Minister o",
-    "mid": 0.245,
+    "mid": 0.165,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -154754,154 +154776,132 @@
     "q": "Will the Republicans win the Kansas Senate race in",
     "mid": 0.54,
     "share": 1.0,
-    "earned": 0.0503,
+    "earned": 0.018,
     "inv": 0.0
    },
    {
     "q": "Will Winston Peters be the next New Zealand Minist",
-    "mid": 0.47,
+    "mid": 0.465,
     "share": 1.0,
-    "earned": 0.0696,
+    "earned": 0.0249,
     "inv": 0.0
    },
    {
     "q": "Will Todd McClay be the next New Zealand Minister ",
-    "mid": 0.375,
+    "mid": 0.365,
     "share": 1.0,
-    "earned": 0.0542,
+    "earned": 0.0194,
     "inv": 0.0
    },
    {
     "q": "Will Connor Storrie be named People's Sexiest Man ",
-    "mid": 0.335,
-    "share": 1.0,
-    "earned": 0.0774,
+    "mid": 0.345,
+    "share": 0.0385,
+    "earned": 0.0011,
     "inv": 0.0
    },
    {
     "q": "Will no one be elected KMT Chairperson by June 30,",
     "mid": 0.53,
     "share": 1.0,
-    "earned": 0.0851,
+    "earned": 0.0304,
     "inv": 0.0
    },
    {
     "q": "Will Anglo American (AAL) Q4 2026 De Beers price p",
     "mid": 0.54,
     "share": 0.9548,
-    "earned": 0.0018,
-    "inv": 0.0
-   },
-   {
-    "q": "OpenAI reports another AI sandbox escape by Januar",
-    "mid": 0.36,
-    "share": 1.0,
-    "earned": 0.058,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Pete Hegseth be the next to leave the Trump C",
-    "mid": 0.175,
-    "share": 1.0,
-    "earned": 0.0271,
-    "inv": 0.0
-   },
-   {
-    "q": "NVIDIA (NVDA) Q4 adjusted gross margin from 71.25%",
-    "mid": 0.47,
-    "share": 0.0064,
     "earned": 0.0007,
     "inv": 0.0
    },
    {
-    "q": "Will Alicia Garc\u00eda be the next Spanish Minister of",
-    "mid": 0.195,
+    "q": "OpenAI reports another AI sandbox escape by Januar",
+    "mid": 0.35,
+    "share": 0.9845,
+    "earned": 0.0204,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Pete Hegseth be the next to leave the Trump C",
+    "mid": 0.17,
     "share": 1.0,
-    "earned": 0.0309,
+    "earned": 0.0097,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Alicia Garc\u00eda be the next Spanish Minister of",
+    "mid": 0.19,
+    "share": 1.0,
+    "earned": 0.0111,
     "inv": 0.0
    },
    {
     "q": "Will the total domestic gross for \"Dune: Part Thre",
-    "mid": 0.32,
+    "mid": 0.3,
     "share": 1.0,
-    "earned": 0.0039,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Scott Bessent be the Financial Times Person o",
-    "mid": 0.107,
+    "mid": 0.102,
     "share": 1.0,
-    "earned": 0.0271,
+    "earned": 0.0097,
     "inv": 0.0
    },
    {
     "q": "Will Fulgencio Coll be the next Spanish Minister o",
-    "mid": 0.273,
+    "mid": 0.274,
     "share": 1.0,
-    "earned": 0.0445,
+    "earned": 0.0159,
     "inv": 0.0
    },
    {
     "q": "Will Jorge Buxad\u00e9 be the next Spanish Minister of ",
-    "mid": 0.188,
+    "mid": 0.18,
     "share": 1.0,
-    "earned": 0.0271,
+    "earned": 0.0097,
     "inv": 0.0
    },
    {
     "q": "Will Lu Shiow-yen be the next KMT Chairperson?",
-    "mid": 0.284,
+    "mid": 0.269,
     "share": 1.0,
-    "earned": 0.0464,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Partido Popular (PP) win the La Rioja regiona",
-    "mid": 0.655,
-    "share": 1.0,
-    "earned": 0.1238,
+    "earned": 0.0166,
     "inv": 0.0
    },
    {
     "q": "Will Emir Zild\u017eovi\u0107 be the next Serbian Minister o",
-    "mid": 0.445,
+    "mid": 0.44,
     "share": 1.0,
-    "earned": 0.1102,
+    "earned": 0.0394,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Francisco Conde be the next Spanish Minister ",
+    "mid": 0.39,
+    "share": 1.0,
+    "earned": 0.0,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the Reserve Bank of New Zealand increase the ",
+    "mid": 0.25,
+    "share": 1.0,
+    "earned": 0.0,
     "inv": 0.0
    }
   ],
-  "reward_tick": 1.0353,
-  "reward_total": 74707.07,
+  "reward_tick": 0.3223,
+  "reward_total": 74710.65,
   "mm_value": -688.26,
-  "net": 74018.81,
-  "avg_share": 0.9727,
+  "net": 74022.39,
+  "avg_share": 0.9731,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-21T11:48:20.010061+00:00",
-   "swapped": 7,
-   "out": [
-    "Will the 7-day average ship traffic through the Pa",
-    "Will the 5-year Treasury yield hit 5.00% before 20",
-    "Will Mexico GDP growth in Q4 2026 be between 1.5% ",
-    "Will the 7-day average ship traffic through the Pa",
-    "Will \"Avengers: Doomsday\" score at least 90 on the",
-    "Will Micron Q1 adjusted gross margin be between 82",
-    "Will the next Qwen Max model (3.9+) debut at a sco"
-   ],
-   "in": [
-    "Will the median home value in NYC be less than $44",
-    "Will any AI model reach 1580 Coding Arena Score by",
-    "Will the Ornn H100 Index hit $1.50 (LOW) by Decemb",
-    "Will the 7-day average ship traffic through the Ma",
-    "Will OpenAI\u2019s valuation be between $1.30T and $1.4",
-    "Will Anthropic\u2019s market capitalization be between ",
-    "Will Iran target Iraq by December 31, 2026?"
-   ]
-  },
   {
    "ts": "2026-11-21T12:48:20.488269+00:00",
    "swapped": 9,
@@ -163055,7 +163055,19 @@
     "Will Partido Popular (PP) win the La Rioja regiona",
     "Will Emir Zild\u017eovi\u0107 be the next Serbian Minister o"
    ]
+  },
+  {
+   "ts": "2026-12-12T12:01:18.174747+00:00",
+   "swapped": 2,
+   "out": [
+    "NVIDIA (NVDA) Q4 adjusted gross margin from 71.25%",
+    "Will Partido Popular (PP) win the La Rioja regiona"
+   ],
+   "in": [
+    "Will Francisco Conde be the next Spanish Minister ",
+    "Will the Reserve Bank of New Zealand increase the "
+   ]
   }
  ],
- "reviewed_at": 1797073265.4838133
+ "reviewed_at": 1797076878.1747475
 }

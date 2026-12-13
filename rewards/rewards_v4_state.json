@@ -739,36 +739,6 @@
    "rate0": 35.0
   },
   {
-   "cond": "0xa8f432c2245de9cfd02ae60e86ed1b857ddb99d53331f27b0b2d4da33be05293",
-   "question": "Will Gregor Kobel (Dortmund) record the most clean sheets in the 2026-27 Bundesliga season?",
-   "yes": "21602676841513089380598109883754944344489910537305422087918483135686469939005",
-   "no": "99534161819232784232923822686870345163509635081087470800138935149219634530062",
-   "rate": 38.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 37.0,
-   "end": "2027-06-15T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 37.0
-  },
-  {
-   "cond": "0x0254bb6b4274e4fec9a1292baaf55b9aa1008000000000000000000000000400",
-   "question": "Will Partido Socialista Obrero Espa\u00f1ol (PSOE) win the Melilla assembly election?",
-   "yes": "1054334368887759144467316573990878564309984992778964328861128446998996845568",
-   "no": "1054334368887759144467316573990878564309984992778964328861128446998996845569",
-   "rate": 0.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.7,
-   "est_reward_day": 33.0,
-   "end": "2027-05-24T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 33.0
-  },
-  {
    "cond": "0x0282fa5cf71b93686119cf68e4801cdbc3008000000000000000000000000500",
    "question": "Will Jorge Buxad\u00e9 be the next Spanish Minister of Defence?",
    "yes": "1136043758512993831385731805665419022721890754633347868493258856546852406528",
@@ -797,6 +767,36 @@
    "end": "2027-02-01T04:59:00Z",
    "share0": 1.0,
    "rate0": 28.0
+  },
+  {
+   "cond": "0x02d092518c9a179c8b445e693abe35ad43008000000000000000000000000300",
+   "question": "Will \"Slay the Spire 2\" win Best Handheld Game at the 2026 Steam Awards?",
+   "yes": "1273139740169858880087342802651895419889708289882305932366749535606962914048",
+   "no": "1273139740169858880087342802651895419889708289882305932366749535606962914049",
+   "rate": 48.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 48.0,
+   "end": "2027-02-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 48.0
+  },
+  {
+   "cond": "0x02d092518c9a179c8b445e693abe35ad43008000000000000000000000000400",
+   "question": "Will \"Queen's Domain\" win Best Handheld Game at the 2026 Steam Awards?",
+   "yes": "1273139740169858880087342802651895419889708289882305932366749535606962914304",
+   "no": "1273139740169858880087342802651895419889708289882305932366749535606962914305",
+   "rate": 37.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.7,
+   "est_reward_day": 37.0,
+   "end": "2027-02-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 37.0
   }
  ],
  "positions": {
@@ -4129,7 +4129,7 @@
   "0xfafaa706aa77ca7becd5741282e7455659580cbfe62a3881d5020b4b453d5753": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.42500000000000004,
+   "mid": 0.43000000000000005,
    "share": 1.0,
    "reward": 9.29485488192705,
    "fills": 0,
@@ -6131,8 +6131,8 @@
    "inv": 0.0,
    "cash": -0.9299999999999997,
    "mid": 0.7050000000000001,
-   "share": 0.02024121531255445,
-   "reward": 8.442371645718069,
+   "share": null,
+   "reward": 8.442897821321079,
    "fills": 1,
    "q": "Will Gregor Kobel (Dortmund) record the most clean sheets in the 2026-27 Bundesl",
    "closed_at": 0.377
@@ -16519,9 +16519,9 @@
   "0xf7f6a6f4ab3cc50605afee95577cb4fe3a0eabcb4e488e2a9774b7607d42b24d": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.6910000000000001,
+   "mid": 0.6875,
    "share": 1.0,
-   "reward": 5.529459911651627,
+   "reward": 5.818399063186506,
    "fills": 0,
    "q": "Will Raphinha (Barcelona) be the top goalscorer of the 2026-27 La Liga season?"
   },
@@ -25935,7 +25935,7 @@
    "cash": 0.0,
    "mid": 0.43500000000000005,
    "share": 1.0,
-   "reward": 59.180459737548475,
+   "reward": 59.20512527487463,
    "fills": 0,
    "q": "Will Russia capture all of Bilohirya by January 31, 2027?"
   },
@@ -26050,9 +26050,9 @@
   "0xaecdb06a7b14922aad322f453704725a4da4a2d97050f5c0831cf723f9a3945f": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.22499999999999998,
+   "mid": 0.22,
    "share": 1.0,
-   "reward": 43.924466249029045,
+   "reward": 43.945608138165746,
    "fills": 0,
    "q": "Will Trump meet with Sam Altman by December 31, 2026?"
   },
@@ -26178,7 +26178,7 @@
    "cash": 0.0,
    "mid": 0.5449999999999999,
    "share": 1.0,
-   "reward": 52.37427587195665,
+   "reward": 52.398941409282806,
    "fills": 0,
    "q": "Will Russia capture all of Lobkove by March 31, 2027?"
   },
@@ -27798,7 +27798,7 @@
    "cash": 0.0,
    "mid": 0.51,
    "share": 1.0,
-   "reward": 126.34094995836263,
+   "reward": 126.55236884972963,
    "fills": 0,
    "q": "Cloudflare warning finding revealed as Anthropic's by March 31?"
   },
@@ -28536,16 +28536,16 @@
    "cash": 0.0,
    "mid": 0.36,
    "share": 1.0,
-   "reward": 60.526737820041305,
+   "reward": 60.558450653746355,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
   "0x61fac88fb82545a1d03c299a2ee40590dad8972a317d2c9c1b1de145a0a720d2": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.7825,
+   "mid": 0.7895,
    "share": 1.0,
-   "reward": 89.49161183579636,
+   "reward": 89.80169287646795,
    "fills": 0,
    "q": "Will stavn have the most AWP kills at PGL Major Singapore 2026?"
   },
@@ -28624,9 +28624,9 @@
   "0x011a3fa342540117a476d35c55af5ed6c3000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4805,
+   "mid": 0.4795,
    "share": 1.0,
-   "reward": 58.94539266116255,
+   "reward": 58.9771054948676,
    "fills": 0,
    "q": "Will an Anthropic AI model reach 1550 Overall Arena Score by March 31, 2027?"
   },
@@ -28770,7 +28770,7 @@
    "cash": 0.0,
    "mid": 0.20750000000000002,
    "share": 1.0,
-   "reward": 83.72365344563556,
+   "reward": 83.73070074201445,
    "fills": 0,
    "q": "Will Lu Shiow-yen be the next KMT Chairperson?"
   },
@@ -29571,7 +29571,7 @@
    "cash": 0.0,
    "mid": 0.525,
    "share": 1.0,
-   "reward": 18.215263275474122,
+   "reward": 18.225834220042472,
    "fills": 0,
    "q": "Another critical Cloudflare incident by January 31, 2027?"
   },
@@ -29616,7 +29616,7 @@
    "cash": 0.0,
    "mid": 0.305,
    "share": 1.0,
-   "reward": 87.22897029112127,
+   "reward": 87.53905133179286,
    "fills": 0,
    "q": "Will Connor Storrie be named People's Sexiest Man Alive in 2027?"
   },
@@ -29686,9 +29686,9 @@
   "0x54fa169d775ecd5953f7eea3865e9530f500318a59d058df420f21cbee9b0e56": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.143,
+   "mid": 0.142,
    "share": 1.0,
-   "reward": 92.82413267504381,
+   "reward": 92.99326778813742,
    "fills": 0,
    "q": "Will Rafael Fiziev fight Dan Hooker next?"
   },
@@ -29713,9 +29713,9 @@
   "0x01f3d3fffb0479d4571559d1c7d3d8ef34000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.445,
+   "mid": 0.465,
    "share": 1.0,
-   "reward": 3.3076774909512876,
+   "reward": 3.3147247873301873,
    "fills": 0,
    "q": "Will Oracle (ORCL) Q2 remaining performance obligations be above $687.5B?"
   },
@@ -30327,7 +30327,7 @@
    "cash": 0.0,
    "mid": 0.275,
    "share": 1.0,
-   "reward": 43.801067819837506,
+   "reward": 44.15343263878249,
    "fills": 0,
    "q": "Cho Jung-tai announced resignation or removal by March 31, 2027?"
   },
@@ -30622,9 +30622,9 @@
   "0x02eb55f925b8f738a8fbc3c62ece239708008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.5700000000000001,
+   "mid": 0.5549999999999999,
    "share": 1.0,
-   "reward": 60.06553134590448,
+   "reward": 60.35447049743935,
    "fills": 0,
    "q": "Will Winston Peters be the next New Zealand Minister of Foreign Affairs?"
   },
@@ -30757,9 +30757,9 @@
   "0x02eb55f925b8f738a8fbc3c62ece239708008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.25,
+   "mid": 0.24000000000000002,
    "share": 1.0,
-   "reward": 29.467031110923827,
+   "reward": 29.62911892763852,
    "fills": 0,
    "q": "Will Todd McClay be the next New Zealand Minister of Foreign Affairs?"
   },
@@ -30822,7 +30822,7 @@
    "cash": 0.0,
    "mid": 0.325,
    "share": 1.0,
-   "reward": 1.231912104032552,
+   "reward": 1.2389594004114513,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $85?"
   },
@@ -30838,9 +30838,9 @@
   "0x016ed2d918ea7097d7252557272eef3319000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.265,
+   "mid": 0.27,
    "share": 1.0,
-   "reward": 23.673470366341796,
+   "reward": 23.884889257708785,
    "fills": 0,
    "q": "OpenAI reports another AI sandbox escape by January 31, 2027?"
   },
@@ -30910,9 +30910,9 @@
   "0x0282fa5cf71b93686119cf68e4801cdbc3008000000000000000000000000500": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.23900000000000002,
+   "mid": 0.23600000000000002,
    "share": 1.0,
-   "reward": 11.62489300632365,
+   "reward": 11.794028119417238,
    "fills": 0,
    "q": "Will Jorge Buxad\u00e9 be the next Spanish Minister of Defence?"
   },
@@ -31009,9 +31009,9 @@
   "0x02ae39c06bdf204b228a1760461cc73e00008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.29,
+   "mid": 0.28500000000000003,
    "share": 1.0,
-   "reward": 15.53805135444814,
+   "reward": 15.749470245815125,
    "fills": 0,
    "q": "Will no Constitutional Court ruling on Jo Hee-de\u2019s removal occur by June 30?"
   },
@@ -31027,9 +31027,9 @@
   "0x02ae39c06bdf204b228a1760461cc73e00008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.635,
+   "mid": 0.61,
    "share": 1.0,
-   "reward": 6.237023133228264,
+   "reward": 6.47837009577954,
    "fills": 0,
    "q": "Will fewer than 4 justices vote to remove Jo Hee-de?"
   },
@@ -31081,36 +31081,36 @@
   "0x010e5cdf0db044dce3f58df8610cb1af9e000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.395,
+   "mid": 0.41500000000000004,
    "share": 1.0,
-   "reward": 8.91345771771891,
+   "reward": 9.040539275330532,
    "fills": 0,
    "q": "Will Perplexity be acquired or acquihired before 2028?"
   },
   "0x0123e20026d476934a283ab29134adda04000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.385,
+   "mid": 0.34,
    "share": 1.0,
-   "reward": 8.757874694356218,
+   "reward": 8.884899411488467,
    "fills": 0,
    "q": "BIP-360 merged into Bitcoin Core by December 31, 2027?"
   },
   "0x014ca9be54b0e91a9057ef95ef2dc05918000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.355,
+   "mid": 0.38,
    "share": 1.0,
-   "reward": 9.20819770257783,
+   "reward": 9.335269087056327,
    "fills": 0,
    "q": "Will Curve25519 be broken by December 31, 2028?"
   },
   "0x028dd6bfc01d76fe9759b76c4b99d1a903008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.515,
+   "mid": 0.505,
    "share": 1.0,
-   "reward": 8.61463111819217,
+   "reward": 8.755577045770158,
    "fills": 0,
    "q": "Will Tony Ortiz win the 2027 Orlando mayoral election?"
   },
@@ -31119,16 +31119,16 @@
    "cash": 0.0,
    "mid": 0.315,
    "share": 1.0,
-   "reward": 5.039081575554043,
+   "reward": 5.137743724858637,
    "fills": 0,
    "q": "Will \"Big Walk\" win Better With Friends at the 2026 Steam Awards?"
   },
   "0x02d092518c9a179c8b445e693abe35ad43008000000000000000000000000300": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.36,
-   "share": null,
-   "reward": 1.22001109693968,
+   "mid": 0.69,
+   "share": 1.0,
+   "reward": 1.4866440076416438,
    "fills": 0,
    "q": "Will \"Slay the Spire 2\" win Best Handheld Game at the 2026 Steam Awards?"
   },
@@ -31171,18 +31171,18 @@
   "0x028dd6bfc01d76fe9759b76c4b99d1a903008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.385,
+   "mid": 0.38,
    "share": 1.0,
-   "reward": 6.2296225206912625,
+   "reward": 6.342379262753655,
    "fills": 0,
    "q": "Will Anna Eskamani win the 2027 Orlando mayoral election?"
   },
   "0x02a9019b839b60672856f9905d40833107008000000000000000000000000500": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.215,
+   "mid": 0.22,
    "share": 1.0,
-   "reward": 5.841194341422784,
+   "reward": 5.946903787106277,
    "fills": 0,
    "q": "Will David Seymour be the next New Zealand Minister of Finance?"
   },
@@ -31243,18 +31243,18 @@
   "0x029d25ad33a6e0f416015fc8826a60dfd9008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.239,
+   "mid": 0.25,
    "share": 1.0,
-   "reward": 3.8522721314982133,
+   "reward": 4.070738319244098,
    "fills": 0,
    "q": "Will Marco Rubio be the next to leave the Trump Cabinet before 2029?"
   },
   "0x02a9019b839b60672856f9905d40833107008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.18000000000000002,
+   "mid": 0.185,
    "share": 1.0,
-   "reward": 1.7448719847317617,
+   "reward": 1.8223922448996566,
    "fills": 0,
    "q": "Will Erica Stanford be the next New Zealand Minister of Finance?"
   },
@@ -31262,7 +31262,7 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.12,
-   "share": 0.040382317801672674,
+   "share": null,
    "reward": 0.3824324400952163,
    "fills": 0,
    "q": "Will Partido Socialista Obrero Espa\u00f1ol (PSOE) win the Melilla assembly election?"
@@ -31270,11 +31270,20 @@
   "0x02f21316d4fd2ae36d8fcdd32dd3adb18a008000000000000000000000000300": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.42,
+   "mid": 0.405,
    "share": 1.0,
-   "reward": 0.7494353306238298,
+   "reward": 0.862192072686222,
    "fills": 0,
    "q": "Will \"Probably Stolen - Cyberpunk Shopkeeper Sim\" win This Is My Job Now at the "
+  },
+  "0x02d092518c9a179c8b445e693abe35ad43008000000000000000000000000400": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.0275,
+   "share": 0.05130469893483834,
+   "reward": 0.10271237625016107,
+   "fills": 0,
+   "q": "Will \"Queen's Domain\" win Best Handheld Game at the 2026 Steam Awards?"
   }
  },
  "history": [
@@ -150684,17 +150693,30 @@
    "w": 2995260
   },
   {
-   "ts": "2026-12-13T10:10:22.548907+00:00",
-   "dt_h": 0.034,
-   "reward_tick": 0.8749,
-   "reward_total": 75257.1,
+   "ts": "2026-12-13T10:19:31.674296+00:00",
+   "dt_h": 0.189,
+   "reward_tick": 5.1188,
+   "reward_total": 75261.34,
    "mm_value": -688.26,
-   "net": 74568.84,
-   "avg_share": 0.949,
+   "net": 74573.08,
+   "avg_share": 0.975,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2995261
+  },
+  {
+   "ts": "2026-12-13T10:20:31.435314+00:00",
+   "dt_h": 0.017,
+   "reward_tick": 0.4658,
+   "reward_total": 75261.81,
+   "mm_value": -688.26,
+   "net": 74573.55,
+   "avg_share": 0.975,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2995262
   }
  ],
  "fills": [
@@ -156630,8 +156652,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 75257.0964248876,
- "last_ts": 1797156622.548907,
+ "reward_total": 75261.80626981177,
+ "last_ts": 1797157231.4353142,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -156642,8 +156664,8 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-13T10:10:22.548907+00:00",
-  "dt_h": 0.034,
+  "ts": "2026-12-13T10:20:31.435314+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
@@ -156701,7 +156723,7 @@
    },
    {
     "q": "Will Dune: Part Three win Best Sound at the 99th A",
-    "mid": 0.425,
+    "mid": 0.43,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -156730,28 +156752,28 @@
     "q": "Will Russia capture all of Bilohirya by January 31",
     "mid": 0.435,
     "share": 1.0,
-    "earned": 0.0049,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Sam Altman by December 31, 20",
-    "mid": 0.225,
+    "mid": 0.22,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Russia capture all of Lobkove by March 31, 20",
     "mid": 0.545,
     "share": 1.0,
-    "earned": 0.0049,
+    "earned": 0.0024,
     "inv": 0.0
    },
    {
     "q": "Will any AI model reach 90% on HLE-Diamond by Marc",
     "mid": 0.36,
     "share": 1.0,
-    "earned": 0.0063,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
@@ -156763,9 +156785,9 @@
    },
    {
     "q": "Will an Anthropic AI model reach 1550 Overall Aren",
-    "mid": 0.48,
+    "mid": 0.479,
     "share": 1.0,
-    "earned": 0.0063,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
@@ -156777,227 +156799,211 @@
    },
    {
     "q": "Will Oracle (ORCL) Q2 remaining performance obliga",
-    "mid": 0.445,
+    "mid": 0.465,
     "share": 1.0,
-    "earned": 0.0014,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will Rafael Fiziev fight Dan Hooker next?",
-    "mid": 0.143,
+    "mid": 0.142,
     "share": 1.0,
-    "earned": 0.0335,
+    "earned": 0.0166,
     "inv": 0.0
    },
    {
     "q": "Another critical Cloudflare incident by January 31",
     "mid": 0.525,
     "share": 1.0,
-    "earned": 0.0021,
+    "earned": 0.001,
     "inv": 0.0
    },
    {
     "q": "Will Anglo American (AAL) Q4 2026 De Beers price p",
     "mid": 0.325,
     "share": 1.0,
-    "earned": 0.0014,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will no Constitutional Court ruling on Jo Hee-de\u2019s",
-    "mid": 0.29,
+    "mid": 0.285,
     "share": 1.0,
-    "earned": 0.0419,
+    "earned": 0.0208,
     "inv": 0.0
    },
    {
     "q": "Will Perplexity be acquired or acquihired before 2",
-    "mid": 0.395,
+    "mid": 0.415,
     "share": 1.0,
-    "earned": 0.0279,
+    "earned": 0.0138,
     "inv": 0.0
    },
    {
     "q": "BIP-360 merged into Bitcoin Core by December 31, 2",
-    "mid": 0.385,
+    "mid": 0.34,
     "share": 1.0,
-    "earned": 0.0279,
+    "earned": 0.0138,
     "inv": 0.0
    },
    {
     "q": "Will Curve25519 be broken by December 31, 2028?",
-    "mid": 0.355,
+    "mid": 0.38,
     "share": 1.0,
-    "earned": 0.0279,
+    "earned": 0.0138,
     "inv": 0.0
    },
    {
     "q": "Will Tony Ortiz win the 2027 Orlando mayoral elect",
-    "mid": 0.515,
+    "mid": 0.505,
     "share": 1.0,
-    "earned": 0.0279,
+    "earned": 0.0138,
     "inv": 0.0
    },
    {
     "q": "Will \"Big Walk\" win Better With Friends at the 202",
     "mid": 0.315,
     "share": 1.0,
-    "earned": 0.0196,
+    "earned": 0.0097,
     "inv": 0.0
    },
    {
     "q": "Will Winston Peters be the next New Zealand Minist",
-    "mid": 0.57,
+    "mid": 0.555,
     "share": 1.0,
-    "earned": 0.0573,
+    "earned": 0.0284,
     "inv": 0.0
    },
    {
     "q": "Will Anna Eskamani win the 2027 Orlando mayoral el",
-    "mid": 0.385,
+    "mid": 0.38,
     "share": 1.0,
-    "earned": 0.0224,
+    "earned": 0.0111,
     "inv": 0.0
    },
    {
     "q": "Will David Seymour be the next New Zealand Ministe",
-    "mid": 0.215,
+    "mid": 0.22,
     "share": 1.0,
-    "earned": 0.021,
+    "earned": 0.0104,
     "inv": 0.0
    },
    {
     "q": "Cloudflare warning finding revealed as Anthropic's",
     "mid": 0.51,
     "share": 1.0,
-    "earned": 0.0419,
+    "earned": 0.0208,
     "inv": 0.0
    },
    {
     "q": "Cho Jung-tai announced resignation or removal by M",
     "mid": 0.275,
     "share": 1.0,
-    "earned": 0.0699,
+    "earned": 0.0346,
     "inv": 0.0
    },
    {
     "q": "Will Lu Shiow-yen be the next KMT Chairperson?",
     "mid": 0.208,
     "share": 1.0,
-    "earned": 0.0014,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "OpenAI reports another AI sandbox escape by Januar",
-    "mid": 0.265,
+    "mid": 0.27,
     "share": 1.0,
-    "earned": 0.0419,
+    "earned": 0.0208,
     "inv": 0.0
    },
    {
     "q": "Will Connor Storrie be named People's Sexiest Man ",
     "mid": 0.305,
     "share": 1.0,
-    "earned": 0.0615,
+    "earned": 0.0304,
     "inv": 0.0
    },
    {
     "q": "Will fewer than 4 justices vote to remove Jo Hee-d",
-    "mid": 0.635,
+    "mid": 0.61,
     "share": 1.0,
-    "earned": 0.0531,
+    "earned": 0.0263,
     "inv": 0.0
    },
    {
     "q": "Will Todd McClay be the next New Zealand Minister ",
-    "mid": 0.25,
+    "mid": 0.24,
     "share": 1.0,
-    "earned": 0.0321,
+    "earned": 0.0159,
     "inv": 0.0
    },
    {
     "q": "Will Marco Rubio be the next to leave the Trump Ca",
-    "mid": 0.239,
+    "mid": 0.25,
     "share": 1.0,
-    "earned": 0.0433,
+    "earned": 0.0214,
     "inv": 0.0
    },
    {
     "q": "Will Erica Stanford be the next New Zealand Minist",
-    "mid": 0.18,
+    "mid": 0.185,
     "share": 1.0,
-    "earned": 0.0154,
+    "earned": 0.0076,
     "inv": 0.0
    },
    {
     "q": "Will Raphinha (Barcelona) be the top goalscorer of",
-    "mid": 0.691,
+    "mid": 0.688,
     "share": 1.0,
-    "earned": 0.0573,
+    "earned": 0.0284,
     "inv": 0.0
    },
    {
     "q": "Will stavn have the most AWP kills at PGL Major Si",
-    "mid": 0.782,
+    "mid": 0.789,
     "share": 1.0,
-    "earned": 0.0615,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Gregor Kobel (Dortmund) record the most clean",
-    "mid": 0.705,
-    "share": 0.0202,
-    "earned": 0.001,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Partido Socialista Obrero Espa\u00f1ol (PSOE) win ",
-    "mid": 0.12,
-    "share": 0.0404,
-    "earned": 0.0,
+    "earned": 0.0304,
     "inv": 0.0
    },
    {
     "q": "Will Jorge Buxad\u00e9 be the next Spanish Minister of ",
-    "mid": 0.239,
+    "mid": 0.236,
     "share": 1.0,
-    "earned": 0.0335,
+    "earned": 0.0166,
     "inv": 0.0
    },
    {
     "q": "Will \"Probably Stolen - Cyberpunk Shopkeeper Sim\" ",
-    "mid": 0.42,
+    "mid": 0.405,
     "share": 1.0,
-    "earned": 0.0224,
+    "earned": 0.0111,
+    "inv": 0.0
+   },
+   {
+    "q": "Will \"Slay the Spire 2\" win Best Handheld Game at ",
+    "mid": 0.69,
+    "share": 1.0,
+    "earned": 0.0332,
+    "inv": 0.0
+   },
+   {
+    "q": "Will \"Queen's Domain\" win Best Handheld Game at th",
+    "mid": 0.028,
+    "share": 0.0513,
+    "earned": 0.0,
     "inv": 0.0
    }
   ],
-  "reward_tick": 0.8749,
-  "reward_total": 75257.1,
+  "reward_tick": 0.4658,
+  "reward_total": 75261.81,
   "mm_value": -688.26,
-  "net": 74568.84,
-  "avg_share": 0.949,
+  "net": 74573.55,
+  "avg_share": 0.975,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-22T09:56:59.707036+00:00",
-   "swapped": 4,
-   "out": [
-    "Will Timoth\u00e9e Chalamet win Best Actor at the 32nd ",
-    "Will Jaxon Smith-Njigba finish the 2026-27 NFL reg",
-    "Will the 5-year Treasury yield hit 5.10% before 20",
-    "Will xQc be the next of these streamers to finish "
-   ],
-   "in": [
-    "Will Hy4 debut at a score of at least 1480 by June",
-    "Will the Ornn H200 Index hit $8.00 (HIGH) by Decem",
-    "Will the Ornn H200 Index hit $4.00 (LOW) by Decemb",
-    "Next Gemini Carbon (4.1+) released by January 31, "
-   ]
-  },
   {
    "ts": "2026-11-22T10:57:10.952166+00:00",
    "swapped": 4,
@@ -165069,7 +165075,19 @@
     "Will Jorge Buxad\u00e9 be the next Spanish Minister of ",
     "Will \"Probably Stolen - Cyberpunk Shopkeeper Sim\" "
    ]
+  },
+  {
+   "ts": "2026-12-13T10:12:31.496075+00:00",
+   "swapped": 2,
+   "out": [
+    "Will Partido Socialista Obrero Espa\u00f1ol (PSOE) win ",
+    "Will Gregor Kobel (Dortmund) record the most clean"
+   ],
+   "in": [
+    "Will \"Slay the Spire 2\" win Best Handheld Game at ",
+    "Will \"Queen's Domain\" win Best Handheld Game at th"
+   ]
   }
  ],
- "reviewed_at": 1797153142.1622145
+ "reviewed_at": 1797156751.496075
 }

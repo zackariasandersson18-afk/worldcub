@@ -754,36 +754,6 @@
    "rate0": 38.0
   },
   {
-   "cond": "0x025238260dd7158c541db56247a5c55eba008000000000000000000000000000",
-   "question": "Will \"Mewgenics\" win Defies Description at the 2026 Steam Awards?",
-   "yes": "1049894680209294203271837422753648723613316906452839778033262617244509143040",
-   "no": "1049894680209294203271837422753648723613316906452839778033262617244509143041",
-   "rate": 22.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 33.0,
-   "end": "2027-02-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 33.0
-  },
-  {
-   "cond": "0x0250b8a4d4ee1486a1a0c5201f770c390f008000000000000000000000000600",
-   "question": "Will \"Dressmaker\" win Sit Back and Relax at the 2026 Steam Awards?",
-   "yes": "1047247827532012738305486724073965155547656411293337418122206342467410724352",
-   "no": "1047247827532012738305486724073965155547656411293337418122206342467410724353",
-   "rate": 16.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 33.0,
-   "end": "2027-02-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 33.0
-  },
-  {
    "cond": "0x023bf3ac6343c9d238eacb2394fe8eca2d008000000000000000000000000100",
    "question": "Will \"Godzilla x Kong: Supernova\" Opening Weekend Box Office be between 50m and 60m?",
    "yes": "1010551445915357699758611129094913194177301077636091454142851468816013066496",
@@ -797,6 +767,36 @@
    "end": "2027-03-28T12:00:00Z",
    "share0": 1.0,
    "rate0": 26.0
+  },
+  {
+   "cond": "0x6334414161b0a585a085b67c8ead301db20d6b7af66eba506f26b2f08e453313",
+   "question": "Will 2026 rank 6th or higher among the highest domestic box office years?",
+   "yes": "33055139480720928337544044671212347348212483177343462671670587359248982530067",
+   "no": "12319678048123209651953285413156449996108174357656051850613774644236054538142",
+   "rate": 57.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 57.0,
+   "end": "2027-02-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 57.0
+  },
+  {
+   "cond": "0x02ebe157c0f33e07654d3e973381ae4168008000000000000000000000000200",
+   "question": "Will \"Hot Dogs, Horseshoes & Hand Grenades\" win VR Game of the Year at the 2026 Steam Awards?",
+   "yes": "1321390016152865091959168854083788617895505008417231987741742558463362335232",
+   "no": "1321390016152865091959168854083788617895505008417231987741742558463362335233",
+   "rate": 52.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 52.0,
+   "end": "2027-02-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 52.0
   }
  ],
  "positions": {
@@ -4523,7 +4523,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4775,
+   "mid": 0.4765,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -7440,9 +7440,9 @@
   "0x1c96b192502c0e111e960155dda814a781cb905d647cc1435ed5238b7e248255": {
    "inv": 0.0,
    "cash": -0.049999999999998934,
-   "mid": 0.245,
+   "mid": 0.24,
    "share": 1.0,
-   "reward": 10.910237357116142,
+   "reward": 11.155445762226162,
    "fills": 1,
    "q": "Will Mike Malott fight Jack Della Maddalena next?",
    "closed_at": 0.35
@@ -25935,7 +25935,7 @@
    "cash": 0.0,
    "mid": 0.43500000000000005,
    "share": 1.0,
-   "reward": 61.81737927088697,
+   "reward": 61.841900111397976,
    "fills": 0,
    "q": "Will Russia capture all of Bilohirya by January 31, 2027?"
   },
@@ -26052,7 +26052,7 @@
    "cash": 0.0,
    "mid": 0.22999999999999998,
    "share": 1.0,
-   "reward": 46.17796628251372,
+   "reward": 46.198984145808865,
    "fills": 0,
    "q": "Will Trump meet with Sam Altman by December 31, 2026?"
   },
@@ -26178,7 +26178,7 @@
    "cash": 0.0,
    "mid": 0.5449999999999999,
    "share": 1.0,
-   "reward": 55.01119540529514,
+   "reward": 55.03571624580615,
    "fills": 0,
    "q": "Will Russia capture all of Lobkove by March 31, 2027?"
   },
@@ -27924,7 +27924,7 @@
    "cash": 0.0,
    "mid": 0.44499999999999995,
    "share": 1.0,
-   "reward": 185.25016715810452,
+   "reward": 185.82465542150516,
    "fills": 0,
    "q": "Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs?"
   },
@@ -27960,7 +27960,7 @@
    "cash": 0.0,
    "mid": 0.265,
    "share": 1.0,
-   "reward": 162.86055383137807,
+   "reward": 163.13378605421494,
    "fills": 0,
    "q": "Will Emir Zild\u017eovi\u0107 be the next Serbian Minister of Finance?"
   },
@@ -28131,7 +28131,7 @@
    "cash": 0.0,
    "mid": 0.385,
    "share": 1.0,
-   "reward": 136.62351892491316,
+   "reward": 137.05088214524775,
    "fills": 0,
    "q": "Will Dejan \u0160o\u0161ki\u0107 be the next Serbian Minister of Finance?"
   },
@@ -28536,7 +28536,7 @@
    "cash": 0.0,
    "mid": 0.56,
    "share": 1.0,
-   "reward": 63.90143306826032,
+   "reward": 63.93295986320304,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
@@ -28626,7 +28626,7 @@
    "cash": 0.0,
    "mid": 0.45649999999999996,
    "share": 1.0,
-   "reward": 62.24385933934995,
+   "reward": 62.275386134292674,
    "fills": 0,
    "q": "Will an Anthropic AI model reach 1550 Overall Arena Score by March 31, 2027?"
   },
@@ -28752,7 +28752,7 @@
    "cash": 0.0,
    "mid": 0.45999999999999996,
    "share": 1.0,
-   "reward": 6.028957310916222,
+   "reward": 6.169076399550518,
    "fills": 0,
    "q": "Will Solana's cryptography be broken by December 31, 2028?"
   },
@@ -28770,7 +28770,7 @@
    "cash": 0.0,
    "mid": 0.1965,
    "share": 1.0,
-   "reward": 84.47705902658926,
+   "reward": 84.484064981021,
    "fills": 0,
    "q": "Will Lu Shiow-yen be the next KMT Chairperson?"
   },
@@ -28867,7 +28867,7 @@
   "0x02aa92667fd34862f74745690730a4b229008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.435,
+   "mid": 0.44,
    "share": 1.0,
    "reward": 10.070253208063026,
    "fills": 0,
@@ -29571,7 +29571,7 @@
    "cash": 0.0,
    "mid": 0.505,
    "share": 1.0,
-   "reward": 19.345371646904976,
+   "reward": 19.355880578552547,
    "fills": 0,
    "q": "Another critical Cloudflare incident by January 31, 2027?"
   },
@@ -29688,7 +29688,7 @@
    "cash": 0.0,
    "mid": 0.577,
    "share": 1.0,
-   "reward": 111.83734110446531,
+   "reward": 112.07554355514361,
    "fills": 0,
    "q": "Will Rafael Fiziev fight Dan Hooker next?"
   },
@@ -29713,9 +29713,9 @@
   "0x01f3d3fffb0479d4571559d1c7d3d8ef34000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.595,
+   "mid": 0.5800000000000001,
    "share": 1.0,
-   "reward": 3.994898701321196,
+   "reward": 4.00190465575291,
    "fills": 0,
    "q": "Will Oracle (ORCL) Q2 remaining performance obligations be above $687.5B?"
   },
@@ -30595,9 +30595,9 @@
   "0x020791b58748ac48d3c9c4d3dc64b9343b008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.625,
+   "mid": 0.565,
    "share": 1.0,
-   "reward": 54.507532610626356,
+   "reward": 54.63665733006895,
    "fills": 0,
    "q": "Will the Republicans win the Kansas Senate race in 2028?"
   },
@@ -30820,9 +30820,9 @@
   "0x010ceaa89ef3e6250a69271c1527066d80000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.32,
+   "mid": 0.315,
    "share": 1.0,
-   "reward": 1.9601812838988169,
+   "reward": 1.9657969409066214,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $85?"
   },
@@ -30948,7 +30948,7 @@
    "cash": 0.0,
    "mid": 0.12,
    "share": 0.9544383346425769,
-   "reward": 10.17994439864111,
+   "reward": 10.246811913444986,
    "fills": 0,
    "q": "Will \"Godzilla x Kong: Supernova\" Opening Weekend Box Office be between 50m and "
   },
@@ -30982,9 +30982,9 @@
   "0x6334414161b0a585a085b67c8ead301db20d6b7af66eba506f26b2f08e453313": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.30100000000000005,
-   "share": null,
-   "reward": 0.9540241753442825,
+   "mid": 0.366,
+   "share": 1.0,
+   "reward": 1.1157857333836034,
    "fills": 0,
    "q": "Will 2026 rank 6th or higher among the highest domestic box office years?"
   },
@@ -31011,7 +31011,7 @@
    "cash": 0.0,
    "mid": 0.22999999999999998,
    "share": 1.0,
-   "reward": 26.45987003894479,
+   "reward": 26.62801294530594,
    "fills": 0,
    "q": "Will no Constitutional Court ruling on Jo Hee-de\u2019s removal occur by June 30?"
   },
@@ -31083,7 +31083,7 @@
    "cash": 0.0,
    "mid": 0.435,
    "share": 1.0,
-   "reward": 23.731381704741096,
+   "reward": 23.871500793375393,
    "fills": 0,
    "q": "Will Perplexity be acquired or acquihired before 2028?"
   },
@@ -31092,7 +31092,7 @@
    "cash": 0.0,
    "mid": 0.41000000000000003,
    "share": 1.0,
-   "reward": 22.64510085416524,
+   "reward": 22.785219942799536,
    "fills": 0,
    "q": "BIP-360 merged into Bitcoin Core by December 31, 2027?"
   },
@@ -31173,7 +31173,7 @@
    "cash": 0.0,
    "mid": 0.375,
    "share": 1.0,
-   "reward": 17.123804595928494,
+   "reward": 17.221887957972495,
    "fills": 0,
    "q": "Will Anna Eskamani win the 2027 Orlando mayoral election?"
   },
@@ -31209,16 +31209,16 @@
    "cash": 0.0,
    "mid": 0.535,
    "share": 1.0,
-   "reward": 7.710503191349302,
+   "reward": 7.871640143278744,
    "fills": 0,
    "q": "Will the Democrats win the Georgia Senate race in 2028?"
   },
   "0x02ebe157c0f33e07654d3e973381ae4168008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.56,
-   "share": null,
-   "reward": 2.3235241153369683,
+   "mid": 0.585,
+   "share": 1.0,
+   "reward": 2.434867483220421,
    "fills": 0,
    "q": "Will \"Hot Dogs, Horseshoes & Hand Grenades\" win VR Game of the Year at the 2026 "
   },
@@ -31317,7 +31317,7 @@
    "cash": 0.0,
    "mid": 0.319,
    "share": 1.0,
-   "reward": 16.716529276161314,
+   "reward": 16.968743635703053,
    "fills": 0,
    "q": "Will \"Palworld\" win Best Handheld Game at the 2026 Steam Awards?"
   },
@@ -31398,7 +31398,7 @@
    "cash": 0.0,
    "mid": 0.535,
    "share": 1.0,
-   "reward": 21.58156630198161,
+   "reward": 21.861804479250203,
    "fills": 0,
    "q": "Will GPT Astra 6.3+ debut in the top 50 of the Text Arena leaderboard by June 30"
   },
@@ -31415,8 +31415,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.18,
-   "share": 0.07527839643652559,
-   "reward": 2.135254298951126,
+   "share": null,
+   "reward": 2.141010072544373,
    "fills": 0,
    "q": "Will \"Mewgenics\" win Defies Description at the 2026 Steam Awards?"
   },
@@ -31434,7 +31434,7 @@
    "cash": 0.0,
    "mid": 0.21500000000000002,
    "share": 0.5171147647994773,
-   "reward": 1.0672476408197167,
+   "reward": 1.070870523297869,
    "fills": 0,
    "q": "Will the Doomsday Clock move 5\u20136 seconds closer to midnight?"
   },
@@ -31468,9 +31468,9 @@
   "0x0250b8a4d4ee1486a1a0c5201f770c390f008000000000000000000000000400": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.1225,
+   "mid": 0.1595,
    "share": 1.0,
-   "reward": 2.3785000844614568,
+   "reward": 2.429007036535295,
    "fills": 0,
    "q": "Will \"Aniimo\" win Sit Back and Relax at the 2026 Steam Awards?"
   },
@@ -31479,7 +31479,7 @@
    "cash": 0.0,
    "mid": 0.2375,
    "share": 1.0,
-   "reward": 4.901165361412694,
+   "reward": 5.104338039932424,
    "fills": 0,
    "q": "Will Santiago Abascal be the next Spanish Minister of Defence?"
   },
@@ -31488,16 +31488,16 @@
    "cash": 0.0,
    "mid": 0.575,
    "share": 1.0,
-   "reward": 4.305207036799851,
+   "reward": 4.452332079865863,
    "fills": 0,
    "q": "Will Raphael Warnock not announce a run for the Democratic nomination before 202"
   },
   "0x01591dacf62e8adbab014f3cc5d36ef4ca000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.39999999999999997,
+   "mid": 0.32,
    "share": 1.0,
-   "reward": 3.7061577709736646,
+   "reward": 3.8462768596079617,
    "fills": 0,
    "q": "Will Mistral AI be acquired or acquihired before 2028?"
   },
@@ -31514,8 +31514,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.185,
-   "share": 0.06231606313907759,
-   "reward": 0.44156176626992694,
+   "share": null,
+   "reward": 0.4451201591246283,
    "fills": 0,
    "q": "Will \"Dressmaker\" win Sit Back and Relax at the 2026 Steam Awards?"
   }
@@ -152331,17 +152331,30 @@
    "w": 2995368
   },
   {
-   "ts": "2026-12-14T04:15:16.791101+00:00",
-   "dt_h": 0.102,
-   "reward_tick": 2.4259,
-   "reward_total": 75670.86,
+   "ts": "2026-12-14T04:19:16.787400+00:00",
+   "dt_h": 0.17,
+   "reward_tick": 4.0355,
+   "reward_total": 75672.47,
    "mm_value": -688.26,
-   "net": 74982.6,
-   "avg_share": 0.9371,
+   "net": 74984.21,
+   "avg_share": 0.9372,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2995369
+  },
+  {
+   "ts": "2026-12-14T04:25:22.105564+00:00",
+   "dt_h": 0.103,
+   "reward_tick": 2.7152,
+   "reward_total": 75675.18,
+   "mm_value": -688.26,
+   "net": 74986.93,
+   "avg_share": 0.9861,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2995370
   }
  ],
  "fills": [
@@ -158277,8 +158290,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 75670.85713502346,
- "last_ts": 1797221716.7911015,
+ "reward_total": 75675.18201021198,
+ "last_ts": 1797222322.1055644,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -158289,12 +158302,12 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-14T04:15:16.791101+00:00",
+  "ts": "2026-12-14T04:25:22.105564+00:00",
   "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
-    "mid": 0.477,
+    "mid": 0.476,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -158424,7 +158437,7 @@
    },
    {
     "q": "Will Oracle (ORCL) Q2 remaining performance obliga",
-    "mid": 0.595,
+    "mid": 0.58,
     "share": 1.0,
     "earned": 0.0007,
     "inv": 0.0
@@ -158433,7 +158446,7 @@
     "q": "Will Rafael Fiziev fight Dan Hooker next?",
     "mid": 0.577,
     "share": 1.0,
-    "earned": 0.0235,
+    "earned": 0.0237,
     "inv": 0.0
    },
    {
@@ -158445,7 +158458,7 @@
    },
    {
     "q": "Will Anglo American (AAL) Q4 2026 De Beers price p",
-    "mid": 0.32,
+    "mid": 0.315,
     "share": 1.0,
     "earned": 0.0007,
     "inv": 0.0
@@ -158454,21 +158467,21 @@
     "q": "Will Perplexity be acquired or acquihired before 2",
     "mid": 0.435,
     "share": 1.0,
-    "earned": 0.0138,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "BIP-360 merged into Bitcoin Core by December 31, 2",
     "mid": 0.41,
     "share": 1.0,
-    "earned": 0.0138,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will Anna Eskamani win the 2027 Orlando mayoral el",
     "mid": 0.375,
     "share": 1.0,
-    "earned": 0.0097,
+    "earned": 0.0098,
     "inv": 0.0
    },
    {
@@ -158482,28 +158495,28 @@
     "q": "Will \"Palworld\" win Best Handheld Game at the 2026",
     "mid": 0.319,
     "share": 1.0,
-    "earned": 0.0249,
+    "earned": 0.0251,
     "inv": 0.0
    },
    {
     "q": "Will GPT Astra 6.3+ debut in the top 50 of the Tex",
     "mid": 0.535,
     "share": 1.0,
-    "earned": 0.0277,
+    "earned": 0.0279,
     "inv": 0.0
    },
    {
     "q": "Will Partido Socialista Obrero Espa\u00f1ol (PSOE) win ",
-    "mid": 0.435,
+    "mid": 0.44,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will the Republicans win the Kansas Senate race in",
-    "mid": 0.625,
+    "mid": 0.565,
     "share": 1.0,
-    "earned": 0.0159,
+    "earned": 0.016,
     "inv": 0.0
    },
    {
@@ -158517,7 +158530,7 @@
     "q": "Will no Constitutional Court ruling on Jo Hee-de\u2019s",
     "mid": 0.23,
     "share": 1.0,
-    "earned": 0.0166,
+    "earned": 0.0167,
     "inv": 0.0
    },
    {
@@ -158529,86 +158542,72 @@
    },
    {
     "q": "Will \"Aniimo\" win Sit Back and Relax at the 2026 S",
-    "mid": 0.122,
+    "mid": 0.16,
     "share": 1.0,
-    "earned": 0.0055,
+    "earned": 0.0056,
     "inv": 0.0
    },
    {
     "q": "Will the Democrats win the Georgia Senate race in ",
     "mid": 0.535,
     "share": 1.0,
-    "earned": 0.0159,
+    "earned": 0.016,
     "inv": 0.0
    },
    {
     "q": "Will Santiago Abascal be the next Spanish Minister",
     "mid": 0.237,
     "share": 1.0,
-    "earned": 0.0201,
+    "earned": 0.0202,
     "inv": 0.0
    },
    {
     "q": "Will Raphael Warnock not announce a run for the De",
     "mid": 0.575,
     "share": 1.0,
-    "earned": 0.0145,
+    "earned": 0.0146,
     "inv": 0.0
    },
    {
     "q": "Will Mistral AI be acquired or acquihired before 2",
-    "mid": 0.4,
+    "mid": 0.32,
     "share": 1.0,
-    "earned": 0.0138,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will Solana's cryptography be broken by December 3",
     "mid": 0.46,
     "share": 1.0,
-    "earned": 0.0138,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will Mike Malott fight Jack Della Maddalena next?",
-    "mid": 0.245,
+    "mid": 0.24,
     "share": 1.0,
-    "earned": 0.0242,
+    "earned": 0.0244,
     "inv": 0.0
    },
    {
     "q": "Will Aleksandar Baucal be the next Serbian Ministe",
     "mid": 0.445,
     "share": 1.0,
-    "earned": 0.0568,
+    "earned": 0.0571,
     "inv": 0.0
    },
    {
     "q": "Will Dejan \u0160o\u0161ki\u0107 be the next Serbian Minister of ",
     "mid": 0.385,
     "share": 1.0,
-    "earned": 0.0422,
+    "earned": 0.0425,
     "inv": 0.0
    },
    {
     "q": "Will Emir Zild\u017eovi\u0107 be the next Serbian Minister o",
     "mid": 0.265,
     "share": 1.0,
-    "earned": 0.027,
-    "inv": 0.0
-   },
-   {
-    "q": "Will \"Mewgenics\" win Defies Description at the 202",
-    "mid": 0.18,
-    "share": 0.0753,
-    "earned": 0.0011,
-    "inv": 0.0
-   },
-   {
-    "q": "Will \"Dressmaker\" win Sit Back and Relax at the 20",
-    "mid": 0.185,
-    "share": 0.0623,
-    "earned": 0.0007,
+    "earned": 0.0272,
     "inv": 0.0
    },
    {
@@ -158617,38 +158616,32 @@
     "share": 0.9544,
     "earned": 0.0066,
     "inv": 0.0
+   },
+   {
+    "q": "Will 2026 rank 6th or higher among the highest dom",
+    "mid": 0.366,
+    "share": 1.0,
+    "earned": 0.0397,
+    "inv": 0.0
+   },
+   {
+    "q": "Will \"Hot Dogs, Horseshoes & Hand Grenades\" win VR",
+    "mid": 0.585,
+    "share": 1.0,
+    "earned": 0.0,
+    "inv": 0.0
    }
   ],
-  "reward_tick": 0.4052,
-  "reward_total": 75670.86,
+  "reward_tick": 0.4456,
+  "reward_total": 75675.18,
   "mm_value": -688.26,
-  "net": 74982.6,
-  "avg_share": 0.9371,
+  "net": 74986.93,
+  "avg_share": 0.9861,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-23T04:06:49.086238+00:00",
-   "swapped": 6,
-   "out": [
-    "Will Ayelet Shaked be the next Israeli Minister of",
-    "Will any AI model reach 1575 Math Arena Score by D",
-    "Will the 5-year Treasury yield hit 5.10% before 20",
-    "Will the 2-year Treasury yield dip below 4.40% bef",
-    "Will the 7-day average ship traffic through the Su",
-    "Will the Bank of Canada make no change to the targ"
-   ],
-   "in": [
-    "Will the Ornn H200 Index be between $6.00 and $6.5",
-    "Will General Mills Q2 organic net sales growth be ",
-    "Will General Mills Q2 organic net sales growth be ",
-    "Will the 7-day average ship traffic through the Ba",
-    "Will Meta\u2019s market capitalization be less than $1.",
-    "Will the Ornn H200 Index be less than $4.50 on Dec"
-   ]
-  },
   {
    "ts": "2026-11-23T05:07:27.808460+00:00",
    "swapped": 8,
@@ -166636,7 +166629,19 @@
     "Will \"Dressmaker\" win Sit Back and Relax at the 20",
     "Will \"Godzilla x Kong: Supernova\" Opening Weekend "
    ]
+  },
+  {
+   "ts": "2026-12-14T04:21:16.909097+00:00",
+   "swapped": 2,
+   "out": [
+    "Will \"Dressmaker\" win Sit Back and Relax at the 20",
+    "Will \"Mewgenics\" win Defies Description at the 202"
+   ],
+   "in": [
+    "Will 2026 rank 6th or higher among the highest dom",
+    "Will \"Hot Dogs, Horseshoes & Hand Grenades\" win VR"
+   ]
   }
  ],
- "reviewed_at": 1797218470.8046885
+ "reviewed_at": 1797222076.9090974
 }

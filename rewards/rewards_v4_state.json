@@ -634,21 +634,6 @@
    "rate0": 50.0
   },
   {
-   "cond": "0x01e8ecad4f019cda7fa06ddeb199e6fa1e000000000000000000000000000000",
-   "question": "Will Anduril's valuation hit (HIGH) $150B by December 31, 2027?",
-   "yes": "863854852140802014778996029222225778851449796450299584818992144160196132864",
-   "no": "863854852140802014778996029222225778851449796450299584818992144160196132865",
-   "rate": 50.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 50.0,
-   "end": "2028-01-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 50.0
-  },
-  {
    "cond": "0x013e50d7bbd7e800b8f84b73d87f1a0353000000000000000000000000000000",
    "question": "Will Anduril's valuation hit (LOW) $90B by December 31, 2027?",
    "yes": "562415322478020125435964845466600054794345490486855627418913641707270569984",
@@ -662,21 +647,6 @@
    "end": "2028-01-01T04:59:00Z",
    "share0": 1.0,
    "rate0": 50.0
-  },
-  {
-   "cond": "0xf7e8ff2152dafbb4d2d70b0d73d1eb6cdc3f2f0cadd0c71a7dd7ee35b87e1d93",
-   "question": "Will the next Russia-Ukraine senior diplomatic meeting take place in the UAE by December 31, 2027?",
-   "yes": "78742857737699260512862712879477683131791982908732282036983061840018267631286",
-   "no": "34064953859152622123335513625619335848160042455432685349602086937819782928881",
-   "rate": 96.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 96.0,
-   "end": "2028-01-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 96.0
   },
   {
    "cond": "0x016887bae9890562359f3f5a9bb49d5931000000000000000000000000000000",
@@ -694,55 +664,10 @@
    "rate0": 50.0
   },
   {
-   "cond": "0x012f9696dfdca55d0e5d71b82566b36c66000000000000000000000000000000",
-   "question": "Will Hasan Piker be arrested before 2028?",
-   "yes": "536393990147278630668735825402158881054232893623309742517964418544677421056",
-   "no": "536393990147278630668735825402158881054232893623309742517964418544677421057",
-   "rate": 50.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.7,
-   "est_reward_day": 50.0,
-   "end": "2028-01-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 50.0
-  },
-  {
-   "cond": "0x013aba5d1a8925d4cfcfde2f0eaf95dde6000000000000000000000000000000",
-   "question": "Will Bill Clinton be arrested before 2028?",
-   "yes": "556076213230494676382597850805504070447380285469599458836817866394605453312",
-   "no": "556076213230494676382597850805504070447380285469599458836817866394605453313",
-   "rate": 50.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 50.0,
-   "end": "2028-01-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 50.0
-  },
-  {
    "cond": "0x0118d24091cfcb25808e81723365417122000000000000000000000000000000",
    "question": "Will Loretta Lynch be arrested before 2028?",
    "yes": "496168285663123924929744922994017500961065488540916690317582526028781191168",
    "no": "496168285663123924929744922994017500961065488540916690317582526028781191169",
-   "rate": 50.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 50.0,
-   "end": "2028-01-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 50.0
-  },
-  {
-   "cond": "0x0146a65f32ea162e95a2c16c529cea0cbe000000000000000000000000000000",
-   "question": "Will Susan Rice be arrested before 2028?",
-   "yes": "577140399568166149427511316979363618300702945995426664347304813454436597760",
-   "no": "577140399568166149427511316979363618300702945995426664347304813454436597761",
    "rate": 50.0,
    "v": 6.5,
    "min_size": 20.0,
@@ -797,6 +722,81 @@
    "end": "2028-01-01T04:59:00Z",
    "share0": 1.0,
    "rate0": 50.0
+  },
+  {
+   "cond": "0x027c5f2c558e023193bfd758f5900098f3008000000000000000000000000000",
+   "question": "Will Dario Amodei be the Financial Times Person of the Year for 2026?",
+   "yes": "1124371594349614620492075962075352612646564935841337765026519052604026126336",
+   "no": "1124371594349614620492075962075352612646564935841337765026519052604026126337",
+   "rate": 110.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.1,
+   "est_reward_day": 110.0,
+   "end": "2027-02-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 110.0
+  },
+  {
+   "cond": "0x026e9b5dcb7f7bf20b7b40b0d82c747b09008000000000000000000000000100",
+   "question": "Will Diego Lopes fight Arman Tsarukyan next?",
+   "yes": "1100051173681786786529009825913618295145743443323666229583019087372945981696",
+   "no": "1100051173681786786529009825913618295145743443323666229583019087372945981697",
+   "rate": 53.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.1,
+   "est_reward_day": 53.0,
+   "end": "2027-12-14T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 53.0
+  },
+  {
+   "cond": "0x014b67012ed4deec8207d89082b5b3d601000000000000000000000000000000",
+   "question": "Will Perplexity's valuation hit (HIGH) $25B by December 31, 2027?",
+   "yes": "585537290207246691434648820900181048362962906951241030777937270268722413568",
+   "no": "585537290207246691434648820900181048362962906951241030777937270268722413569",
+   "rate": 50.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.1,
+   "est_reward_day": 50.0,
+   "end": "2028-01-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 50.0
+  },
+  {
+   "cond": "0x02eb55f925b8f738a8fbc3c62ece239708008000000000000000000000000000",
+   "question": "Will Winston Peters be the next New Zealand Minister of Foreign Affairs?",
+   "yes": "1320428122828295683361446882855400854726349910209977543790942018234562379776",
+   "no": "1320428122828295683361446882855400854726349910209977543790942018234562379777",
+   "rate": 43.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 43.0,
+   "end": "2027-04-01T03:59:00Z",
+   "share0": 1.0,
+   "rate0": 43.0
+  },
+  {
+   "cond": "0xfc3cf12febebabf90f9c8eb9e2729adec1825cdf2c7d6fb96181094c5e92423a",
+   "question": "US x Cuba economic deal by March 31, 2027?",
+   "yes": "32974743369247952543584120935387819164117005610933984756326591128719956796754",
+   "no": "86173992642647179075026531349560310628218138408555084160486272565183041014608",
+   "rate": 40.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 40.0,
+   "end": "2027-04-01T03:59:00Z",
+   "share0": 1.0,
+   "rate0": 40.0
   }
  ],
  "positions": {
@@ -4129,8 +4129,8 @@
   "0xfafaa706aa77ca7becd5741282e7455659580cbfe62a3881d5020b4b453d5753": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.5800000000000001,
-   "share": 1.0,
+   "mid": 0.605,
+   "share": 0.7984251968503917,
    "reward": 9.29485488192705,
    "fills": 0,
    "q": "Will Dune: Part Three win Best Sound at the 99th Academy Awards?"
@@ -4523,7 +4523,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.474,
+   "mid": 0.4775,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -27618,7 +27618,7 @@
    "cash": 0.0,
    "mid": 0.6,
    "share": 1.0,
-   "reward": 94.51164380483166,
+   "reward": 94.5187600732551,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -28536,7 +28536,7 @@
    "cash": 0.0,
    "mid": 0.48000000000000004,
    "share": 1.0,
-   "reward": 67.56032654416536,
+   "reward": 67.59234975207075,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
@@ -28624,9 +28624,9 @@
   "0x011a3fa342540117a476d35c55af5ed6c3000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.454,
+   "mid": 0.485,
    "share": 1.0,
-   "reward": 66.1083412650535,
+   "reward": 66.14036447295888,
    "fills": 0,
    "q": "Will an Anthropic AI model reach 1550 Overall Arena Score by March 31, 2027?"
   },
@@ -28752,7 +28752,7 @@
    "cash": 0.0,
    "mid": 0.49,
    "share": 1.0,
-   "reward": 23.317382442279147,
+   "reward": 23.45970781074756,
    "fills": 0,
    "q": "Will Solana's cryptography be broken by December 31, 2028?"
   },
@@ -29569,9 +29569,9 @@
   "0x09fce1a38498531884ead431df43af995c311f32f8138cb305f332fcede39e8f": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.46,
+   "mid": 0.455,
    "share": 1.0,
-   "reward": 20.625877341565097,
+   "reward": 20.636551744200226,
    "fills": 0,
    "q": "Another critical Cloudflare incident by January 31, 2027?"
   },
@@ -29688,7 +29688,7 @@
    "cash": 0.0,
    "mid": 0.436,
    "share": 1.0,
-   "reward": 144.16936405200462,
+   "reward": 144.4540147889415,
    "fills": 0,
    "q": "Will Rafael Fiziev fight Dan Hooker next?"
   },
@@ -30532,8 +30532,8 @@
   "0x027c5f2c558e023193bfd758f5900098f3008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.435,
-   "share": null,
+   "mid": 0.44,
+   "share": 1.0,
    "reward": 2.7776259937946746,
    "fills": 0,
    "q": "Will Dario Amodei be the Financial Times Person of the Year for 2026?"
@@ -30622,8 +30622,8 @@
   "0x02eb55f925b8f738a8fbc3c62ece239708008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.44,
-   "share": null,
+   "mid": 0.47,
+   "share": 1.0,
    "reward": 81.1505169932899,
    "fills": 0,
    "q": "Will Winston Peters be the next New Zealand Minister of Foreign Affairs?"
@@ -30822,7 +30822,7 @@
    "cash": 0.0,
    "mid": 0.33999999999999997,
    "share": 1.0,
-   "reward": 2.7535563790912994,
+   "reward": 2.7606726475147196,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $85?"
   },
@@ -30910,9 +30910,9 @@
   "0x0282fa5cf71b93686119cf68e4801cdbc3008000000000000000000000000500": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.1905,
+   "mid": 0.17450000000000002,
    "share": 1.0,
-   "reward": 46.51405044040471,
+   "reward": 46.63502700360285,
    "fills": 0,
    "q": "Will Jorge Buxad\u00e9 be the next Spanish Minister of Defence?"
   },
@@ -31011,7 +31011,7 @@
    "cash": 0.0,
    "mid": 0.245,
    "share": 1.0,
-   "reward": 39.79429827088639,
+   "reward": 39.97220498147189,
    "fills": 0,
    "q": "Will no Constitutional Court ruling on Jo Hee-de\u2019s removal occur by June 30?"
   },
@@ -31081,9 +31081,9 @@
   "0x010e5cdf0db044dce3f58df8610cb1af9e000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.44,
+   "mid": 0.44499999999999995,
    "share": 1.0,
-   "reward": 40.64749785170842,
+   "reward": 40.77595923581939,
    "fills": 0,
    "q": "Will Perplexity be acquired or acquihired before 2028?"
   },
@@ -31479,7 +31479,7 @@
    "cash": 0.0,
    "mid": 0.235,
    "share": 1.0,
-   "reward": 26.954625297668674,
+   "reward": 27.118299471407347,
    "fills": 0,
    "q": "Will Santiago Abascal be the next Spanish Minister of Defence?"
   },
@@ -31497,7 +31497,7 @@
    "cash": 0.0,
    "mid": 0.42,
    "share": 1.0,
-   "reward": 20.229400763136404,
+   "reward": 20.371726131604817,
    "fills": 0,
    "q": "Will Mistral AI be acquired or acquihired before 2028?"
   },
@@ -31540,9 +31540,9 @@
   "0xd63f346091c1b52cdb7153d844d9c318197aba6119d66c8096471c996194bf07": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.1785,
+   "mid": 0.1805,
    "share": 1.0,
-   "reward": 2.12665029131704,
+   "reward": 2.1479990965873013,
    "fills": 0,
    "q": "Ukraine election called by June 30, 2027?"
   },
@@ -31560,7 +31560,7 @@
    "cash": 0.0,
    "mid": 0.5,
    "share": 0.6787148594377526,
-   "reward": 0.3393496057771671,
+   "reward": 0.3417645643385287,
    "fills": 0,
    "q": "SCOTUS accepts sports event contract case by January 31, 2027?"
   },
@@ -31585,18 +31585,18 @@
   "0x02d092518c9a179c8b445e693abe35ad43008000000000000000000000000500": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.1745,
+   "mid": 0.256,
    "share": 1.0,
-   "reward": 6.039992710087032,
+   "reward": 6.123487878052723,
    "fills": 0,
    "q": "Will \"Dressmaker\" win Best Handheld Game at the 2026 Steam Awards?"
   },
   "0xce7001a4faeea6d5c94e762d3c512ea9ff35fa9cf9cd309eb2777fc9e416ff33": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.3005,
+   "mid": 0.296,
    "share": 1.0,
-   "reward": 11.276370277275094,
+   "reward": 11.3831143036264,
    "fills": 0,
    "q": "Will Cristiano Ronaldo join the Brasileirao next?"
   },
@@ -31648,7 +31648,7 @@
   "0x023ff3dd04b1b53390771073ab6b31cfda008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.16499999999999998,
+   "mid": 0.155,
    "share": 1.0,
    "reward": 8.681885820538877,
    "fills": 0,
@@ -31684,9 +31684,9 @@
   "0x028047709bfc530cf3506aef9bac176095008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.28,
+   "mid": 0.275,
    "share": 1.0,
-   "reward": 2.1537230724532965,
+   "reward": 2.1964206829938195,
    "fills": 0,
    "q": "Will Achille Lauro represent Italy at Eurovision 2027?"
   },
@@ -31866,7 +31866,7 @@
    "cash": 0.0,
    "mid": 0.32,
    "share": 1.0,
-   "reward": 5.417200740288805,
+   "reward": 5.773014161459827,
    "fills": 0,
    "q": "Will Anduril's valuation hit (LOW) $100B by June 30, 2027?"
   },
@@ -31902,7 +31902,7 @@
    "cash": 0.0,
    "mid": 0.78,
    "share": 1.0,
-   "reward": 3.743366137836818,
+   "reward": 4.099179559007839,
    "fills": 0,
    "q": "Will Stripe's valuation hit (HIGH) $175B by June 30, 2027?"
   },
@@ -31918,8 +31918,8 @@
   "0x014b67012ed4deec8207d89082b5b3d601000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.8400000000000001,
-   "share": null,
+   "mid": 0.7949999999999999,
+   "share": 1.0,
    "reward": 2.0181700921158394,
    "fills": 0,
    "q": "Will Perplexity's valuation hit (HIGH) $25B by December 31, 2027?"
@@ -31928,26 +31928,26 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.555,
-   "share": 0.04367895429347935,
-   "reward": 2.530367123492126,
+   "share": null,
+   "reward": 2.543805237755602,
    "fills": 0,
    "q": "Will Anduril's valuation hit (HIGH) $150B by December 31, 2027?"
   },
   "0x013e50d7bbd7e800b8f84b73d87f1a0353000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.21,
+   "mid": 0.22,
    "share": 1.0,
-   "reward": 2.9177047159108844,
+   "reward": 3.2735181370819046,
    "fills": 0,
    "q": "Will Anduril's valuation hit (LOW) $90B by December 31, 2027?"
   },
   "0xf7e8ff2152dafbb4d2d70b0d73d1eb6cdc3f2f0cadd0c71a7dd7ee35b87e1d93": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.675,
-   "share": 0.023750601095459917,
-   "reward": 0.38899619353942555,
+   "mid": 0.66,
+   "share": null,
+   "reward": 0.40834807740030704,
    "fills": 0,
    "q": "Will the next Russia-Ukraine senior diplomatic meeting take place in the UAE by "
   },
@@ -31955,17 +31955,17 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.16,
-   "share": 0.4309026007139208,
-   "reward": 0.7141582438364837,
+   "share": 0.3877925653969713,
+   "reward": 0.9057549703995377,
    "fills": 0,
    "q": "Will Jos\u00e9 Luis Rodr\u00edguez Zapatero be arrested before 2028?"
   },
   "0x012f9696dfdca55d0e5d71b82566b36c66000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.13,
-   "share": 0.2926913751298929,
-   "reward": 1.0912354848341161,
+   "mid": 0.125,
+   "share": null,
+   "reward": 1.1942031055294293,
    "fills": 0,
    "q": "Will Hasan Piker be arrested before 2028?"
   },
@@ -31973,7 +31973,7 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.075,
-   "share": 0.10209012927389151,
+   "share": null,
    "reward": 0.8532322802405419,
    "fills": 0,
    "q": "Will Bill Clinton be arrested before 2028?"
@@ -31981,9 +31981,9 @@
   "0x0118d24091cfcb25808e81723365417122000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.195,
-   "share": 0.8341559723593285,
-   "reward": 1.3209629438745885,
+   "mid": 0.2,
+   "share": 0.4248024291660803,
+   "reward": 1.6035712066189725,
    "fills": 0,
    "q": "Will Loretta Lynch be arrested before 2028?"
   },
@@ -31991,37 +31991,55 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.11,
-   "share": 0.03567357622324483,
-   "reward": 1.195787600113266,
+   "share": null,
+   "reward": 1.20903722567719,
    "fills": 0,
    "q": "Will Susan Rice be arrested before 2028?"
   },
   "0x0106ab70d67428dbcbf58ac4af6f3a6909000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.155,
-   "share": 0.09748995103581616,
-   "reward": 0.8963997497377592,
+   "mid": 0.11499999999999999,
+   "share": 1.0,
+   "reward": 1.0519491692897107,
    "fills": 0,
    "q": "Will Candace Owens be arrested before 2028?"
   },
   "0x010ad56b8cf28dce418614c0b1cadbe717000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.185,
-   "share": 0.7253218884120168,
-   "reward": 1.2021973130835295,
+   "mid": 0.195,
+   "share": 0.3275820182670587,
+   "reward": 1.4274342591208113,
    "fills": 0,
    "q": "Will Tom Homan be arrested before 2028?"
   },
   "0x01ebf517ba76de98d2279856aea9269ee2000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.155,
-   "share": 0.8341559723593289,
-   "reward": 1.3907465624809763,
+   "mid": 0.125,
+   "share": 1.0,
+   "reward": 1.6639739178716515,
    "fills": 0,
    "q": "Will Kash Patel be arrested before 2028?"
+  },
+  "0x026e9b5dcb7f7bf20b7b40b0d82c747b09008000000000000000000000000100": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.44499999999999995,
+   "share": 1.0,
+   "reward": 0.0,
+   "fills": 0,
+   "q": "Will Diego Lopes fight Arman Tsarukyan next?"
+  },
+  "0xfc3cf12febebabf90f9c8eb9e2729adec1825cdf2c7d6fb96181094c5e92423a": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.51,
+   "share": 1.0,
+   "reward": 0.0,
+   "fills": 0,
+   "q": "US x Cuba economic deal by March 31, 2027?"
   }
  },
  "history": [
@@ -154486,17 +154504,30 @@
    "w": 2995495
   },
   {
-   "ts": "2026-12-15T01:24:02.054827+00:00",
-   "dt_h": 0.08,
-   "reward_tick": 1.7435,
-   "reward_total": 76151.2,
+   "ts": "2026-12-15T01:29:17.381450+00:00",
+   "dt_h": 0.169,
+   "reward_tick": 3.6736,
+   "reward_total": 76153.14,
    "mm_value": -688.26,
-   "net": 75462.95,
-   "avg_share": 0.8184,
+   "net": 75464.88,
+   "avg_share": 0.8135,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2995496
+  },
+  {
+   "ts": "2026-12-15T01:34:16.900419+00:00",
+   "dt_h": 0.085,
+   "reward_tick": 1.9205,
+   "reward_total": 76155.06,
+   "mm_value": -688.26,
+   "net": 75466.8,
+   "avg_share": 0.9373,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2995497
   }
  ],
  "fills": [
@@ -160432,8 +160463,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 76151.20486930816,
- "last_ts": 1797297842.0548275,
+ "reward_total": 76155.05550975584,
+ "last_ts": 1797298456.9004192,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -160444,12 +160475,12 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-15T01:24:02.054827+00:00",
-  "dt_h": 0.029,
+  "ts": "2026-12-15T01:34:16.900419+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
-    "mid": 0.474,
+    "mid": 0.477,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -160503,8 +160534,8 @@
    },
    {
     "q": "Will Dune: Part Three win Best Sound at the 99th A",
-    "mid": 0.58,
-    "share": 1.0,
+    "mid": 0.605,
+    "share": 0.7984,
     "earned": 0.0,
     "inv": 0.0
    },
@@ -160532,7 +160563,7 @@
     "q": "Will any AI model reach 90% on HLE-Diamond by Marc",
     "mid": 0.48,
     "share": 1.0,
-    "earned": 0.0055,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
@@ -160544,9 +160575,9 @@
    },
    {
     "q": "Will an Anthropic AI model reach 1550 Overall Aren",
-    "mid": 0.454,
+    "mid": 0.485,
     "share": 1.0,
-    "earned": 0.0055,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
@@ -160560,77 +160591,77 @@
     "q": "Will Rafael Fiziev fight Dan Hooker next?",
     "mid": 0.436,
     "share": 1.0,
-    "earned": 0.0487,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Another critical Cloudflare incident by January 31",
-    "mid": 0.46,
+    "mid": 0.455,
     "share": 1.0,
-    "earned": 0.0018,
+    "earned": 0.001,
     "inv": 0.0
    },
    {
     "q": "Will Anglo American (AAL) Q4 2026 De Beers price p",
     "mid": 0.34,
     "share": 1.0,
-    "earned": 0.0012,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will Perplexity be acquired or acquihired before 2",
-    "mid": 0.44,
+    "mid": 0.445,
     "share": 1.0,
-    "earned": 0.0243,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will Santiago Abascal be the next Spanish Minister",
     "mid": 0.235,
     "share": 1.0,
-    "earned": 0.028,
+    "earned": 0.016,
     "inv": 0.0
    },
    {
     "q": "Will Mistral AI be acquired or acquihired before 2",
     "mid": 0.42,
     "share": 1.0,
-    "earned": 0.0243,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will Solana's cryptography be broken by December 3",
     "mid": 0.49,
     "share": 1.0,
-    "earned": 0.0243,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will Jorge Buxad\u00e9 be the next Spanish Minister of ",
-    "mid": 0.191,
+    "mid": 0.175,
     "share": 1.0,
-    "earned": 0.0207,
+    "earned": 0.0118,
     "inv": 0.0
    },
    {
     "q": "Ukraine election called by June 30, 2027?",
-    "mid": 0.178,
+    "mid": 0.18,
     "share": 1.0,
-    "earned": 0.0036,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "SCOTUS accepts sports event contract case by Janua",
     "mid": 0.5,
     "share": 0.6787,
-    "earned": 0.0004,
+    "earned": 0.0002,
     "inv": 0.0
    },
    {
     "q": "Will Cristiano Ronaldo join the Brasileirao next?",
-    "mid": 0.3,
+    "mid": 0.296,
     "share": 1.0,
-    "earned": 0.0182,
+    "earned": 0.0104,
     "inv": 0.0
    },
    {
@@ -160644,33 +160675,33 @@
     "q": "Will Marine Le Pen win the most votes in the first",
     "mid": 0.6,
     "share": 1.0,
-    "earned": 0.0012,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will no Constitutional Court ruling on Jo Hee-de\u2019s",
     "mid": 0.245,
     "share": 1.0,
-    "earned": 0.0304,
+    "earned": 0.0173,
     "inv": 0.0
    },
    {
     "q": "Will Chiang Wan-an be the next KMT Chairperson?",
-    "mid": 0.165,
+    "mid": 0.155,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Achille Lauro represent Italy at Eurovision 2",
-    "mid": 0.28,
+    "mid": 0.275,
     "share": 1.0,
-    "earned": 0.0073,
+    "earned": 0.0042,
     "inv": 0.0
    },
    {
     "q": "Will \"Dressmaker\" win Best Handheld Game at the 20",
-    "mid": 0.174,
+    "mid": 0.256,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -160686,120 +160717,104 @@
     "q": "Will Anduril's valuation hit (LOW) $100B by June 3",
     "mid": 0.32,
     "share": 1.0,
-    "earned": 0.0608,
+    "earned": 0.0347,
     "inv": 0.0
    },
    {
     "q": "Will Stripe's valuation hit (HIGH) $175B by June 3",
     "mid": 0.78,
     "share": 1.0,
-    "earned": 0.0608,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Anduril's valuation hit (HIGH) $150B by Decem",
-    "mid": 0.555,
-    "share": 0.0437,
-    "earned": 0.0027,
+    "earned": 0.0347,
     "inv": 0.0
    },
    {
     "q": "Will Anduril's valuation hit (LOW) $90B by Decembe",
-    "mid": 0.21,
+    "mid": 0.22,
     "share": 1.0,
-    "earned": 0.0608,
-    "inv": 0.0
-   },
-   {
-    "q": "Will the next Russia-Ukraine senior diplomatic mee",
-    "mid": 0.675,
-    "share": 0.0238,
-    "earned": 0.0028,
+    "earned": 0.0347,
     "inv": 0.0
    },
    {
     "q": "Will Jos\u00e9 Luis Rodr\u00edguez Zapatero be arrested befo",
     "mid": 0.16,
-    "share": 0.4309,
-    "earned": 0.0262,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Hasan Piker be arrested before 2028?",
-    "mid": 0.13,
-    "share": 0.2927,
-    "earned": 0.0178,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Bill Clinton be arrested before 2028?",
-    "mid": 0.075,
-    "share": 0.1021,
-    "earned": 0.0,
+    "share": 0.3878,
+    "earned": 0.0134,
     "inv": 0.0
    },
    {
     "q": "Will Loretta Lynch be arrested before 2028?",
-    "mid": 0.195,
-    "share": 0.8342,
-    "earned": 0.0507,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Susan Rice be arrested before 2028?",
-    "mid": 0.11,
-    "share": 0.0357,
-    "earned": 0.0022,
+    "mid": 0.2,
+    "share": 0.4248,
+    "earned": 0.0147,
     "inv": 0.0
    },
    {
     "q": "Will Candace Owens be arrested before 2028?",
-    "mid": 0.155,
-    "share": 0.0975,
-    "earned": 0.0059,
+    "mid": 0.115,
+    "share": 1.0,
+    "earned": 0.0347,
     "inv": 0.0
    },
    {
     "q": "Will Tom Homan be arrested before 2028?",
-    "mid": 0.185,
-    "share": 0.7253,
-    "earned": 0.0441,
+    "mid": 0.195,
+    "share": 0.3276,
+    "earned": 0.0114,
     "inv": 0.0
    },
    {
     "q": "Will Kash Patel be arrested before 2028?",
-    "mid": 0.155,
-    "share": 0.8342,
-    "earned": 0.0507,
+    "mid": 0.125,
+    "share": 1.0,
+    "earned": 0.0347,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Dario Amodei be the Financial Times Person of",
+    "mid": 0.44,
+    "share": 1.0,
+    "earned": 0.0,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Diego Lopes fight Arman Tsarukyan next?",
+    "mid": 0.445,
+    "share": 1.0,
+    "earned": 0.0,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Perplexity's valuation hit (HIGH) $25B by Dec",
+    "mid": 0.795,
+    "share": 1.0,
+    "earned": 0.0,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Winston Peters be the next New Zealand Minist",
+    "mid": 0.47,
+    "share": 1.0,
+    "earned": 0.0,
+    "inv": 0.0
+   },
+   {
+    "q": "US x Cuba economic deal by March 31, 2027?",
+    "mid": 0.51,
+    "share": 1.0,
+    "earned": 0.0,
     "inv": 0.0
    }
   ],
-  "reward_tick": 0.6312,
-  "reward_total": 76151.2,
+  "reward_tick": 0.3529,
+  "reward_total": 76155.06,
   "mm_value": -688.26,
-  "net": 75462.95,
-  "avg_share": 0.8184,
+  "net": 75466.8,
+  "avg_share": 0.9373,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-24T01:16:22.540807+00:00",
-   "swapped": 4,
-   "out": [
-    "Will Chinggis Warriors qualify to the Playoffs at ",
-    "Will the 5-year Treasury yield hit 5.05% before 20",
-    "Will the 7-day average ship traffic through the Ma",
-    "Will CaseOh be the next of these streamers to fini"
-   ],
-   "in": [
-    "Will Mexico GDP growth in Q4 2026 be less than 1.5",
-    "Will the 7-day average ship traffic through the Pa",
-    "Will the 7-day average ship traffic through the Ba",
-    "Will Mexico GDP growth in Q4 2026 be between 2.5% "
-   ]
-  },
   {
    "ts": "2026-11-24T02:16:28.411403+00:00",
    "swapped": 7,
@@ -168699,7 +168714,25 @@
     "Will Tom Homan be arrested before 2028?",
     "Will Kash Patel be arrested before 2028?"
    ]
+  },
+  {
+   "ts": "2026-12-15T01:34:16.900419+00:00",
+   "swapped": 5,
+   "out": [
+    "Will Anduril's valuation hit (HIGH) $150B by Decem",
+    "Will Susan Rice be arrested before 2028?",
+    "Will Bill Clinton be arrested before 2028?",
+    "Will the next Russia-Ukraine senior diplomatic mee",
+    "Will Hasan Piker be arrested before 2028?"
+   ],
+   "in": [
+    "Will Dario Amodei be the Financial Times Person of",
+    "Will Diego Lopes fight Arman Tsarukyan next?",
+    "Will Perplexity's valuation hit (HIGH) $25B by Dec",
+    "Will Winston Peters be the next New Zealand Minist",
+    "US x Cuba economic deal by March 31, 2027?"
+   ]
   }
  ],
- "reviewed_at": 1797294853.1040573
+ "reviewed_at": 1797298456.9004192
 }

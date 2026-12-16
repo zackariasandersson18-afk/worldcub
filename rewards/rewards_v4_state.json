@@ -499,21 +499,6 @@
    "rate0": 40.0
   },
   {
-   "cond": "0x0264dd29fe87719f86390ef31c2346ca69008000000000000000000000000200",
-   "question": "Will Luigi Mangione be sentenced to between 40 and 55 years in federal prison?",
-   "yes": "1082836821749865725450661598733339796432129247466719285801577034994413470208",
-   "no": "1082836821749865725450661598733339796432129247466719285801577034994413470209",
-   "rate": 8.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 65.0,
-   "end": "2027-07-01T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 65.0
-  },
-  {
    "cond": "0x012b471a2882924ce425be531c8f1881e5000000000000000000000000000000",
    "question": "By Dec 31, 2027: \u2191 20%",
    "yes": "528778001584178050954527685909804831216573948709159853270884920055629348864",
@@ -784,19 +769,34 @@
    "rate0": 34.0
   },
   {
-   "cond": "0x0203cab2c498f654b9ba8dd0e90b57c187008000000000000000000000000100",
-   "question": "Will Francisco Conde be the next Spanish Minister of Economy?",
-   "yes": "911325210697560555239246512089744666345045919044569960778795407748167106816",
-   "no": "911325210697560555239246512089744666345045919044569960778795407748167106817",
-   "rate": 28.0,
+   "cond": "0x01d0f867b63a431da12ff1c64ab4b9057d000000000000000000000000000000",
+   "question": "Bird flu (HPAI) confirmed in an Iowa commercial flock by February 28, 2027?",
+   "yes": "821531467216485855857614533226304186326211414961765196580942392841188933632",
+   "no": "821531467216485855857614533226304186326211414961765196580942392841188933633",
+   "rate": 100.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.7,
+   "est_reward_day": 88.22669562312062,
+   "end": "2027-03-01T04:59:00Z",
+   "share0": 0.8822669562312062,
+   "rate0": 100.0
+  },
+  {
+   "cond": "0x02f87f4711023671b0d8bc3ab8324deb25000900000000000000000000000300",
+   "question": "Will the total domestic gross for \"Dune: Part Three\" be between $275M and $300M by January 31?",
+   "yes": "1343682206965047058727021154822193045632021220663122641302591132092275360512",
+   "no": "1343682206965047058727021154822193045632021220663122641302591132092275360513",
+   "rate": 77.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
    "collateral": 18.700000000000003,
-   "est_reward_day": 33.0,
-   "end": "2027-04-01T03:59:00Z",
+   "est_reward_day": 77.0,
+   "end": "2027-02-01T04:59:00Z",
    "share0": 1.0,
-   "rate0": 33.0
+   "rate0": 77.0
   }
  ],
  "positions": {
@@ -2438,9 +2438,9 @@
   "0x4469dd2f835d3d650aa7b1ed413ff3fabe256d029464076fd123a93c4d507d40": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.8049999999999999,
+   "mid": 0.8025,
    "share": 1.0,
-   "reward": 10.90232371603334,
+   "reward": 11.193486143630915,
    "fills": 0,
    "q": "Will Morocco win AFCON 2027 qualifying Group A?"
   },
@@ -3484,7 +3484,7 @@
    "cash": 0.0,
    "mid": 0.7835,
    "share": 1.0,
-   "reward": 50.257980336434315,
+   "reward": 50.483631217822435,
    "fills": 0,
    "q": "Will Caio Borralho fight Gregory Rodrigues next?"
   },
@@ -4523,7 +4523,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.479,
+   "mid": 0.4785,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -7442,7 +7442,7 @@
    "cash": -0.049999999999998934,
    "mid": 0.22499999999999998,
    "share": 1.0,
-   "reward": 38.89893411995288,
+   "reward": 39.14642218341081,
    "fills": 1,
    "q": "Will Mike Malott fight Jack Della Maddalena next?",
    "closed_at": 0.35
@@ -16024,7 +16024,7 @@
   "0x8ea966333094c05db58c2c5af2a21262aad3d3ea3ecae518fa671366978841d2": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.27,
+   "mid": 0.26,
    "share": 1.0,
    "reward": 101.06796161997823,
    "fills": 0,
@@ -25366,9 +25366,9 @@
   "0x9b05b9b5a10ba924d028a372bd6664bcb8183fb3c580caeabffd0a8f021278fb": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.3215,
-   "share": 0.6844687955131243,
-   "reward": 11.050911021837795,
+   "mid": 0.3155,
+   "share": 0.035714677277569114,
+   "reward": 11.117409947598981,
    "fills": 0,
    "q": "Will \"Avengers: Doomsday\" not reach $1B domestic box office by January 31?"
   },
@@ -25420,9 +25420,9 @@
   "0x1c910fcfd0880452036bf35bc69793e2f4f46daa46060a2d0ac9d76df0adf2ac": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.401,
+   "mid": 0.4,
    "share": 1.0,
-   "reward": 11.50808301671512,
+   "reward": 12.265105328468817,
    "fills": 0,
    "q": "Will \"Avengers: Doomsday\" reach $1B domestic box office by January 15?"
   },
@@ -27311,8 +27311,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.2505,
-   "share": 0.8503690601721168,
-   "reward": 18.5477981641315,
+   "share": 0.8304780939535126,
+   "reward": 18.584084908566382,
    "fills": 0,
    "q": "Will between 188 and 189 Deputies vote \u201cYes\u201d in Feij\u00f3o\u2019s first investiture vote?"
   },
@@ -28527,7 +28527,7 @@
    "cash": 0.0,
    "mid": 0.2995,
    "share": 1.0,
-   "reward": 16.6201776402112,
+   "reward": 16.62745670090114,
    "fills": 0,
    "q": "Will Cayetana \u00c1lvarez de Toledo be the next Spanish Minister of Foreign Affairs?"
   },
@@ -28536,7 +28536,7 @@
    "cash": 0.0,
    "mid": 0.49,
    "share": 1.0,
-   "reward": 73.17558229998495,
+   "reward": 73.20833807308968,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
@@ -28624,9 +28624,9 @@
   "0x011a3fa342540117a476d35c55af5ed6c3000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.669,
+   "mid": 0.5955,
    "share": 1.0,
-   "reward": 71.70622804539268,
+   "reward": 71.72499943145229,
    "fills": 0,
    "q": "Will an Anthropic AI model reach 1550 Overall Arena Score by March 31, 2027?"
   },
@@ -29571,7 +29571,7 @@
    "cash": 0.0,
    "mid": 0.5449999999999999,
    "share": 1.0,
-   "reward": 22.522780485098522,
+   "reward": 22.533699076133427,
    "fills": 0,
    "q": "Another critical Cloudflare incident by January 31, 2027?"
   },
@@ -30298,9 +30298,9 @@
   "0x01cdabaf42b1b4b4357e32502cabe13231000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.7250000000000001,
+   "mid": 0.7350000000000001,
    "share": 1.0,
-   "reward": 14.254657343758106,
+   "reward": 14.618610378255077,
    "fills": 0,
    "q": "Cho Jung-tai announced resignation or removal by June 30, 2027?"
   },
@@ -30325,9 +30325,9 @@
   "0x01374ed3cd127f4839d78d7ba27cee1382000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.73,
+   "mid": 0.7050000000000001,
    "share": 1.0,
-   "reward": 50.993246652877275,
+   "reward": 51.32232801602543,
    "fills": 0,
    "q": "Cho Jung-tai announced resignation or removal by March 31, 2027?"
   },
@@ -30622,9 +30622,9 @@
   "0x02eb55f925b8f738a8fbc3c62ece239708008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.43499999999999994,
-   "share": 1.0,
-   "reward": 104.75547087119052,
+   "mid": 0.435,
+   "share": 0.012345621293026306,
+   "reward": 104.81759629755531,
    "fills": 0,
    "q": "Will Winston Peters be the next New Zealand Minister of Foreign Affairs?"
   },
@@ -30633,7 +30633,7 @@
    "cash": 0.0,
    "mid": 0.345,
    "share": 1.0,
-   "reward": 19.69198553325838,
+   "reward": 19.975868900166013,
    "fills": 0,
    "q": "Will Cuca Gamarra be the next Spanish Minister of the Interior?"
   },
@@ -30812,8 +30812,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.25,
-   "share": 0.020324451553034334,
-   "reward": 20.364197180301417,
+   "share": null,
+   "reward": 20.36470227309098,
    "fills": 0,
    "q": "Will Francisco Conde be the next Spanish Minister of Economy?"
   },
@@ -30822,7 +30822,7 @@
    "cash": 0.0,
    "mid": 0.33999999999999997,
    "share": 1.0,
-   "reward": 4.00939281417032,
+   "reward": 4.016671874860259,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $85?"
   },
@@ -31414,9 +31414,9 @@
   "0x025238260dd7158c541db56247a5c55eba008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.32,
+   "mid": 0.35500000000000004,
    "share": 1.0,
-   "reward": 8.481913579922223,
+   "reward": 8.6819769529934,
    "fills": 0,
    "q": "Will \"Mewgenics\" win Defies Description at the 2026 Steam Awards?"
   },
@@ -31542,7 +31542,7 @@
    "cash": 0.0,
    "mid": 0.21600000000000003,
    "share": 1.0,
-   "reward": 5.9329463487366985,
+   "reward": 5.954783530806515,
    "fills": 0,
    "q": "Ukraine election called by June 30, 2027?"
   },
@@ -31686,7 +31686,7 @@
    "cash": 0.0,
    "mid": 0.36,
    "share": 1.0,
-   "reward": 8.13598042869133,
+   "reward": 8.186933853520907,
    "fills": 0,
    "q": "Will Achille Lauro represent Italy at Eurovision 2027?"
   },
@@ -31702,9 +31702,9 @@
   "0x02f87f4711023671b0d8bc3ab8324deb25000900000000000000000000000300": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.2125,
-   "share": null,
-   "reward": 1.7158189878168888,
+   "mid": 0.387,
+   "share": 1.0,
+   "reward": 2.143649938382249,
    "fills": 0,
    "q": "Will the total domestic gross for \"Dune: Part Three\" be between $275M and $300M "
   },
@@ -32080,9 +32080,9 @@
   "0xb2c5fe4e043315248a44f2b73b0ff2f3c2408f24d1aa9272d1055b6166da8a43": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.34,
+   "mid": 0.325,
    "share": 1.0,
-   "reward": 41.58333577811716,
+   "reward": 41.84674690950797,
    "fills": 0,
    "q": "Will Jensen Huang be arrested by June 30, 2027?"
   },
@@ -32091,7 +32091,7 @@
    "cash": 0.0,
    "mid": 0.355,
    "share": 1.0,
-   "reward": 43.10612256383454,
+   "reward": 43.39728499143211,
    "fills": 0,
    "q": "Will Jensen Huang be arrested by December 31, 2027?"
   },
@@ -32278,9 +32278,9 @@
   "0x0189f71f1b73d4fb86ca6418802ec33c45000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.20500000000000002,
+   "mid": 0.199,
    "share": 1.0,
-   "reward": 35.78896319604029,
+   "reward": 36.15291623053726,
    "fills": 0,
    "q": "Will Databricks' valuation hit (HIGH) $300B by June 30, 2027?"
   },
@@ -32397,7 +32397,7 @@
    "cash": 0.0,
    "mid": 0.22999999999999998,
    "share": 1.0,
-   "reward": 3.0582107721360505,
+   "reward": 3.342094139043687,
    "fills": 0,
    "q": "Will the 2027 French presidential election be scheduled for April 18 and May 2, "
   },
@@ -32433,7 +32433,7 @@
    "cash": 0.0,
    "mid": 0.48,
    "share": 1.0,
-   "reward": 14.458194536081809,
+   "reward": 14.749356963679384,
    "fills": 0,
    "q": "By Dec 31, 2027: \u2191 40%"
   },
@@ -32468,7 +32468,7 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.06,
-   "share": 0.07751047826835837,
+   "share": null,
    "reward": 11.935665025932623,
    "fills": 0,
    "q": "Will Luigi Mangione be sentenced to between 40 and 55 years in federal prison?"
@@ -32530,9 +32530,9 @@
   "0x012b471a2882924ce425be531c8f1881e5000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.595,
-   "share": 0.7984251968503943,
-   "reward": 7.080287131937711,
+   "mid": 0.6,
+   "share": 0.8751035625517819,
+   "reward": 7.095518451626204,
    "fills": 0,
    "q": "By Dec 31, 2027: \u2191 20%"
   },
@@ -32541,7 +32541,7 @@
    "cash": 0.0,
    "mid": 0.625,
    "share": 1.0,
-   "reward": 7.293111192258432,
+   "reward": 7.584273619856007,
    "fills": 0,
    "q": "By Jun 30, 2027: \u2191 10%"
   },
@@ -32558,8 +32558,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.355,
-   "share": 0.5678000268781067,
-   "reward": 2.464318131131459,
+   "share": 0.5134281200631899,
+   "reward": 2.5733376413159843,
    "fills": 0,
    "q": "By Jun 30, 2027: \u2191 40%"
   },
@@ -32568,7 +32568,7 @@
    "cash": 0.0,
    "mid": 0.22499999999999998,
    "share": 1.0,
-   "reward": 9.541357681842305,
+   "reward": 9.781566684610302,
    "fills": 0,
    "q": "Will Diego Lopes fight Paddy Pimblett next?"
   },
@@ -32577,7 +32577,7 @@
    "cash": 0.0,
    "mid": 0.785,
    "share": 1.0,
-   "reward": 8.684582586752047,
+   "reward": 8.902954407450228,
    "fills": 0,
    "q": "US Enacts TRACE Act by December 31, 2027?"
   },
@@ -32611,18 +32611,18 @@
   "0x01d0f867b63a431da12ff1c64ab4b9057d000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.5249999999999999,
-   "share": null,
-   "reward": 5.90692664815335,
+   "mid": 0.435,
+   "share": 0.580341199417598,
+   "reward": 6.313225292088753,
    "fills": 0,
    "q": "Bird flu (HPAI) confirmed in an Iowa commercial flock by February 28, 2027?"
   },
   "0x02a2d3592e1a2cf785c771fc7119f7ce19008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.635,
+   "mid": 0.625,
    "share": 1.0,
-   "reward": 5.449709193881032,
+   "reward": 5.762708803548425,
    "fills": 0,
    "q": "Will no Politburo member be purged by June 30, 2027?"
   },
@@ -32640,7 +32640,7 @@
    "cash": 0.0,
    "mid": 0.47,
    "share": 1.0,
-   "reward": 3.725107560224002,
+   "reward": 3.943479380922184,
    "fills": 0,
    "q": "US Enacts TRACE Act by June 30, 2027?"
   },
@@ -32656,9 +32656,9 @@
   "0x01ffef0c928d0fbac786fb51860afa5906000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.71,
+   "mid": 0.7150000000000001,
    "share": 1.0,
-   "reward": 3.4606685515781646,
+   "reward": 3.602973593594286,
    "fills": 0,
    "q": "Anthropic voice computer control released by December 31, 2027?"
   }
@@ -157504,17 +157504,30 @@
    "w": 2995678
   },
   {
-   "ts": "2026-12-16T07:51:03.381281+00:00",
-   "dt_h": 0.025,
-   "reward_tick": 1.0026,
-   "reward_total": 77270.02,
+   "ts": "2026-12-16T07:59:32.299996+00:00",
+   "dt_h": 0.169,
+   "reward_tick": 6.5571,
+   "reward_total": 77275.58,
    "mm_value": -688.26,
-   "net": 76581.77,
-   "avg_share": 0.921,
+   "net": 76587.32,
+   "avg_share": 0.9112,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2995679
+  },
+  {
+   "ts": "2026-12-16T08:01:32.292125+00:00",
+   "dt_h": 0.034,
+   "reward_tick": 1.3346,
+   "reward_total": 77276.91,
+   "mm_value": -688.26,
+   "net": 76588.66,
+   "avg_share": 0.917,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2995680
   }
  ],
  "fills": [
@@ -163450,8 +163463,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 77270.02233867413,
- "last_ts": 1797407463.3812811,
+ "reward_total": 77276.91122669958,
+ "last_ts": 1797408092.2921247,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -163462,12 +163475,12 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-16T07:51:03.381281+00:00",
-  "dt_h": 0.025,
+  "ts": "2026-12-16T08:01:32.292125+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
-    "mid": 0.479,
+    "mid": 0.478,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -163482,7 +163495,7 @@
    },
    {
     "q": "Will Marine Le Pen hit 42% in any poll before the ",
-    "mid": 0.27,
+    "mid": 0.26,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -163543,7 +163556,7 @@
     "q": "Will any AI model reach 90% on HLE-Diamond by Marc",
     "mid": 0.49,
     "share": 1.0,
-    "earned": 0.0047,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
@@ -163555,9 +163568,9 @@
    },
    {
     "q": "Will an Anthropic AI model reach 1550 Overall Aren",
-    "mid": 0.669,
+    "mid": 0.596,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
@@ -163571,28 +163584,28 @@
     "q": "Another critical Cloudflare incident by January 31",
     "mid": 0.545,
     "share": 1.0,
-    "earned": 0.0016,
+    "earned": 0.001,
     "inv": 0.0
    },
    {
     "q": "Will Anglo American (AAL) Q4 2026 De Beers price p",
     "mid": 0.34,
     "share": 1.0,
-    "earned": 0.0011,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Ukraine election called by June 30, 2027?",
     "mid": 0.216,
     "share": 1.0,
-    "earned": 0.0032,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Achille Lauro represent Italy at Eurovision 2",
     "mid": 0.36,
     "share": 1.0,
-    "earned": 0.0074,
+    "earned": 0.0049,
     "inv": 0.0
    },
    {
@@ -163604,214 +163617,204 @@
    },
    {
     "q": "Will Jensen Huang be arrested by June 30, 2027?",
-    "mid": 0.34,
+    "mid": 0.325,
     "share": 1.0,
-    "earned": 0.0422,
+    "earned": 0.0278,
     "inv": 0.0
    },
    {
     "q": "Will Jensen Huang be arrested by December 31, 2027",
     "mid": 0.355,
     "share": 1.0,
-    "earned": 0.0422,
+    "earned": 0.0278,
     "inv": 0.0
    },
    {
     "q": "Will Cayetana \u00c1lvarez de Toledo be the next Spanis",
     "mid": 0.299,
     "share": 1.0,
-    "earned": 0.0011,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will Caio Borralho fight Gregory Rodrigues next?",
     "mid": 0.783,
     "share": 1.0,
-    "earned": 0.0327,
+    "earned": 0.0215,
     "inv": 0.0
    },
    {
     "q": "Will Databricks' valuation hit (HIGH) $300B by Jun",
-    "mid": 0.205,
+    "mid": 0.199,
     "share": 1.0,
-    "earned": 0.0528,
+    "earned": 0.0347,
     "inv": 0.0
    },
    {
     "q": "Will Cuca Gamarra be the next Spanish Minister of ",
     "mid": 0.345,
     "share": 1.0,
-    "earned": 0.0412,
+    "earned": 0.0271,
     "inv": 0.0
    },
    {
     "q": "By Dec 31, 2027: \u2191 40%",
     "mid": 0.48,
     "share": 1.0,
-    "earned": 0.0422,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Luigi Mangione be sentenced to between 40 and",
-    "mid": 0.06,
-    "share": 0.0775,
-    "earned": 0.0,
+    "earned": 0.0278,
     "inv": 0.0
    },
    {
     "q": "By Dec 31, 2027: \u2191 20%",
-    "mid": 0.595,
-    "share": 0.7984,
-    "earned": 0.0025,
+    "mid": 0.6,
+    "share": 0.8751,
+    "earned": 0.0015,
     "inv": 0.0
    },
    {
     "q": "Will between 188 and 189 Deputies vote \u201cYes\u201d in Fe",
     "mid": 0.251,
-    "share": 0.8504,
-    "earned": 0.0054,
+    "share": 0.8305,
+    "earned": 0.0035,
     "inv": 0.0
    },
    {
     "q": "By Jun 30, 2027: \u2191 40%",
     "mid": 0.355,
-    "share": 0.5678,
-    "earned": 0.0217,
+    "share": 0.5134,
+    "earned": 0.0143,
     "inv": 0.0
    },
    {
     "q": "Will Diego Lopes fight Paddy Pimblett next?",
     "mid": 0.225,
     "share": 1.0,
-    "earned": 0.0348,
+    "earned": 0.0229,
     "inv": 0.0
    },
    {
     "q": "US Enacts TRACE Act by December 31, 2027?",
     "mid": 0.785,
     "share": 1.0,
-    "earned": 0.0317,
+    "earned": 0.0208,
     "inv": 0.0
    },
    {
     "q": "Will \"Mewgenics\" win Defies Description at the 202",
-    "mid": 0.32,
+    "mid": 0.355,
     "share": 1.0,
-    "earned": 0.0338,
+    "earned": 0.0222,
     "inv": 0.0
    },
    {
     "q": "Will Winston Peters be the next New Zealand Minist",
     "mid": 0.435,
-    "share": 1.0,
-    "earned": 0.0559,
+    "share": 0.0123,
+    "earned": 0.0004,
     "inv": 0.0
    },
    {
     "q": "Will no Politburo member be purged by June 30, 202",
-    "mid": 0.635,
+    "mid": 0.625,
     "share": 1.0,
-    "earned": 0.0454,
+    "earned": 0.0299,
     "inv": 0.0
    },
    {
     "q": "Will Morocco win AFCON 2027 qualifying Group A?",
-    "mid": 0.805,
+    "mid": 0.802,
     "share": 1.0,
-    "earned": 0.0422,
+    "earned": 0.0278,
     "inv": 0.0
    },
    {
     "q": "US Enacts TRACE Act by June 30, 2027?",
     "mid": 0.47,
     "share": 1.0,
-    "earned": 0.0317,
+    "earned": 0.0208,
     "inv": 0.0
    },
    {
     "q": "Anthropic voice computer control released by Decem",
-    "mid": 0.71,
+    "mid": 0.715,
     "share": 1.0,
-    "earned": 0.0317,
+    "earned": 0.0208,
     "inv": 0.0
    },
    {
     "q": "Will the 2027 French presidential election be sche",
     "mid": 0.23,
     "share": 1.0,
-    "earned": 0.0412,
+    "earned": 0.0271,
     "inv": 0.0
    },
    {
     "q": "Will \"Avengers: Doomsday\" reach $1B domestic box o",
-    "mid": 0.401,
+    "mid": 0.4,
     "share": 1.0,
-    "earned": 0.1098,
+    "earned": 0.0723,
     "inv": 0.0
    },
    {
     "q": "Will \"Avengers: Doomsday\" not reach $1B domestic b",
-    "mid": 0.322,
-    "share": 0.6845,
-    "earned": 0.0585,
+    "mid": 0.316,
+    "share": 0.0357,
+    "earned": 0.002,
     "inv": 0.0
    },
    {
     "q": "Cho Jung-tai announced resignation or removal by M",
-    "mid": 0.73,
+    "mid": 0.705,
     "share": 1.0,
-    "earned": 0.0528,
+    "earned": 0.0347,
     "inv": 0.0
    },
    {
     "q": "Cho Jung-tai announced resignation or removal by J",
-    "mid": 0.725,
+    "mid": 0.735,
     "share": 1.0,
-    "earned": 0.0528,
+    "earned": 0.0347,
     "inv": 0.0
    },
    {
     "q": "By Jun 30, 2027: \u2191 10%",
     "mid": 0.625,
     "share": 1.0,
-    "earned": 0.0422,
+    "earned": 0.0278,
     "inv": 0.0
    },
    {
     "q": "Will Mike Malott fight Jack Della Maddalena next?",
     "mid": 0.225,
     "share": 1.0,
-    "earned": 0.0359,
+    "earned": 0.0236,
     "inv": 0.0
    },
    {
-    "q": "Will Francisco Conde be the next Spanish Minister ",
-    "mid": 0.25,
-    "share": 0.0203,
-    "earned": 0.0004,
+    "q": "Bird flu (HPAI) confirmed in an Iowa commercial fl",
+    "mid": 0.435,
+    "share": 0.5803,
+    "earned": 0.0403,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the total domestic gross for \"Dune: Part Thre",
+    "mid": 0.387,
+    "share": 1.0,
+    "earned": 0.0535,
     "inv": 0.0
    }
   ],
-  "reward_tick": 1.0026,
-  "reward_total": 77270.02,
+  "reward_tick": 0.6835,
+  "reward_total": 77276.91,
   "mm_value": -688.26,
-  "net": 76581.77,
-  "avg_share": 0.921,
+  "net": 76588.66,
+  "avg_share": 0.917,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-25T07:33:03.669127+00:00",
-   "swapped": 1,
-   "out": [
-    "Will the 7-day average ship traffic through the Ma"
-   ],
-   "in": [
-    "Will the 2-year Treasury yield hit 5.10% before 20"
-   ]
-  },
   {
    "ts": "2026-11-25T08:34:00.897758+00:00",
    "swapped": 4,
@@ -171693,7 +171696,19 @@
     "Will Mike Malott fight Jack Della Maddalena next?",
     "Will Francisco Conde be the next Spanish Minister "
    ]
+  },
+  {
+   "ts": "2026-12-16T07:53:32.232461+00:00",
+   "swapped": 2,
+   "out": [
+    "Will Francisco Conde be the next Spanish Minister ",
+    "Will Luigi Mangione be sentenced to between 40 and"
+   ],
+   "in": [
+    "Bird flu (HPAI) confirmed in an Iowa commercial fl",
+    "Will the total domestic gross for \"Dune: Part Thre"
+   ]
   }
  ],
- "reviewed_at": 1797404012.1186721
+ "reviewed_at": 1797407612.2324607
 }

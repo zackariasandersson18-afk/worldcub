@@ -604,21 +604,6 @@
    "rate0": 40.0
   },
   {
-   "cond": "0x610a76882648a656f41ddb6f3cd97952851ea462b066d09f2d35204694463f6c",
-   "question": "Will the 10-year Japanese government bond yield on the last reported day of 2026 be between 2.6% and 2.8%?",
-   "yes": "39853422442981671933382212391593676476366305886323263872601981545443428193005",
-   "no": "40969337130012355778317150611726649915290912738022456857879924471711151769253",
-   "rate": 151.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 86.34517766497503,
-   "end": "2027-02-01T04:59:00Z",
-   "share0": 0.6492118621426693,
-   "rate0": 133.0
-  },
-  {
    "cond": "0x023bf3ac6343c9d238eacb2394fe8eca2d008000000000000000000000000100",
    "question": "Will \"Godzilla x Kong: Supernova\" Opening Weekend Box Office be between 50m and 60m?",
    "yes": "1010551445915357699758611129094913194177301077636091454142851468816013066496",
@@ -632,21 +617,6 @@
    "end": "2027-03-28T12:00:00Z",
    "share0": 1.0,
    "rate0": 49.0
-  },
-  {
-   "cond": "0x0175b8cefef4d6d37660f4606de14c172b000000000000000000000000000000",
-   "question": "Will NVIDIA close above its Jensen-return close by February 26, 2027?",
-   "yes": "660309457089203325625950231181844015282560809328250663784000255082727735296",
-   "no": "660309457089203325625950231181844015282560809328250663784000255082727735297",
-   "rate": 50.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 50.0,
-   "end": "2027-02-27T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 50.0
   },
   {
    "cond": "0x02d092518c9a179c8b445e693abe35ad43008000000000000000000000000300",
@@ -724,36 +694,6 @@
    "rate0": 100.0
   },
   {
-   "cond": "0x81a9a0617982517e8c9adce29ddead9272c7cb3f113eccc9111daf66fa0514b1",
-   "question": "Will the Bank of Russia make no change to the key rate at the February meeting?",
-   "yes": "74690223030553516172994131411972971784173090617380770090660503048202633722166",
-   "no": "78456940686006377887603912861837065941538023859882711047827573449002779048676",
-   "rate": 126.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 108.0,
-   "end": "2027-02-12T23:59:00Z",
-   "share0": 1.0,
-   "rate0": 108.0
-  },
-  {
-   "cond": "0x2252e9b137560e9282281137b7c6ee0ee1cd7505d8efefa3011e86ea243e8f20",
-   "question": "Will the Bank of Russia decrease the key rate by 25 bps at the February meeting?",
-   "yes": "100131215114132301379084801226799361198151872670594608210527875768735427060261",
-   "no": "70448187333380320944626628432352966521957786851905421360159044988062256330345",
-   "rate": 42.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 66.0,
-   "end": "2027-02-12T23:59:00Z",
-   "share0": 1.0,
-   "rate0": 66.0
-  },
-  {
    "cond": "0x02051d10115f4c942b471792903e5b8c4d008000000000000000000000000200",
    "question": "Will the Reserve Bank of New Zealand make no change to the official cash rate at the May meeting?",
    "yes": "913660516323141048120074668934506387447570483754894847996657354532305502720",
@@ -797,6 +737,66 @@
    "end": "2027-04-18T23:59:00Z",
    "share0": 1.0,
    "rate0": 60.0
+  },
+  {
+   "cond": "0x0250b8a4d4ee1486a1a0c5201f770c390f008000000000000000000000000000",
+   "question": "Will \"Big Walk\" win Sit Back and Relax at the 2026 Steam Awards?",
+   "yes": "1047247827532012738305486724073965155547656411293337418122206342467410722816",
+   "no": "1047247827532012738305486724073965155547656411293337418122206342467410722817",
+   "rate": 100.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.7,
+   "est_reward_day": 100.0,
+   "end": "2027-02-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 100.0
+  },
+  {
+   "cond": "0x02e31a8b5482556f83b9ca6314a8f3899a008000000000000000000000000000",
+   "question": "Will \"How to Fish\" win Better With Friends at the 2026 Steam Awards?",
+   "yes": "1305883182608677996153164991832113952172501281362340253433684332088840421376",
+   "no": "1305883182608677996153164991832113952172501281362340253433684332088840421377",
+   "rate": 90.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.7,
+   "est_reward_day": 90.0,
+   "end": "2027-02-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 90.0
+  },
+  {
+   "cond": "0x02cd28ce1561faf132cae999fc102ceafe008000000000000000000000000000",
+   "question": "Will Mike Lawler be the next nominee for US Ambassador to the UN?",
+   "yes": "1267110971300851478987274132204341099816682545411290727851690020581972901888",
+   "no": "1267110971300851478987274132204341099816682545411290727851690020581972901889",
+   "rate": 70.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 70.0,
+   "end": "2029-01-20T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 70.0
+  },
+  {
+   "cond": "0x020d05256c8a7118c1389f82cbc76e4d35008000000000000000000000000200",
+   "question": "Will the ECB make no change to the deposit facility rate at the April meeting?",
+   "yes": "927630226689091557242811096067996585173027424790114541940201304156209676800",
+   "no": "927630226689091557242811096067996585173027424790114541940201304156209676801",
+   "rate": 63.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.1,
+   "est_reward_day": 63.0,
+   "end": "2027-04-29T23:59:00Z",
+   "share0": 1.0,
+   "rate0": 63.0
   }
  ],
  "positions": {
@@ -4523,7 +4523,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.484,
+   "mid": 0.4835,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -14818,9 +14818,9 @@
   "0x2252e9b137560e9282281137b7c6ee0ee1cd7505d8efefa3011e86ea243e8f20": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.19,
-   "share": 0.05108175603521482,
-   "reward": 242.6660858347909,
+   "mid": 0.195,
+   "share": null,
+   "reward": 242.6680913767651,
    "fills": 0,
    "q": "Will the Bank of Russia decrease the key rate by 25 bps at the February meeting?"
   },
@@ -15790,9 +15790,9 @@
   "0x81a9a0617982517e8c9adce29ddead9272c7cb3f113eccc9111daf66fa0514b1": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.325,
-   "share": 1.0,
-   "reward": 96.25485836944212,
+   "mid": 0.55,
+   "share": null,
+   "reward": 96.26957629259294,
    "fills": 0,
    "q": "Will the Bank of Russia make no change to the key rate at the February meeting?"
   },
@@ -16024,7 +16024,7 @@
   "0x8ea966333094c05db58c2c5af2a21262aad3d3ea3ecae518fa671366978841d2": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.27,
+   "mid": 0.26,
    "share": 1.0,
    "reward": 101.06796161997823,
    "fills": 0,
@@ -27940,9 +27940,9 @@
   "0x020d05256c8a7118c1389f82cbc76e4d35008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.675,
-   "share": null,
-   "reward": 5.729952083154119,
+   "mid": 0.36,
+   "share": 1.0,
+   "reward": 5.773622585583326,
    "fills": 0,
    "q": "Will the ECB make no change to the deposit facility rate at the April meeting?"
   },
@@ -28039,9 +28039,9 @@
   "0x02e72103a4279011127831f1fa95da0bfa008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.41000000000000003,
+   "mid": 0.395,
    "share": 1.0,
-   "reward": 94.56344655016993,
+   "reward": 94.73950302958423,
    "fills": 0,
    "q": "Will Yuji Kuroiwa win the 2027 Kanagawa gubernatorial election?"
   },
@@ -28536,7 +28536,7 @@
    "cash": 0.0,
    "mid": 0.5,
    "share": 1.0,
-   "reward": 79.55225011847426,
+   "reward": 79.56331029019763,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
@@ -28624,9 +28624,9 @@
   "0x011a3fa342540117a476d35c55af5ed6c3000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.503,
+   "mid": 0.506,
    "share": 1.0,
-   "reward": 76.33894209258868,
+   "reward": 76.34519904434049,
    "fills": 0,
    "q": "Will an Anthropic AI model reach 1550 Overall Arena Score by March 31, 2027?"
   },
@@ -28716,7 +28716,7 @@
    "cash": 0.0,
    "mid": 0.685,
    "share": 1.0,
-   "reward": 18.13812604254353,
+   "reward": 18.34458258137969,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -28968,7 +28968,7 @@
    "cash": 0.0,
    "mid": 0.325,
    "share": 1.0,
-   "reward": 15.275504335706472,
+   "reward": 15.36890134137045,
    "fills": 0,
    "q": "Will Partido Popular (PP) win the Asturias regional election?"
   },
@@ -29274,7 +29274,7 @@
    "cash": 0.0,
    "mid": 0.21500000000000002,
    "share": 1.0,
-   "reward": 36.598317343722776,
+   "reward": 36.6007751596613,
    "fills": 0,
    "q": "Will Alma Ezcurra be the next Spanish Minister of Labour?"
   },
@@ -29569,9 +29569,9 @@
   "0x09fce1a38498531884ead431df43af995c311f32f8138cb305f332fcede39e8f": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.5,
+   "mid": 0.495,
    "share": 1.0,
-   "reward": 24.70079263930436,
+   "reward": 24.70447936321215,
    "fills": 0,
    "q": "Another critical Cloudflare incident by January 31, 2027?"
   },
@@ -29589,7 +29589,7 @@
    "cash": 0.0,
    "mid": 0.615,
    "share": 1.0,
-   "reward": 9.75050448425878,
+   "reward": 9.91272033620148,
    "fills": 0,
    "q": "Will the Reserve Bank of New Zealand make no change to the official cash rate at"
   },
@@ -30624,7 +30624,7 @@
    "cash": 0.0,
    "mid": 0.55,
    "share": 1.0,
-   "reward": 110.93749336279964,
+   "reward": 111.09970921474233,
    "fills": 0,
    "q": "Will Winston Peters be the next New Zealand Minister of Foreign Affairs?"
   },
@@ -30820,9 +30820,9 @@
   "0x010ceaa89ef3e6250a69271c1527066d80000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.41,
+   "mid": 0.40499999999999997,
    "share": 1.0,
-   "reward": 5.227832420206608,
+   "reward": 5.230290236145134,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $85?"
   },
@@ -30903,7 +30903,7 @@
    "cash": 0.0,
    "mid": 0.42400000000000004,
    "share": 1.0,
-   "reward": 23.514119365454974,
+   "reward": 23.641925794258313,
    "fills": 0,
    "q": "Will Fulgencio Coll be the next Spanish Minister of Defence?"
   },
@@ -30948,7 +30948,7 @@
    "cash": 0.0,
    "mid": 0.215,
    "share": 1.0,
-   "reward": 17.71770293876226,
+   "reward": 17.847967183504128,
    "fills": 0,
    "q": "Will \"Godzilla x Kong: Supernova\" Opening Weekend Box Office be between 50m and "
   },
@@ -30975,7 +30975,7 @@
    "cash": 0.0,
    "mid": 0.5800000000000001,
    "share": 1.0,
-   "reward": 12.025876553031644,
+   "reward": 12.1266470065112,
    "fills": 0,
    "q": "Will \"MECCHA CHAMELEON\" win Defies Description at the 2026 Steam Awards?"
   },
@@ -31128,7 +31128,7 @@
    "cash": 0.0,
    "mid": 0.59,
    "share": 1.0,
-   "reward": 21.47967438996238,
+   "reward": 21.614854266581297,
    "fills": 0,
    "q": "Will \"Slay the Spire 2\" win Best Handheld Game at the 2026 Steam Awards?"
   },
@@ -31198,9 +31198,9 @@
   "0x02e31a8b5482556f83b9ca6314a8f3899a008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.365,
-   "share": null,
-   "reward": 0.7510804342570127,
+   "mid": 0.39999999999999997,
+   "share": 1.0,
+   "reward": 0.8134668662987372,
    "fills": 0,
    "q": "Will \"How to Fish\" win Better With Friends at the 2026 Steam Awards?"
   },
@@ -31272,7 +31272,7 @@
    "cash": 0.0,
    "mid": 0.4415,
    "share": 1.0,
-   "reward": 24.20918644736136,
+   "reward": 24.275547477701558,
    "fills": 0,
    "q": "Will \"Probably Stolen - Cyberpunk Shopkeeper Sim\" win This Is My Job Now at the "
   },
@@ -31522,9 +31522,9 @@
   "0x02cd28ce1561faf132cae999fc102ceafe008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.33499999999999996,
-   "share": null,
-   "reward": 35.03469136116621,
+   "mid": 0.335,
+   "share": 1.0,
+   "reward": 35.083214141643104,
    "fills": 0,
    "q": "Will Mike Lawler be the next nominee for US Ambassador to the UN?"
   },
@@ -31540,9 +31540,9 @@
   "0xd63f346091c1b52cdb7153d844d9c318197aba6119d66c8096471c996194bf07": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.22849999999999998,
+   "mid": 0.23049999999999998,
    "share": 1.0,
-   "reward": 10.334791602020486,
+   "reward": 10.342165049836064,
    "fills": 0,
    "q": "Ukraine election called by June 30, 2027?"
   },
@@ -31702,9 +31702,9 @@
   "0x02f87f4711023671b0d8bc3ab8324deb25000900000000000000000000000300": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.3505,
+   "mid": 0.356,
    "share": 1.0,
-   "reward": 28.091844926099107,
+   "reward": 28.27863893742706,
    "fills": 0,
    "q": "Will the total domestic gross for \"Dune: Part Three\" be between $275M and $300M "
   },
@@ -31758,7 +31758,7 @@
    "cash": 0.0,
    "mid": 0.3775,
    "share": 1.0,
-   "reward": 15.043427087933038,
+   "reward": 15.099956854519128,
    "fills": 0,
    "q": "Will \"TCG Card Shop Simulator\" win This Is My Job Now at the 2026 Steam Awards?"
   },
@@ -32397,7 +32397,7 @@
    "cash": 0.0,
    "mid": 0.22999999999999998,
    "share": 1.0,
-   "reward": 6.5352361530221375,
+   "reward": 6.540151784899189,
    "fills": 0,
    "q": "Will the 2027 French presidential election be scheduled for April 18 and May 2, "
   },
@@ -32433,7 +32433,7 @@
    "cash": 0.0,
    "mid": 0.29,
    "share": 1.0,
-   "reward": 61.10966109185816,
+   "reward": 61.20797372939919,
    "fills": 0,
    "q": "By Dec 31, 2027: \u2191 40%"
   },
@@ -32548,9 +32548,9 @@
   "0x01d4bc965751615a37b7424059f9582ec3000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.77,
+   "mid": 0.825,
    "share": 1.0,
-   "reward": 22.381742739078238,
+   "reward": 22.45232807348961,
    "fills": 0,
    "q": "By Dec 31, 2027: \u2191 10%"
   },
@@ -32559,7 +32559,7 @@
    "cash": 0.0,
    "mid": 0.27,
    "share": 1.0,
-   "reward": 44.930964829079315,
+   "reward": 45.02927746662035,
    "fills": 0,
    "q": "By Jun 30, 2027: \u2191 40%"
   },
@@ -32703,7 +32703,7 @@
    "cash": 0.0,
    "mid": 0.5900000000000001,
    "share": 1.0,
-   "reward": 32.09857671271113,
+   "reward": 32.17231119086691,
    "fills": 0,
    "q": "Will any AI model score 80% or higher on the Vals Index by June 30, 2027?"
   },
@@ -32900,8 +32900,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.305,
-   "share": 0.047285464098073514,
-   "reward": 12.8445131577727,
+   "share": null,
+   "reward": 12.8466735265755,
    "fills": 0,
    "q": "Will NVIDIA close above its Jensen-return close by February 26, 2027?"
   },
@@ -32973,7 +32973,7 @@
    "cash": 0.0,
    "mid": 0.5195000000000001,
    "share": 1.0,
-   "reward": 2.4564873863747962,
+   "reward": 2.60395634268634,
    "fills": 0,
    "q": "Will neither Gabriel Attal nor \u00c9douard Philippe be on the ballot for the 2027 Fr"
   },
@@ -33007,9 +33007,9 @@
   "0x0250b8a4d4ee1486a1a0c5201f770c390f008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.345,
-   "share": null,
-   "reward": 0.5257528190640117,
+   "mid": 0.5905,
+   "share": 1.0,
+   "reward": 0.5950710768881501,
    "fills": 0,
    "q": "Will \"Big Walk\" win Sit Back and Relax at the 2026 Steam Awards?"
   },
@@ -33098,8 +33098,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.519,
-   "share": 0.02586041759785456,
-   "reward": 8.46488872035577,
+   "share": null,
+   "reward": 8.467947967472822,
    "fills": 0,
    "q": "Will the 10-year Japanese government bond yield on the last reported day of 2026"
   },
@@ -33126,7 +33126,7 @@
    "cash": 0.0,
    "mid": 0.8049999999999999,
    "share": 1.0,
-   "reward": 8.317744824400657,
+   "reward": 8.416057461941687,
    "fills": 0,
    "q": "Will \u00d3scar P\u00e9rez-Oliva Fraga leave Cuba by June 30, 2027?"
   },
@@ -33135,7 +33135,7 @@
    "cash": 0.0,
    "mid": 0.175,
    "share": 1.0,
-   "reward": 8.26233908335368,
+   "reward": 8.36065172089471,
    "fills": 0,
    "q": "Will Ania Guillermina Lastres Morera leave Cuba by June 30, 2027?"
   },
@@ -33144,7 +33144,7 @@
    "cash": 0.0,
    "mid": 0.20500000000000002,
    "share": 1.0,
-   "reward": 8.290010055678865,
+   "reward": 8.388322693219894,
    "fills": 0,
    "q": "Will Alejandro Castro Esp\u00edn leave Cuba by June 30, 2027?"
   },
@@ -33160,9 +33160,9 @@
   "0x0203cab2c498f654b9ba8dd0e90b57c187008000000000000000000000000400": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.23,
+   "mid": 0.23500000000000001,
    "share": 1.0,
-   "reward": 3.5490484574886367,
+   "reward": 3.5539640893656887,
    "fills": 0,
    "q": "Will Juan Bravo be the next Spanish Minister of Economy?"
   }
@@ -160751,13 +160751,13 @@
    "w": 2995889
   },
   {
-   "ts": "2026-12-17T19:05:56.518247+00:00",
-   "dt_h": 0.108,
-   "reward_tick": 4.7987,
-   "reward_total": 78359.28,
+   "ts": "2026-12-17T19:09:28.873544+00:00",
+   "dt_h": 0.168,
+   "reward_tick": 7.4751,
+   "reward_total": 78361.95,
    "mm_value": -688.26,
-   "net": 77671.02,
-   "avg_share": 0.9223,
+   "net": 77673.7,
+   "avg_share": 1.0,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
@@ -166697,8 +166697,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 78359.27535729442,
- "last_ts": 1797534356.5182471,
+ "reward_total": 78361.95172203534,
+ "last_ts": 1797534568.8735442,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -166709,12 +166709,12 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-17T19:05:56.518247+00:00",
-  "dt_h": 0.024,
+  "ts": "2026-12-17T19:09:28.873544+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
-    "mid": 0.484,
+    "mid": 0.483,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -166729,7 +166729,7 @@
    },
    {
     "q": "Will Marine Le Pen hit 42% in any poll before the ",
-    "mid": 0.27,
+    "mid": 0.26,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -166790,7 +166790,7 @@
     "q": "Will any AI model reach 90% on HLE-Diamond by Marc",
     "mid": 0.5,
     "share": 1.0,
-    "earned": 0.0046,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
@@ -166802,9 +166802,9 @@
    },
    {
     "q": "Will an Anthropic AI model reach 1550 Overall Aren",
-    "mid": 0.503,
+    "mid": 0.506,
     "share": 1.0,
-    "earned": 0.0046,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
@@ -166816,23 +166816,23 @@
    },
    {
     "q": "Another critical Cloudflare incident by January 31",
-    "mid": 0.5,
-    "share": 1.0,
-    "earned": 0.0015,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Anglo American (AAL) Q4 2026 De Beers price p",
-    "mid": 0.41,
+    "mid": 0.495,
     "share": 1.0,
     "earned": 0.001,
     "inv": 0.0
    },
    {
-    "q": "Ukraine election called by June 30, 2027?",
-    "mid": 0.228,
+    "q": "Will Anglo American (AAL) Q4 2026 De Beers price p",
+    "mid": 0.405,
     "share": 1.0,
-    "earned": 0.003,
+    "earned": 0.0007,
+    "inv": 0.0
+   },
+   {
+    "q": "Ukraine election called by June 30, 2027?",
+    "mid": 0.23,
+    "share": 1.0,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
@@ -166846,49 +166846,49 @@
     "q": "Will Partido Popular (PP) win the Asturias regiona",
     "mid": 0.325,
     "share": 1.0,
-    "earned": 0.0386,
+    "earned": 0.0263,
     "inv": 0.0
    },
    {
     "q": "Will Alma Ezcurra be the next Spanish Minister of ",
     "mid": 0.215,
     "share": 1.0,
-    "earned": 0.001,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will \"Probably Stolen - Cyberpunk Shopkeeper Sim\" ",
     "mid": 0.442,
     "share": 1.0,
-    "earned": 0.0274,
+    "earned": 0.0187,
     "inv": 0.0
    },
    {
     "q": "Will any AI model score 80% or higher on the Vals ",
     "mid": 0.59,
     "share": 1.0,
-    "earned": 0.0305,
+    "earned": 0.0208,
     "inv": 0.0
    },
    {
     "q": "By Dec 31, 2027: \u2191 40%",
     "mid": 0.29,
     "share": 1.0,
-    "earned": 0.0406,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "By Jun 30, 2027: \u2191 40%",
     "mid": 0.27,
     "share": 1.0,
-    "earned": 0.0406,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "By Dec 31, 2027: \u2191 10%",
-    "mid": 0.77,
+    "mid": 0.825,
     "share": 1.0,
-    "earned": 0.0406,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
@@ -166899,169 +166899,153 @@
     "q": "Will \"TCG Card Shop Simulator\" win This Is My Job ",
     "mid": 0.378,
     "share": 1.0,
-    "earned": 0.0233,
+    "earned": 0.0159,
     "inv": 0.0
    },
    {
     "q": "Will \"MECCHA CHAMELEON\" win Defies Description at ",
     "mid": 0.58,
     "share": 1.0,
-    "earned": 0.0416,
+    "earned": 0.0284,
     "inv": 0.0
    },
    {
     "q": "Will the 2027 French presidential election be sche",
     "mid": 0.23,
     "share": 1.0,
-    "earned": 0.002,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will the total domestic gross for \"Dune: Part Thre",
-    "mid": 0.35,
+    "mid": 0.356,
     "share": 1.0,
-    "earned": 0.0771,
+    "earned": 0.0527,
     "inv": 0.0
    },
    {
     "q": "Will \u00d3scar P\u00e9rez-Oliva Fraga leave Cuba by June 30",
     "mid": 0.805,
     "share": 1.0,
-    "earned": 0.0406,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will Ania Guillermina Lastres Morera leave Cuba by",
     "mid": 0.175,
     "share": 1.0,
-    "earned": 0.0406,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will Alejandro Castro Esp\u00edn leave Cuba by June 30,",
     "mid": 0.205,
     "share": 1.0,
-    "earned": 0.0406,
-    "inv": 0.0
-   },
-   {
-    "q": "Will the 10-year Japanese government bond yield on",
-    "mid": 0.519,
-    "share": 0.0259,
-    "earned": 0.0026,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will \"Godzilla x Kong: Supernova\" Opening Weekend ",
     "mid": 0.215,
     "share": 1.0,
-    "earned": 0.0538,
-    "inv": 0.0
-   },
-   {
-    "q": "Will NVIDIA close above its Jensen-return close by",
-    "mid": 0.305,
-    "share": 0.0473,
-    "earned": 0.0021,
+    "earned": 0.0367,
     "inv": 0.0
    },
    {
     "q": "Will \"Slay the Spire 2\" win Best Handheld Game at ",
     "mid": 0.59,
     "share": 1.0,
-    "earned": 0.0558,
+    "earned": 0.0381,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
     "mid": 0.685,
     "share": 1.0,
-    "earned": 0.0853,
+    "earned": 0.0582,
     "inv": 0.0
    },
    {
     "q": "Will Fulgencio Coll be the next Spanish Minister o",
     "mid": 0.424,
     "share": 1.0,
-    "earned": 0.0528,
+    "earned": 0.036,
     "inv": 0.0
    },
    {
     "q": "Will Juan Bravo be the next Spanish Minister of Ec",
-    "mid": 0.23,
+    "mid": 0.235,
     "share": 1.0,
-    "earned": 0.002,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Yuji Kuroiwa win the 2027 Kanagawa gubernator",
-    "mid": 0.41,
+    "mid": 0.395,
     "share": 1.0,
-    "earned": 0.0,
-    "inv": 0.0
-   },
-   {
-    "q": "Will the Bank of Russia make no change to the key ",
-    "mid": 0.325,
-    "share": 1.0,
-    "earned": 0.1279,
-    "inv": 0.0
-   },
-   {
-    "q": "Will the Bank of Russia decrease the key rate by 2",
-    "mid": 0.19,
-    "share": 0.0511,
-    "earned": 0.0022,
+    "earned": 0.0693,
     "inv": 0.0
    },
    {
     "q": "Will the Reserve Bank of New Zealand make no chang",
     "mid": 0.615,
     "share": 1.0,
-    "earned": 0.067,
+    "earned": 0.0458,
     "inv": 0.0
    },
    {
     "q": "Will Winston Peters be the next New Zealand Minist",
     "mid": 0.55,
     "share": 1.0,
-    "earned": 0.067,
+    "earned": 0.0458,
     "inv": 0.0
    },
    {
     "q": "Will neither Gabriel Attal nor \u00c9douard Philippe be",
     "mid": 0.52,
     "share": 1.0,
-    "earned": 0.0609,
+    "earned": 0.0416,
+    "inv": 0.0
+   },
+   {
+    "q": "Will \"Big Walk\" win Sit Back and Relax at the 2026",
+    "mid": 0.591,
+    "share": 1.0,
+    "earned": 0.0693,
+    "inv": 0.0
+   },
+   {
+    "q": "Will \"How to Fish\" win Better With Friends at the ",
+    "mid": 0.4,
+    "share": 1.0,
+    "earned": 0.0624,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Mike Lawler be the next nominee for US Ambass",
+    "mid": 0.335,
+    "share": 1.0,
+    "earned": 0.0485,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the ECB make no change to the deposit facilit",
+    "mid": 0.36,
+    "share": 1.0,
+    "earned": 0.0437,
     "inv": 0.0
    }
   ],
-  "reward_tick": 1.0793,
-  "reward_total": 78359.28,
+  "reward_tick": 0.9105,
+  "reward_total": 78361.95,
   "mm_value": -688.26,
-  "net": 77671.02,
-  "avg_share": 0.9223,
+  "net": 77673.7,
+  "avg_share": 1.0,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-26T18:53:16.409559+00:00",
-   "swapped": 4,
-   "out": [
-    "Will the 7-day average ship traffic through the Ba",
-    "Will Nemiga record 3 or more aces at the PGL Major",
-    "Will Man I Need \u2013 Olivia Dean be the #2 song in th",
-    "Will the 7-day average ship traffic through the Su"
-   ],
-   "in": [
-    "Benjamin Netanyahu announced resignation or remova",
-    "Will \"Avengers: Doomsday\" not reach $1B domestic b",
-    "Will the next Qwen Max model (3.9+) debut at a sco",
-    "Will the 7-day average ship traffic through the Su"
-   ]
-  },
   {
    "ts": "2026-11-26T19:53:22.784635+00:00",
    "swapped": 5,
@@ -175117,7 +175101,23 @@
     "Will Winston Peters be the next New Zealand Minist",
     "Will neither Gabriel Attal nor \u00c9douard Philippe be"
    ]
+  },
+  {
+   "ts": "2026-12-17T19:08:28.982569+00:00",
+   "swapped": 4,
+   "out": [
+    "Will the Bank of Russia decrease the key rate by 2",
+    "Will NVIDIA close above its Jensen-return close by",
+    "Will the 10-year Japanese government bond yield on",
+    "Will the Bank of Russia make no change to the key "
+   ],
+   "in": [
+    "Will \"Big Walk\" win Sit Back and Relax at the 2026",
+    "Will \"How to Fish\" win Better With Friends at the ",
+    "Will Mike Lawler be the next nominee for US Ambass",
+    "Will the ECB make no change to the deposit facilit"
+   ]
   }
  ],
- "reviewed_at": 1797530905.7842152
+ "reviewed_at": 1797534508.9825695
 }

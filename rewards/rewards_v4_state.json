@@ -424,21 +424,6 @@
    "rate0": 43.0
   },
   {
-   "cond": "0x025238260dd7158c541db56247a5c55eba008000000000000000000000000000",
-   "question": "Will \"Mewgenics\" win Defies Description at the 2026 Steam Awards?",
-   "yes": "1049894680209294203271837422753648723613316906452839778033262617244509143040",
-   "no": "1049894680209294203271837422753648723613316906452839778033262617244509143041",
-   "rate": 26.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.7,
-   "est_reward_day": 35.0,
-   "end": "2027-02-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 35.0
-  },
-  {
    "cond": "0x02a8c4682a1b122d4eb2c6a341dc307201008000000000000000000000000b00",
    "question": "Will Chen Chu be the next Premier of Taiwan?",
    "yes": "1202811554601978293410890661434974277172785943998439602350242771447368911616",
@@ -634,21 +619,6 @@
    "rate0": 61.0
   },
   {
-   "cond": "0x02cdbdcd61b91c262d0dbabc12ec9e33cc008000000000000000000000000000",
-   "question": "Will Jaume Collboni be the next Mayor of Barcelona?",
-   "yes": "1268139312586153858274177276980739053697953541833144173679405631395317415936",
-   "no": "1268139312586153858274177276980739053697953541833144173679405631395317415937",
-   "rate": 95.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.7,
-   "est_reward_day": 72.0,
-   "end": "2027-06-13T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 72.0
-  },
-  {
    "cond": "0x02eb55f925b8f738a8fbc3c62ece239708008000000000000000000000000000",
    "question": "Will Winston Peters be the next New Zealand Minister of Foreign Affairs?",
    "yes": "1320428122828295683361446882855400854726349910209977543790942018234562379776",
@@ -797,6 +767,36 @@
    "end": "2027-02-01T04:59:00Z",
    "share0": 1.0,
    "rate0": 27.0
+  },
+  {
+   "cond": "0x610a76882648a656f41ddb6f3cd97952851ea462b066d09f2d35204694463f6c",
+   "question": "Will the 10-year Japanese government bond yield on the last reported day of 2026 be between 2.6% and 2.8%?",
+   "yes": "39853422442981671933382212391593676476366305886323263872601981545443428193005",
+   "no": "40969337130012355778317150611726649915290912738022456857879924471711151769253",
+   "rate": 106.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.1,
+   "est_reward_day": 106.0,
+   "end": "2027-02-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 106.0
+  },
+  {
+   "cond": "0x02e72103a4279011127831f1fa95da0bfa008000000000000000000000000000",
+   "question": "Will Yuji Kuroiwa win the 2027 Kanagawa gubernatorial election?",
+   "yes": "1312995224927114656256529066594200309093236312052197098270361859740152102912",
+   "no": "1312995224927114656256529066594200309093236312052197098270361859740152102913",
+   "rate": 100.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.7,
+   "est_reward_day": 100.0,
+   "end": "2027-04-12T03:59:00Z",
+   "share0": 1.0,
+   "rate0": 100.0
   }
  ],
  "positions": {
@@ -16024,7 +16024,7 @@
   "0x8ea966333094c05db58c2c5af2a21262aad3d3ea3ecae518fa671366978841d2": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.27,
+   "mid": 0.26,
    "share": 1.0,
    "reward": 101.06796161997823,
    "fills": 0,
@@ -27796,9 +27796,9 @@
   "0x019cf0b7901bc707df43766172b2ff0973000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.32499999999999996,
+   "mid": 0.32999999999999996,
    "share": 1.0,
-   "reward": 143.06152688082423,
+   "reward": 143.17759817555827,
    "fills": 0,
    "q": "Cloudflare warning finding revealed as Anthropic's by March 31?"
   },
@@ -28039,9 +28039,9 @@
   "0x02e72103a4279011127831f1fa95da0bfa008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.46499999999999997,
-   "share": null,
-   "reward": 71.86411738504374,
+   "mid": 0.275,
+   "share": 1.0,
+   "reward": 72.35015468766804,
    "fills": 0,
    "q": "Will Yuji Kuroiwa win the 2027 Kanagawa gubernatorial election?"
   },
@@ -28401,7 +28401,7 @@
    "cash": 0.0,
    "mid": 0.65,
    "share": 1.0,
-   "reward": 29.303096099064387,
+   "reward": 29.922452793418337,
    "fills": 0,
    "q": "Will Partido Popular (PP) win the Melilla assembly election?"
   },
@@ -28525,7 +28525,7 @@
   "0x028d84046d69f2486c8d910b8b7eda8218008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.3385,
+   "mid": 0.35000000000000003,
    "share": 1.0,
    "reward": 18.490843742559335,
    "fills": 0,
@@ -28536,7 +28536,7 @@
    "cash": 0.0,
    "mid": 0.51,
    "share": 1.0,
-   "reward": 77.6651950466707,
+   "reward": 77.6968666958138,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
@@ -28624,9 +28624,9 @@
   "0x011a3fa342540117a476d35c55af5ed6c3000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4585,
+   "mid": 0.3895,
    "share": 1.0,
-   "reward": 75.52396312699332,
+   "reward": 75.53376379727686,
    "fills": 0,
    "q": "Will an Anthropic AI model reach 1550 Overall Arena Score by March 31, 2027?"
   },
@@ -29274,7 +29274,7 @@
    "cash": 0.0,
    "mid": 0.21500000000000002,
    "share": 1.0,
-   "reward": 36.18066684825371,
+   "reward": 36.18758477805524,
    "fills": 0,
    "q": "Will Alma Ezcurra be the next Spanish Minister of Labour?"
   },
@@ -29571,7 +29571,7 @@
    "cash": 0.0,
    "mid": 0.51,
    "share": 1.0,
-   "reward": 24.07698487276753,
+   "reward": 24.087542089148563,
    "fills": 0,
    "q": "Another critical Cloudflare incident by January 31, 2027?"
   },
@@ -30317,8 +30317,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.56,
-   "share": 0.030812427071178337,
-   "reward": 9.839829605484187,
+   "share": null,
+   "reward": 9.843560014452782,
    "fills": 0,
    "q": "Will Jaume Collboni be the next Mayor of Barcelona?"
   },
@@ -30624,7 +30624,7 @@
    "cash": 0.0,
    "mid": 0.45499999999999996,
    "share": 1.0,
-   "reward": 105.73039476952776,
+   "reward": 105.74447105803581,
    "fills": 0,
    "q": "Will Winston Peters be the next New Zealand Minister of Foreign Affairs?"
   },
@@ -30820,9 +30820,9 @@
   "0x010ceaa89ef3e6250a69271c1527066d80000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.31,
+   "mid": 0.39999999999999997,
    "share": 1.0,
-   "reward": 4.90487630530407,
+   "reward": 4.909733134908687,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $85?"
   },
@@ -31126,9 +31126,9 @@
   "0x02d092518c9a179c8b445e693abe35ad43008000000000000000000000000300": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.7,
+   "mid": 0.69,
    "share": 1.0,
-   "reward": 12.99333415696219,
+   "reward": 13.105944465026548,
    "fills": 0,
    "q": "Will \"Slay the Spire 2\" win Best Handheld Game at the 2026 Steam Awards?"
   },
@@ -31272,7 +31272,7 @@
    "cash": 0.0,
    "mid": 0.4335,
    "share": 1.0,
-   "reward": 16.9439943211932,
+   "reward": 17.141062360305817,
    "fills": 0,
    "q": "Will \"Probably Stolen - Cyberpunk Shopkeeper Sim\" win This Is My Job Now at the "
   },
@@ -31414,9 +31414,9 @@
   "0x025238260dd7158c541db56247a5c55eba008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.25,
-   "share": 0.42665993436001065,
-   "reward": 21.696169041976336,
+   "mid": 0.225,
+   "share": null,
+   "reward": 21.70086006857767,
    "fills": 0,
    "q": "Will \"Mewgenics\" win Defies Description at the 2026 Steam Awards?"
   },
@@ -31540,9 +31540,9 @@
   "0xd63f346091c1b52cdb7153d844d9c318197aba6119d66c8096471c996194bf07": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.21850000000000003,
+   "mid": 0.21800000000000003,
    "share": 1.0,
-   "reward": 9.076754887484846,
+   "reward": 9.097869320246913,
    "fills": 0,
    "q": "Ukraine election called by June 30, 2027?"
   },
@@ -31713,7 +31713,7 @@
    "cash": 0.0,
    "mid": 0.28500000000000003,
    "share": 1.0,
-   "reward": 9.496306315214818,
+   "reward": 9.524458892230907,
    "fills": 0,
    "q": "Will the total domestic gross for \"Dune: Part Three\" be between $300M and $325M "
   },
@@ -31749,7 +31749,7 @@
    "cash": 0.0,
    "mid": 0.26,
    "share": 1.0,
-   "reward": 1.752175360183194,
+   "reward": 1.9492433992958151,
    "fills": 0,
    "q": "Will Cintas (CTAS) Q2 organic revenue growth be 8.75% or more?"
   },
@@ -32431,9 +32431,9 @@
   "0x01fbd69b4e2694263acc68799d85afbde6000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.44499999999999995,
+   "mid": 0.45499999999999996,
    "share": 1.0,
-   "reward": 46.64831531836431,
+   "reward": 46.92984108852521,
    "fills": 0,
    "q": "By Dec 31, 2027: \u2191 40%"
   },
@@ -32548,9 +32548,9 @@
   "0x01d4bc965751615a37b7424059f9582ec3000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.785,
+   "mid": 0.78,
    "share": 1.0,
-   "reward": 7.71058414148609,
+   "reward": 7.992109911646978,
    "fills": 0,
    "q": "By Dec 31, 2027: \u2191 10%"
   },
@@ -32559,7 +32559,7 @@
    "cash": 0.0,
    "mid": 0.26,
    "share": 1.0,
-   "reward": 29.6189632850509,
+   "reward": 29.900489055211782,
    "fills": 0,
    "q": "By Jun 30, 2027: \u2191 40%"
   },
@@ -32568,7 +32568,7 @@
    "cash": 0.0,
    "mid": 0.245,
    "share": 1.0,
-   "reward": 20.321576612275997,
+   "reward": 20.5749498054208,
    "fills": 0,
    "q": "Will Diego Lopes fight Paddy Pimblett next?"
   },
@@ -32703,7 +32703,7 @@
    "cash": 0.0,
    "mid": 0.5549999999999999,
    "share": 1.0,
-   "reward": 20.100682281805568,
+   "reward": 20.311826609426234,
    "fills": 0,
    "q": "Will any AI model score 80% or higher on the Vals Index by June 30, 2027?"
   },
@@ -32829,7 +32829,7 @@
    "cash": 0.0,
    "mid": 0.105,
    "share": 1.0,
-   "reward": 3.402768959151922,
+   "reward": 3.409807103405944,
    "fills": 0,
    "q": "Will Chen Chu be the next Premier of Taiwan?"
   },
@@ -32935,9 +32935,9 @@
   "0x02672d86a8158c7da0de76af565f25ecd3008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.27999999999999997,
+   "mid": 0.315,
    "share": 1.0,
-   "reward": 7.469580319914349,
+   "reward": 7.4822682965230225,
    "fills": 0,
    "q": "Will Marine Le Pen win the second round of the 2027 French presidential election"
   },
@@ -32982,7 +32982,7 @@
    "cash": 0.0,
    "mid": 0.175,
    "share": 1.0,
-   "reward": 6.770549971323905,
+   "reward": 6.7775881155779265,
    "fills": 0,
    "q": "Will Marine Le Pen win the second round of the 2027 French presidential election"
   },
@@ -32998,9 +32998,9 @@
   "0x027d2506d8caf75360ec1f3b1388d3e8e5008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.10500000000000001,
+   "mid": 0.085,
    "share": 1.0,
-   "reward": 7.565323641013217,
+   "reward": 7.579194794540053,
    "fills": 0,
    "q": "Will the Republicans win the Oregon Senate race in 2028?"
   },
@@ -33016,27 +33016,27 @@
   "0x02480b1f9b0e7f22a82f2d98e8a3c7ceda008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.12000000000000001,
+   "mid": 0.22,
    "share": 1.0,
-   "reward": 4.8369731114142445,
+   "reward": 4.910363951518576,
    "fills": 0,
    "q": "Will the Democrats win the Alabama Senate race in 2028?"
   },
   "0x02e31a8b5482556f83b9ca6314a8f3899a008000000000000000000000000900": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4325,
+   "mid": 0.46349999999999997,
    "share": 1.0,
-   "reward": 5.511066000486414,
+   "reward": 5.62015951871596,
    "fills": 0,
    "q": "Will \"MECCHA CHAMELEON\" win Better With Friends at the 2026 Steam Awards?"
   },
   "0x0212b74fa2eac3796aa080eff17976c271008000000000000000000000000300": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.675,
+   "mid": 0.7,
    "share": 1.0,
-   "reward": 16.859634535287807,
+   "reward": 17.40157164284751,
    "fills": 0,
    "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French"
   },
@@ -33061,9 +33061,9 @@
   "0x028fd6599b798af7a35ed58af795c1cc4f008000000000000000000000000400": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.33,
-   "share": 1.0,
-   "reward": 1.6097209615977823,
+   "mid": 0.175,
+   "share": 0.19358533791523455,
+   "reward": 1.8239673694953458,
    "fills": 0,
    "q": "Will Michael B. Jordan be named People's Sexiest Man Alive in 2027?"
   },
@@ -33072,27 +33072,36 @@
    "cash": 0.0,
    "mid": 0.215,
    "share": 1.0,
-   "reward": 1.102452846119801,
+   "reward": 1.313597173740466,
    "fills": 0,
    "q": "Will any AI model score 85% or higher on the Vals Index by March 31, 2027?"
   },
   "0x0223ed6f8799f5ff56e9be7052e5f390ed008000000000000000000000000300": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.335,
-   "share": 0.8407960199004973,
-   "reward": 0.7028143319464838,
+   "mid": 0.355,
+   "share": 1.0,
+   "reward": 0.7452631345808134,
    "fills": 0,
    "q": "Will \u00c9douard Philippe win the fifth-most votes in the first round of the 2027 Fr"
   },
   "0x022f2d4a8137096a7252f3260888a8690d008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.82,
+   "mid": 0.7849999999999999,
    "share": 1.0,
-   "reward": 0.8264532288319311,
+   "reward": 0.9742542581663967,
    "fills": 0,
    "q": "Will Anthropic be the best AI lab on the Vals RSI Index at the end of January 20"
+  },
+  "0x610a76882648a656f41ddb6f3cd97952851ea462b066d09f2d35204694463f6c": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.5954999999999999,
+   "share": 1.0,
+   "reward": 0.5151995407817541,
+   "fills": 0,
+   "q": "Will the 10-year Japanese government bond yield on the last reported day of 2026"
   }
  },
  "history": [
@@ -159899,17 +159908,30 @@
    "w": 2995829
   },
   {
-   "ts": "2026-12-17T09:02:05.060869+00:00",
-   "dt_h": 0.044,
-   "reward_tick": 1.1775,
-   "reward_total": 78036.94,
+   "ts": "2026-12-17T09:09:13.338938+00:00",
+   "dt_h": 0.165,
+   "reward_tick": 4.6612,
+   "reward_total": 78040.42,
    "mm_value": -688.26,
-   "net": 77348.68,
-   "avg_share": 0.9552,
+   "net": 77352.17,
+   "avg_share": 0.9845,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2995830
+  },
+  {
+   "ts": "2026-12-17T09:12:13.156532+00:00",
+   "dt_h": 0.051,
+   "reward_tick": 1.5851,
+   "reward_total": 78042.01,
+   "mm_value": -688.26,
+   "net": 77353.75,
+   "avg_share": 0.9788,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2995831
   }
  ],
  "fills": [
@@ -165845,8 +165867,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 78036.93991732049,
- "last_ts": 1797498125.0608685,
+ "reward_total": 78042.00868985159,
+ "last_ts": 1797498733.156532,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -165857,8 +165879,8 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-17T09:02:05.060869+00:00",
-  "dt_h": 0.044,
+  "ts": "2026-12-17T09:12:13.156532+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
@@ -165877,7 +165899,7 @@
    },
    {
     "q": "Will Marine Le Pen hit 42% in any poll before the ",
-    "mid": 0.27,
+    "mid": 0.26,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -165938,7 +165960,7 @@
     "q": "Will any AI model reach 90% on HLE-Diamond by Marc",
     "mid": 0.51,
     "share": 1.0,
-    "earned": 0.0083,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
@@ -165950,9 +165972,9 @@
    },
    {
     "q": "Will an Anthropic AI model reach 1550 Overall Aren",
-    "mid": 0.459,
+    "mid": 0.39,
     "share": 1.0,
-    "earned": 0.0083,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
@@ -165966,26 +165988,26 @@
     "q": "Another critical Cloudflare incident by January 31",
     "mid": 0.51,
     "share": 1.0,
-    "earned": 0.0028,
+    "earned": 0.001,
     "inv": 0.0
    },
    {
     "q": "Will Anglo American (AAL) Q4 2026 De Beers price p",
-    "mid": 0.31,
+    "mid": 0.4,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Ukraine election called by June 30, 2027?",
-    "mid": 0.219,
+    "mid": 0.218,
     "share": 1.0,
-    "earned": 0.0055,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Cayetana \u00c1lvarez de Toledo be the next Spanis",
-    "mid": 0.339,
+    "mid": 0.35,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -166008,211 +166030,195 @@
     "q": "Will Alma Ezcurra be the next Spanish Minister of ",
     "mid": 0.215,
     "share": 1.0,
-    "earned": 0.0018,
-    "inv": 0.0
-   },
-   {
-    "q": "Will \"Mewgenics\" win Defies Description at the 202",
-    "mid": 0.25,
-    "share": 0.4267,
-    "earned": 0.0193,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will Chen Chu be the next Premier of Taiwan?",
     "mid": 0.105,
     "share": 1.0,
-    "earned": 0.0018,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will \"Probably Stolen - Cyberpunk Shopkeeper Sim\" ",
     "mid": 0.433,
     "share": 1.0,
-    "earned": 0.0517,
+    "earned": 0.0194,
     "inv": 0.0
    },
    {
     "q": "Will any AI model score 80% or higher on the Vals ",
     "mid": 0.555,
     "share": 1.0,
-    "earned": 0.0554,
+    "earned": 0.0207,
     "inv": 0.0
    },
    {
     "q": "By Dec 31, 2027: \u2191 40%",
-    "mid": 0.445,
+    "mid": 0.455,
     "share": 1.0,
-    "earned": 0.0738,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the second round of the 202",
-    "mid": 0.28,
+    "mid": 0.315,
     "share": 1.0,
-    "earned": 0.0037,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the second round of the 202",
     "mid": 0.175,
     "share": 1.0,
-    "earned": 0.0018,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will the Republicans win the Oregon Senate race in",
-    "mid": 0.105,
+    "mid": 0.085,
     "share": 1.0,
-    "earned": 0.0369,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "By Jun 30, 2027: \u2191 40%",
     "mid": 0.26,
     "share": 1.0,
-    "earned": 0.0738,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will the Democrats win the Alabama Senate race in ",
-    "mid": 0.12,
+    "mid": 0.22,
     "share": 1.0,
-    "earned": 0.024,
+    "earned": 0.009,
     "inv": 0.0
    },
    {
     "q": "Will \"MECCHA CHAMELEON\" win Better With Friends at",
-    "mid": 0.432,
+    "mid": 0.463,
     "share": 1.0,
-    "earned": 0.0406,
+    "earned": 0.0152,
     "inv": 0.0
    },
    {
     "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the ",
-    "mid": 0.675,
+    "mid": 0.7,
     "share": 1.0,
-    "earned": 0.1422,
+    "earned": 0.0532,
     "inv": 0.0
    },
    {
     "q": "Will Partido Popular (PP) win the Melilla assembly",
     "mid": 0.65,
     "share": 1.0,
-    "earned": 0.1625,
+    "earned": 0.0608,
     "inv": 0.0
    },
    {
     "q": "Will the total domestic gross for \"Dune: Part Thre",
     "mid": 0.285,
     "share": 1.0,
-    "earned": 0.0074,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Jaume Collboni be the next Mayor of Barcelona",
-    "mid": 0.56,
-    "share": 0.0308,
-    "earned": 0.0054,
+    "earned": 0.0028,
     "inv": 0.0
    },
    {
     "q": "Will Winston Peters be the next New Zealand Minist",
     "mid": 0.455,
     "share": 1.0,
-    "earned": 0.0037,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Michael B. Jordan be named People's Sexiest M",
-    "mid": 0.33,
-    "share": 1.0,
-    "earned": 0.0757,
+    "mid": 0.175,
+    "share": 0.1936,
+    "earned": 0.0055,
     "inv": 0.0
    },
    {
     "q": "By Dec 31, 2027: \u2191 10%",
-    "mid": 0.785,
+    "mid": 0.78,
     "share": 1.0,
-    "earned": 0.0738,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will Diego Lopes fight Paddy Pimblett next?",
     "mid": 0.245,
     "share": 1.0,
-    "earned": 0.0665,
+    "earned": 0.0249,
     "inv": 0.0
    },
    {
     "q": "Will any AI model score 85% or higher on the Vals ",
     "mid": 0.215,
     "share": 1.0,
-    "earned": 0.0554,
+    "earned": 0.0207,
     "inv": 0.0
    },
    {
     "q": "Cloudflare warning finding revealed as Anthropic's",
-    "mid": 0.325,
+    "mid": 0.33,
     "share": 1.0,
-    "earned": 0.0554,
+    "earned": 0.0207,
     "inv": 0.0
    },
    {
     "q": "Will Cintas (CTAS) Q2 organic revenue growth be 8.",
     "mid": 0.26,
     "share": 1.0,
-    "earned": 0.0517,
+    "earned": 0.0194,
     "inv": 0.0
    },
    {
     "q": "Will \u00c9douard Philippe win the fifth-most votes in ",
-    "mid": 0.335,
-    "share": 0.8408,
-    "earned": 0.0,
+    "mid": 0.355,
+    "share": 1.0,
+    "earned": 0.0069,
     "inv": 0.0
    },
    {
     "q": "Will \"Slay the Spire 2\" win Best Handheld Game at ",
-    "mid": 0.7,
+    "mid": 0.69,
     "share": 1.0,
-    "earned": 0.0295,
+    "earned": 0.0111,
     "inv": 0.0
    },
    {
     "q": "Will Anthropic be the best AI lab on the Vals RSI ",
-    "mid": 0.82,
+    "mid": 0.785,
     "share": 1.0,
-    "earned": 0.0388,
+    "earned": 0.0145,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the 10-year Japanese government bond yield on",
+    "mid": 0.595,
+    "share": 1.0,
+    "earned": 0.0733,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Yuji Kuroiwa win the 2027 Kanagawa gubernator",
+    "mid": 0.275,
+    "share": 1.0,
+    "earned": 0.0691,
     "inv": 0.0
    }
   ],
-  "reward_tick": 1.1775,
-  "reward_total": 78036.94,
+  "reward_tick": 0.542,
+  "reward_total": 78042.01,
   "mm_value": -688.26,
-  "net": 77348.68,
-  "avg_share": 0.9552,
+  "net": 77353.75,
+  "avg_share": 0.9788,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-26T08:42:39.626435+00:00",
-   "swapped": 4,
-   "out": [
-    "Will the 7-day average ship traffic through the Ma",
-    "Will Pep Guardiola's next job be England?",
-    "Will the 7-day average ship traffic through the St",
-    "Will the 7-day average ship traffic through the Ba"
-   ],
-   "in": [
-    "Will the 7-day average ship traffic through the Ba",
-    "Will the 7-day average ship traffic through the Su",
-    "Will the 7-day average ship traffic through the Su",
-    "Will the 7-day average ship traffic through the Su"
-   ]
-  },
   {
    "ts": "2026-11-26T09:43:39.688739+00:00",
    "swapped": 2,
@@ -174254,7 +174260,19 @@
     "Will \"Slay the Spire 2\" win Best Handheld Game at ",
     "Will Anthropic be the best AI lab on the Vals RSI "
    ]
+  },
+  {
+   "ts": "2026-12-17T09:05:13.220303+00:00",
+   "swapped": 2,
+   "out": [
+    "Will Jaume Collboni be the next Mayor of Barcelona",
+    "Will \"Mewgenics\" win Defies Description at the 202"
+   ],
+   "in": [
+    "Will the 10-year Japanese government bond yield on",
+    "Will Yuji Kuroiwa win the 2027 Kanagawa gubernator"
+   ]
   }
  ],
- "reviewed_at": 1797494710.174798
+ "reviewed_at": 1797498313.2203026
 }

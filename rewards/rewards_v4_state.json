@@ -454,21 +454,6 @@
    "rate0": 48.0
   },
   {
-   "cond": "0x02732789772877c6b3d1b3c737c7fe370e008000000000000000000000000000",
-   "question": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Doubs?",
-   "yes": "1108085983785075433308169776755657083903733315015070722514839352752734208000",
-   "no": "1108085983785075433308169776755657083903733315015070722514839352752734208001",
-   "rate": 52.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.7,
-   "est_reward_day": 43.0,
-   "end": "2027-04-19T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 43.0
-  },
-  {
    "cond": "0x01def973d900d1e87674e3be906e8767d1000000000000000000000000000000",
    "question": "Will Ania Guillermina Lastres Morera leave Cuba by June 30, 2027?",
    "yes": "846274555051389883567773481516389598059213203558884859281360324008662269952",
@@ -527,21 +512,6 @@
    "end": "2027-04-19T03:59:00Z",
    "share0": 1.0,
    "rate0": 48.0
-  },
-  {
-   "cond": "0x02f46f8537c3ff8d471aa8dbb12c08a7f2008000000000000000000000000200",
-   "question": "Will UK annual inflation be between 3.5% and 3.7% in December?",
-   "yes": "1336506066362664081736624071178469961535112947936537325604956614611441811968",
-   "no": "1336506066362664081736624071178469961535112947936537325604956614611441811969",
-   "rate": 49.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.099999999999998,
-   "est_reward_day": 62.0,
-   "end": "2027-01-20T11:59:00Z",
-   "share0": 1.0,
-   "rate0": 62.0
   },
   {
    "cond": "0x0241d148b989c290472fcfe8a648b0cd8d008000000000000000000000000600",
@@ -797,6 +767,36 @@
    "end": "2027-04-19T03:59:00Z",
    "share0": 1.0,
    "rate0": 36.0
+  },
+  {
+   "cond": "0x02ea8b4b1a2340f2638a19d4c67344ba84008000000000000000000000000400",
+   "question": "Will Canada's monthly inflation be -0.4% or higher in December?",
+   "yes": "1319029277815500748326778287967622500172685664796059170312447296073407398912",
+   "no": "1319029277815500748326778287967622500172685664796059170312447296073407398913",
+   "rate": 109.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.1,
+   "est_reward_day": 109.0,
+   "end": "2027-01-19T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 109.0
+  },
+  {
+   "cond": "0x02a1397ba934acfdb212148a3108ad0de2008000000000000000000000000000",
+   "question": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Manche?",
+   "yes": "1189484808030506612522108615505846109204685461210474581497493024708031938560",
+   "no": "1189484808030506612522108615505846109204685461210474581497493024708031938561",
+   "rate": 51.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 51.0,
+   "end": "2027-04-19T03:59:00Z",
+   "share0": 1.0,
+   "rate0": 51.0
   }
  ],
  "positions": {
@@ -23305,9 +23305,9 @@
   "0x0bb36667316171192fa7872b46118b8d44ab6afda5e3fc58203bc274411d666c": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.163,
+   "mid": 0.1625,
    "share": 1.0,
-   "reward": 2.823879954929084,
+   "reward": 2.8380040837586336,
    "fills": 0,
    "q": "Will the 10-year Japanese government bond yield on the last reported day of 2026"
   },
@@ -28536,7 +28536,7 @@
    "cash": 0.0,
    "mid": 0.49,
    "share": 1.0,
-   "reward": 86.37182002267038,
+   "reward": 86.40359931253685,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
@@ -28624,9 +28624,9 @@
   "0x011a3fa342540117a476d35c55af5ed6c3000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.5555,
+   "mid": 0.5575,
    "share": 1.0,
-   "reward": 80.67545701580117,
+   "reward": 80.70723630566765,
    "fills": 0,
    "q": "Will an Anthropic AI model reach 1550 Overall Arena Score by March 31, 2027?"
   },
@@ -29571,7 +29571,7 @@
    "cash": 0.0,
    "mid": 0.485,
    "share": 1.0,
-   "reward": 26.9559776377752,
+   "reward": 26.966570734397354,
    "fills": 0,
    "q": "Another critical Cloudflare incident by January 31, 2027?"
   },
@@ -30820,9 +30820,9 @@
   "0x010ceaa89ef3e6250a69271c1527066d80000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.5750000000000001,
+   "mid": 0.54,
    "share": 1.0,
-   "reward": 6.555781169324438,
+   "reward": 6.56214789153844,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $85?"
   },
@@ -30973,9 +30973,9 @@
   "0x025238260dd7158c541db56247a5c55eba008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.726,
+   "mid": 0.727,
    "share": 1.0,
-   "reward": 57.366598495822366,
+   "reward": 57.5855224926804,
    "fills": 0,
    "q": "Will \"MECCHA CHAMELEON\" win Defies Description at the 2026 Steam Awards?"
   },
@@ -31522,9 +31522,9 @@
   "0x02cd28ce1561faf132cae999fc102ceafe008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.225,
-   "share": 1.0,
-   "reward": 51.395068075175764,
+   "mid": 0.16999999999999998,
+   "share": 0.43669250645994784,
+   "reward": 51.68189590922939,
    "fills": 0,
    "q": "Will Mike Lawler be the next nominee for US Ambassador to the UN?"
   },
@@ -32422,9 +32422,9 @@
   "0x02cd28ce1561faf132cae999fc102ceafe008000000000000000000000000600": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.26,
-   "share": 1.0,
-   "reward": 7.1796460303197165,
+   "mid": 0.255,
+   "share": 0.010758164109746013,
+   "reward": 7.308469377194309,
    "fills": 0,
    "q": "Will Ellie Cohanim be the next nominee for US Ambassador to the UN?"
   },
@@ -32910,7 +32910,7 @@
    "cash": 0.0,
    "mid": 0.77,
    "share": 1.0,
-   "reward": 6.8681960711774686,
+   "reward": 7.1122872490196,
    "fills": 0,
    "q": "Will NVIDIA close above its Jensen-return close by March 31, 2027?"
   },
@@ -33009,7 +33009,7 @@
    "cash": 0.0,
    "mid": 0.6885,
    "share": 1.0,
-   "reward": 51.477343535463554,
+   "reward": 51.844570885031864,
    "fills": 0,
    "q": "Will \"Big Walk\" win Sit Back and Relax at the 2026 Steam Awards?"
   },
@@ -33115,9 +33115,9 @@
   "0x0266ddc673c18bda20744fb3d6be069443008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.425,
+   "mid": 0.43,
    "share": 1.0,
-   "reward": 31.450753530581622,
+   "reward": 31.881539459882887,
    "fills": 0,
    "q": "Will Israel pass a two-or-more-year national budget by May 9, 2027?"
   },
@@ -33133,9 +33133,9 @@
   "0x01def973d900d1e87674e3be906e8767d1000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.505,
+   "mid": 0.485,
    "share": 1.0,
-   "reward": 21.00749845378455,
+   "reward": 21.289981030375547,
    "fills": 0,
    "q": "Will Ania Guillermina Lastres Morera leave Cuba by June 30, 2027?"
   },
@@ -33187,9 +33187,9 @@
   "0x0215dce77676d0c2466cc494dc301a2461008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.42000000000000004,
+   "mid": 0.41500000000000004,
    "share": 1.0,
-   "reward": 6.006389367797437,
+   "reward": 6.345368459706634,
    "fills": 0,
    "q": "Will \"No Man's Sky\" win Labor of Love at the 2026 Steam Awards?"
   },
@@ -33396,7 +33396,7 @@
    "cash": 0.0,
    "mid": 0.51,
    "share": 1.0,
-   "reward": 51.6666800566266,
+   "reward": 52.19633488773473,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -33619,9 +33619,9 @@
   "0x01d334b2cd532bb36f18c1dea0dd0f7bd3000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.435,
+   "mid": 0.425,
    "share": 1.0,
-   "reward": 29.32006652211146,
+   "reward": 29.67316974285021,
    "fills": 0,
    "q": "Trump admin releases or unredacts new Epstein files by January 31, 2027?"
   },
@@ -33720,7 +33720,7 @@
    "cash": 0.0,
    "mid": 0.44899999999999995,
    "share": 1.0,
-   "reward": 3.7898079138623815,
+   "reward": 4.044042232794279,
    "fills": 0,
    "q": "Will \"The Blood of Dawnwalker\" win Outstanding Story-Rich Game at the 2026 Steam"
   },
@@ -33745,9 +33745,9 @@
   "0x021e80851262c64bbcf43010e3567be9e4008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.405,
+   "mid": 0.41000000000000003,
    "share": 1.0,
-   "reward": 18.903334244630397,
+   "reward": 19.129320305903196,
    "fills": 0,
    "q": "Will David Lisnard win the most votes in the first round of the 2027 French pres"
   },
@@ -33808,9 +33808,9 @@
   "0x02732789772877c6b3d1b3c737c7fe370e008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.175,
-   "share": 1.0,
-   "reward": 21.59017870493509,
+   "mid": 0.155,
+   "share": 0.08965517241379294,
+   "reward": 21.720753691077544,
    "fills": 0,
    "q": "Will David Lisnard win the most votes in the first round of the 2027 French pres"
   },
@@ -33981,7 +33981,7 @@
    "cash": 0.0,
    "mid": 0.328,
    "share": 1.0,
-   "reward": 9.741979347740616,
+   "reward": 9.911468893695215,
    "fills": 0,
    "q": "Will \"Moon Sweepers\" win Sit Back and Relax at the 2026 Steam Awards?"
   },
@@ -34006,9 +34006,9 @@
   "0x02ea8b4b1a2340f2638a19d4c67344ba84008000000000000000000000000400": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.56,
-   "share": null,
-   "reward": 13.36909716831968,
+   "mid": 0.785,
+   "share": 0.21951219512195136,
+   "reward": 13.556237797053447,
    "fills": 0,
    "q": "Will Canada's monthly inflation be -0.4% or higher in December?"
   },
@@ -34087,9 +34087,9 @@
   "0x027cf5b3e49a27410958e8fa1a8456188b008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.69,
-   "share": 1.0,
-   "reward": 15.869837018223825,
+   "mid": 0.565,
+   "share": 0.12490761271249022,
+   "reward": 16.220060356165522,
    "fills": 0,
    "q": "Will David Lisnard win the most votes in the first round of the 2027 French pres"
   },
@@ -34114,9 +34114,9 @@
   "0x02732789772877c6b3d1b3c737c7fe370e008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.8,
-   "share": 0.026081373886525826,
-   "reward": 9.263756122307083,
+   "mid": 0.79,
+   "share": null,
+   "reward": 9.266564317503475,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -34134,7 +34134,7 @@
    "cash": 0.0,
    "mid": 0.5599999999999999,
    "share": 1.0,
-   "reward": 7.283890474184797,
+   "reward": 7.502814471042821,
    "fills": 0,
    "q": "Will David Lisnard win the most votes in the first round of the 2027 French pres"
   },
@@ -34152,34 +34152,34 @@
    "cash": 0.0,
    "mid": 0.32,
    "share": 1.0,
-   "reward": 5.1529363582139425,
+   "reward": 5.329487968583315,
    "fills": 0,
    "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French"
   },
   "0x02f46f8537c3ff8d471aa8dbb12c08a7f2008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.25,
-   "share": 0.06624935931689553,
-   "reward": 6.293522827739098,
+   "mid": 0.26,
+   "share": null,
+   "reward": 6.305985784424032,
    "fills": 0,
    "q": "Will UK annual inflation be between 3.5% and 3.7% in December?"
   },
   "0x02a1397ba934acfdb212148a3108ad0de2008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.875,
-   "share": null,
-   "reward": 2.357177073016591,
+   "mid": 0.54,
+   "share": 1.0,
+   "reward": 2.5351972804183704,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
   "0x0241d148b989c290472fcfe8a648b0cd8d008000000000000000000000000600": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.28150000000000003,
+   "mid": 0.2805,
    "share": 1.0,
-   "reward": 3.3083504209667445,
+   "reward": 3.484902031336117,
    "fills": 0,
    "q": "Will Jordan Bardella win the most votes in the first round of the 2027 French pr"
   },
@@ -34204,9 +34204,9 @@
   "0x02a1397ba934acfdb212148a3108ad0de2008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.365,
+   "mid": 0.48,
    "share": 1.0,
-   "reward": 3.2737983362597447,
+   "reward": 3.546135530278639,
    "fills": 0,
    "q": "Will David Lisnard win the most votes in the first round of the 2027 French pres"
   },
@@ -34215,16 +34215,16 @@
    "cash": 0.0,
    "mid": 0.3695,
    "share": 1.0,
-   "reward": 2.2893548120061555,
+   "reward": 2.5224029376937285,
    "fills": 0,
    "q": "Will Jordan Bardella win the most votes in the first round of the 2027 French pr"
   },
   "0x02f46f8537c3ff8d471aa8dbb12c08a7f2008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.22049999999999997,
+   "mid": 0.242,
    "share": 1.0,
-   "reward": 3.4723933401427884,
+   "reward": 3.7654372385351915,
    "fills": 0,
    "q": "Will UK annual inflation be 3.1% or less in December?"
   },
@@ -34233,7 +34233,7 @@
    "cash": 0.0,
    "mid": 0.48,
    "share": 1.0,
-   "reward": 3.0139319589154585,
+   "reward": 3.218731826943932,
    "fills": 0,
    "q": "Will \"BOMBANANA!\" win Better With Friends at the 2026 Steam Awards?"
   },
@@ -34242,7 +34242,7 @@
    "cash": 0.0,
    "mid": 0.49,
    "share": 1.0,
-   "reward": 5.263400603836336,
+   "reward": 6.057622583160801,
    "fills": 0,
    "q": "Will the Reserve Bank of Australia make no change to the cash rate target at the"
   },
@@ -34251,7 +34251,7 @@
    "cash": 0.0,
    "mid": 0.495,
    "share": 1.0,
-   "reward": 1.5342077127071443,
+   "reward": 1.781379967224267,
    "fills": 0,
    "q": "Will David Lisnard win the most votes in the first round of the 2027 French pres"
   },
@@ -34260,7 +34260,7 @@
    "cash": 0.0,
    "mid": 0.45,
    "share": 1.0,
-   "reward": 1.3278573742702051,
+   "reward": 1.5467813711282279,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -34269,16 +34269,16 @@
    "cash": 0.0,
    "mid": 0.44,
    "share": 1.0,
-   "reward": 1.418927170507334,
+   "reward": 1.6166649741210322,
    "fills": 0,
    "q": "Will \"Gamble With Your Friends\" win Better With Friends at the 2026 Steam Awards"
   },
   "0x021e80851262c64bbcf43010e3567be9e4008000000000000000000000000400": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4055,
+   "mid": 0.40700000000000003,
    "share": 1.0,
-   "reward": 1.4893802551869995,
+   "reward": 1.715366316459797,
    "fills": 0,
    "q": "Will Fran\u00e7ois Hollande win the most votes in the first round of the 2027 French "
   }
@@ -164701,17 +164701,30 @@
    "w": 2996107
   },
   {
-   "ts": "2026-12-19T07:29:12.265244+00:00",
-   "dt_h": 0.167,
-   "reward_tick": 8.1457,
-   "reward_total": 79847.87,
+   "ts": "2026-12-19T07:29:20.660322+00:00",
+   "dt_h": 0.169,
+   "reward_tick": 8.26,
+   "reward_total": 79847.98,
    "mm_value": -688.26,
-   "net": 79159.61,
-   "avg_share": 0.9498,
+   "net": 79159.73,
+   "avg_share": 0.9501,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2996108
+  },
+  {
+   "ts": "2026-12-19T07:39:22.427610+00:00",
+   "dt_h": 0.17,
+   "reward_tick": 7.9314,
+   "reward_total": 79855.92,
+   "mm_value": -688.26,
+   "net": 79167.66,
+   "avg_share": 0.8916,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2996109
   }
  ],
  "fills": [
@@ -170647,8 +170660,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 79847.86986916835,
- "last_ts": 1797665352.2652442,
+ "reward_total": 79855.91564968816,
+ "last_ts": 1797665962.4276097,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -170659,8 +170672,8 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-19T07:29:12.265244+00:00",
-  "dt_h": 0.031,
+  "ts": "2026-12-19T07:39:22.427610+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
@@ -170740,7 +170753,7 @@
     "q": "Will any AI model reach 90% on HLE-Diamond by Marc",
     "mid": 0.49,
     "share": 1.0,
-    "earned": 0.0058,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
@@ -170752,9 +170765,9 @@
    },
    {
     "q": "Will an Anthropic AI model reach 1550 Overall Aren",
-    "mid": 0.555,
+    "mid": 0.557,
     "share": 1.0,
-    "earned": 0.0058,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
@@ -170768,175 +170781,161 @@
     "q": "Another critical Cloudflare incident by January 31",
     "mid": 0.485,
     "share": 1.0,
-    "earned": 0.0019,
+    "earned": 0.001,
     "inv": 0.0
    },
    {
     "q": "Will Anglo American (AAL) Q4 2026 De Beers price p",
-    "mid": 0.575,
+    "mid": 0.54,
     "share": 1.0,
-    "earned": 0.0013,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
     "mid": 0.51,
     "share": 1.0,
-    "earned": 0.0969,
+    "earned": 0.0521,
     "inv": 0.0
    },
    {
     "q": "Will David Lisnard win the most votes in the first",
-    "mid": 0.405,
+    "mid": 0.41,
     "share": 1.0,
-    "earned": 0.0413,
+    "earned": 0.0222,
     "inv": 0.0
    },
    {
     "q": "Will David Lisnard win the most votes in the first",
-    "mid": 0.175,
-    "share": 1.0,
-    "earned": 0.062,
+    "mid": 0.155,
+    "share": 0.0897,
+    "earned": 0.003,
     "inv": 0.0
    },
    {
     "q": "Will Israel pass a two-or-more-year national budge",
-    "mid": 0.425,
+    "mid": 0.43,
     "share": 1.0,
-    "earned": 0.0788,
+    "earned": 0.0424,
     "inv": 0.0
    },
    {
     "q": "Will \"Moon Sweepers\" win Sit Back and Relax at the",
     "mid": 0.328,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0167,
     "inv": 0.0
    },
    {
     "q": "Will \"Big Walk\" win Sit Back and Relax at the 2026",
     "mid": 0.689,
     "share": 1.0,
-    "earned": 0.0672,
+    "earned": 0.0361,
     "inv": 0.0
    },
    {
     "q": "Will David Lisnard win the most votes in the first",
-    "mid": 0.69,
-    "share": 1.0,
-    "earned": 0.0711,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Marine Le Pen win the most votes in the first",
-    "mid": 0.8,
-    "share": 0.0261,
-    "earned": 0.0018,
+    "mid": 0.565,
+    "share": 0.1249,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Ania Guillermina Lastres Morera leave Cuba by",
-    "mid": 0.505,
+    "mid": 0.485,
     "share": 1.0,
-    "earned": 0.0517,
+    "earned": 0.0278,
     "inv": 0.0
    },
    {
     "q": "Will David Lisnard win the most votes in the first",
     "mid": 0.56,
     "share": 1.0,
-    "earned": 0.04,
+    "earned": 0.0215,
     "inv": 0.0
    },
    {
     "q": "Trump admin releases or unredacts new Epstein file",
-    "mid": 0.435,
+    "mid": 0.425,
     "share": 1.0,
-    "earned": 0.0646,
+    "earned": 0.0347,
     "inv": 0.0
    },
    {
     "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the ",
     "mid": 0.32,
     "share": 1.0,
-    "earned": 0.0323,
-    "inv": 0.0
-   },
-   {
-    "q": "Will UK annual inflation be between 3.5% and 3.7% ",
-    "mid": 0.25,
-    "share": 0.0662,
-    "earned": 0.0042,
+    "earned": 0.0174,
     "inv": 0.0
    },
    {
     "q": "Will Jordan Bardella win the most votes in the fir",
-    "mid": 0.282,
+    "mid": 0.281,
     "share": 1.0,
-    "earned": 0.0323,
+    "earned": 0.0174,
     "inv": 0.0
    },
    {
     "q": "Will David Lisnard win the most votes in the first",
-    "mid": 0.365,
+    "mid": 0.48,
     "share": 1.0,
-    "earned": 0.062,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will \"No Man's Sky\" win Labor of Love at the 2026 ",
-    "mid": 0.42,
+    "mid": 0.415,
     "share": 1.0,
-    "earned": 0.062,
+    "earned": 0.0333,
     "inv": 0.0
    },
    {
     "q": "Will Jordan Bardella win the most votes in the fir",
     "mid": 0.369,
     "share": 1.0,
-    "earned": 0.0426,
+    "earned": 0.0229,
     "inv": 0.0
    },
    {
     "q": "Will the 10-year Japanese government bond yield on",
     "mid": 0.163,
     "share": 1.0,
-    "earned": 0.0026,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will UK annual inflation be 3.1% or less in Decemb",
-    "mid": 0.22,
+    "mid": 0.242,
     "share": 1.0,
-    "earned": 0.0581,
+    "earned": 0.0312,
     "inv": 0.0
    },
    {
     "q": "Will \"BOMBANANA!\" win Better With Friends at the 2",
     "mid": 0.48,
     "share": 1.0,
-    "earned": 0.0375,
+    "earned": 0.0201,
     "inv": 0.0
    },
    {
     "q": "Will the Reserve Bank of Australia make no change ",
     "mid": 0.49,
     "share": 1.0,
-    "earned": 0.1809,
+    "earned": 0.0972,
     "inv": 0.0
    },
    {
     "q": "Will David Lisnard win the most votes in the first",
     "mid": 0.495,
     "share": 1.0,
-    "earned": 0.0452,
+    "earned": 0.0243,
     "inv": 0.0
    },
    {
     "q": "Will Ellie Cohanim be the next nominee for US Amba",
-    "mid": 0.26,
-    "share": 1.0,
-    "earned": 0.0723,
+    "mid": 0.255,
+    "share": 0.0108,
+    "earned": 0.0004,
     "inv": 0.0
    },
    {
@@ -170950,69 +170949,69 @@
     "q": "Will Marine Le Pen win the most votes in the first",
     "mid": 0.45,
     "share": 1.0,
-    "earned": 0.04,
+    "earned": 0.0215,
     "inv": 0.0
    },
    {
     "q": "Will Mike Lawler be the next nominee for US Ambass",
-    "mid": 0.225,
-    "share": 1.0,
-    "earned": 0.062,
+    "mid": 0.17,
+    "share": 0.4367,
+    "earned": 0.0146,
     "inv": 0.0
    },
    {
     "q": "Will \"MECCHA CHAMELEON\" win Defies Description at ",
-    "mid": 0.726,
+    "mid": 0.727,
     "share": 1.0,
-    "earned": 0.04,
+    "earned": 0.0215,
     "inv": 0.0
    },
    {
     "q": "Will \"Gamble With Your Friends\" win Better With Fr",
     "mid": 0.44,
     "share": 1.0,
-    "earned": 0.0362,
+    "earned": 0.0194,
     "inv": 0.0
    },
    {
     "q": "Will \"The Blood of Dawnwalker\" win Outstanding Sto",
     "mid": 0.449,
     "share": 1.0,
-    "earned": 0.0465,
+    "earned": 0.025,
     "inv": 0.0
    },
    {
     "q": "Will Fran\u00e7ois Hollande win the most votes in the f",
-    "mid": 0.406,
+    "mid": 0.407,
     "share": 1.0,
-    "earned": 0.0413,
+    "earned": 0.0222,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Canada's monthly inflation be -0.4% or higher",
+    "mid": 0.785,
+    "share": 0.2195,
+    "earned": 0.0112,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Marine Le Pen win the most votes in the first",
+    "mid": 0.54,
+    "share": 1.0,
+    "earned": 0.0354,
     "inv": 0.0
    }
   ],
-  "reward_tick": 1.4884,
-  "reward_total": 79847.87,
+  "reward_tick": 0.701,
+  "reward_total": 79855.92,
   "mm_value": -688.26,
-  "net": 79159.61,
-  "avg_share": 0.9498,
+  "net": 79167.66,
+  "avg_share": 0.8916,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-28T07:09:05.209847+00:00",
-   "swapped": 3,
-   "out": [
-    "Will the 7-day average ship traffic through the Ba",
-    "Will Yair Golan be the next Israeli Minister of Na",
-    "Will the 10-year Treasury yield dip below 4.8% bef"
-   ],
-   "in": [
-    "Will the median home value in the US be less than ",
-    "Will the 7-day average ship traffic through the Su",
-    "Will the 7-day average ship traffic through the Ma"
-   ]
-  },
   {
    "ts": "2026-11-28T08:10:25.570538+00:00",
    "swapped": 2,
@@ -179136,7 +179135,19 @@
     "Will \"The Blood of Dawnwalker\" win Outstanding Sto",
     "Will Fran\u00e7ois Hollande win the most votes in the f"
    ]
+  },
+  {
+   "ts": "2026-12-19T07:33:20.793119+00:00",
+   "swapped": 2,
+   "out": [
+    "Will Marine Le Pen win the most votes in the first",
+    "Will UK annual inflation be between 3.5% and 3.7% "
+   ],
+   "in": [
+    "Will Canada's monthly inflation be -0.4% or higher",
+    "Will Marine Le Pen win the most votes in the first"
+   ]
   }
  ],
- "reviewed_at": 1797661977.1891408
+ "reviewed_at": 1797665600.793119
 }

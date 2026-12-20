@@ -769,21 +769,6 @@
    "rate0": 49.0
   },
   {
-   "cond": "0x029d25ad33a6e0f416015fc8826a60dfd9008000000000000000000000000400",
-   "question": "Will Pete Hegseth be the next to leave the Trump Cabinet before 2029?",
-   "yes": "1182280720461920584911599659993390667895405366969975253630951426761227764736",
-   "no": "1182280720461920584911599659993390667895405366969975253630951426761227764737",
-   "rate": 50.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 49.0,
-   "end": "2029-01-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 49.0
-  },
-  {
    "cond": "0x0293256fc3676b8edc3136006009a16953008000000000000000000000000100",
    "question": "Will \"The Witcher 3: Wild Hunt\" win Hall of Fame at the 2026 Steam Awards?",
    "yes": "1164610593436308034614497721331562430519554681281329420419475880576668401920",
@@ -797,6 +782,21 @@
    "end": "2027-02-01T04:59:00Z",
    "share0": 1.0,
    "rate0": 46.0
+  },
+  {
+   "cond": "0x02c96d50bb12ce233437d15a009f9d59f6008000000000000000000000000000",
+   "question": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Morbihan?",
+   "yes": "1260516424035656133241105081155309636984628840285166525825910806507230855168",
+   "no": "1260516424035656133241105081155309636984628840285166525825910806507230855169",
+   "rate": 83.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 83.0,
+   "end": "2027-04-19T03:59:00Z",
+   "share0": 1.0,
+   "rate0": 83.0
   }
  ],
  "positions": {
@@ -4523,7 +4523,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4825,
+   "mid": 0.4835,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -27960,7 +27960,7 @@
    "cash": 0.0,
    "mid": 0.645,
    "share": 1.0,
-   "reward": 181.86715115111537,
+   "reward": 182.31187341515187,
    "fills": 0,
    "q": "Will Emir Zild\u017eovi\u0107 be the next Serbian Minister of Finance?"
   },
@@ -28536,7 +28536,7 @@
    "cash": 0.0,
    "mid": 0.46,
    "share": 1.0,
-   "reward": 90.68621768885167,
+   "reward": 90.7179835648543,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
@@ -28624,9 +28624,9 @@
   "0x011a3fa342540117a476d35c55af5ed6c3000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.593,
+   "mid": 0.5835,
    "share": 1.0,
-   "reward": 83.18324568766484,
+   "reward": 83.20252793306489,
    "fills": 0,
    "q": "Will an Anthropic AI model reach 1550 Overall Arena Score by March 31, 2027?"
   },
@@ -29688,7 +29688,7 @@
    "cash": 0.0,
    "mid": 0.48850000000000005,
    "share": 1.0,
-   "reward": 184.9811568111913,
+   "reward": 185.22116565209993,
    "fills": 0,
    "q": "Will Rafael Fiziev fight Dan Hooker next?"
   },
@@ -30624,7 +30624,7 @@
    "cash": 0.0,
    "mid": 0.595,
    "share": 1.0,
-   "reward": 155.5029971199386,
+   "reward": 156.00419205242426,
    "fills": 0,
    "q": "Will Winston Peters be the next New Zealand Minister of Foreign Affairs?"
   },
@@ -30820,9 +30820,9 @@
   "0x010ceaa89ef3e6250a69271c1527066d80000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.48,
+   "mid": 0.475,
    "share": 1.0,
-   "reward": 7.453456389156632,
+   "reward": 7.459819521981684,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $85?"
   },
@@ -30847,9 +30847,9 @@
   "0x029d25ad33a6e0f416015fc8826a60dfd9008000000000000000000000000400": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.36,
-   "share": 1.0,
-   "reward": 14.154699720934701,
+   "mid": 0.28,
+   "share": null,
+   "reward": 14.29333310637331,
    "fills": 0,
    "q": "Will Pete Hegseth be the next to leave the Trump Cabinet before 2029?"
   },
@@ -30973,9 +30973,9 @@
   "0x025238260dd7158c541db56247a5c55eba008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.7015,
+   "mid": 0.7044999999999999,
    "share": 1.0,
-   "reward": 65.17809078704269,
+   "reward": 65.56634038263016,
    "fills": 0,
    "q": "Will \"MECCHA CHAMELEON\" win Defies Description at the 2026 Steam Awards?"
   },
@@ -31522,9 +31522,9 @@
   "0x02cd28ce1561faf132cae999fc102ceafe008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.27999999999999997,
+   "mid": 0.28,
    "share": 1.0,
-   "reward": 74.27438379652098,
+   "reward": 74.6343970578839,
    "fills": 0,
    "q": "Will Mike Lawler be the next nominee for US Ambassador to the UN?"
   },
@@ -32521,9 +32521,9 @@
   "0x0293256fc3676b8edc3136006009a16953008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.3175,
+   "mid": 0.3235,
    "share": 1.0,
-   "reward": 22.442312970247368,
+   "reward": 22.45931691842261,
    "fills": 0,
    "q": "Will \"The Witcher 3: Wild Hunt\" win Hall of Fame at the 2026 Steam Awards?"
   },
@@ -32559,7 +32559,7 @@
    "cash": 0.0,
    "mid": 0.275,
    "share": 1.0,
-   "reward": 85.4399369760553,
+   "reward": 85.72230031830074,
    "fills": 0,
    "q": "By Jun 30, 2027: \u2191 40%"
   },
@@ -33063,7 +33063,7 @@
    "cash": 0.0,
    "mid": 0.21999999999999997,
    "share": 1.0,
-   "reward": 16.59609961925761,
+   "reward": 16.81493120949781,
    "fills": 0,
    "q": "Will Michael B. Jordan be named People's Sexiest Man Alive in 2027?"
   },
@@ -33133,9 +33133,9 @@
   "0x01def973d900d1e87674e3be906e8767d1000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.5700000000000001,
+   "mid": 0.56,
    "share": 1.0,
-   "reward": 43.18389235422644,
+   "reward": 43.22624685556324,
    "fills": 0,
    "q": "Will Ania Guillermina Lastres Morera leave Cuba by June 30, 2027?"
   },
@@ -33196,9 +33196,9 @@
   "0x024ad67dfd71dfad21cd313d5a38bb09f6008000000000000000000000000400": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.21,
+   "mid": 0.2095,
    "share": 1.0,
-   "reward": 25.008829438512954,
+   "reward": 25.178247443860204,
    "fills": 0,
    "q": "Will \"Final Fantasy Resonance\" win Outstanding Story-Rich Game at the 2026 Steam"
   },
@@ -34024,9 +34024,9 @@
   "0x02c96d50bb12ce233437d15a009f9d59f6008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.7,
-   "share": null,
-   "reward": 17.456407622302343,
+   "mid": 0.76,
+   "share": 1.0,
+   "reward": 17.696718768656027,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -34231,9 +34231,9 @@
   "0x02e31a8b5482556f83b9ca6314a8f3899a008000000000000000000000000e00": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.42500000000000004,
+   "mid": 0.43000000000000005,
    "share": 1.0,
-   "reward": 22.052804728886194,
+   "reward": 22.285754486238663,
    "fills": 0,
    "q": "Will \"BOMBANANA!\" win Better With Friends at the 2026 Steam Awards?"
   },
@@ -34332,7 +34332,7 @@
    "cash": 0.0,
    "mid": 0.2845,
    "share": 1.0,
-   "reward": 10.449886808353895,
+   "reward": 10.760486484823858,
    "fills": 0,
    "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French"
   },
@@ -34413,7 +34413,7 @@
    "cash": 0.0,
    "mid": 0.36000000000000004,
    "share": 1.0,
-   "reward": 13.938187617311868,
+   "reward": 14.460559800465894,
    "fills": 0,
    "q": "Will David Lisnard win the most votes in the first round of the 2027 French pres"
   },
@@ -34440,7 +34440,7 @@
    "cash": 0.0,
    "mid": 0.465,
    "share": 1.0,
-   "reward": 15.986691111665644,
+   "reward": 16.23375903613038,
    "fills": 0,
    "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French"
   },
@@ -34456,9 +34456,9 @@
   "0x021e80851262c64bbcf43010e3567be9e4008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.715,
+   "mid": 0.6799999999999999,
    "share": 1.0,
-   "reward": 11.420638257783736,
+   "reward": 11.434756424896007,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -34485,7 +34485,7 @@
    "cash": 0.0,
    "mid": 0.39,
    "share": 1.0,
-   "reward": 18.580389780029623,
+   "reward": 18.926284874280263,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -34521,7 +34521,7 @@
    "cash": 0.0,
    "mid": 0.7949999999999999,
    "share": 1.0,
-   "reward": 17.985327372755766,
+   "reward": 18.190040795883696,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -34575,7 +34575,7 @@
    "cash": 0.0,
    "mid": 0.47000000000000003,
    "share": 1.0,
-   "reward": 10.415843282173633,
+   "reward": 10.662911206638375,
    "fills": 0,
    "q": "Will David Lisnard win the most votes in the first round of the 2027 French pres"
   },
@@ -34636,9 +34636,9 @@
   "0x02eed61e06101a4cfa33cf797068b019f0008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.44,
+   "mid": 0.445,
    "share": 1.0,
-   "reward": 7.659868021877826,
+   "reward": 7.921054113454839,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -34654,18 +34654,18 @@
   "0x02eed61e06101a4cfa33cf797068b019f0008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.45,
+   "mid": 0.295,
    "share": 1.0,
-   "reward": 9.23440856849154,
+   "reward": 9.470048272242703,
    "fills": 0,
    "q": "Will David Lisnard win the most votes in the first round of the 2027 French pres"
   },
   "0x02bf88db82af246898354afd3d94075176008000000000000000000000000300": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.46499999999999997,
+   "mid": 0.47,
    "share": 1.0,
-   "reward": 6.563357982787271,
+   "reward": 7.029257497492214,
    "fills": 0,
    "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French"
   },
@@ -34674,34 +34674,34 @@
    "cash": 0.0,
    "mid": 0.73,
    "share": 1.0,
-   "reward": 6.246837425447176,
+   "reward": 6.3950781801260215,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
   "0x024afe205a21adbe2613c7e02eab8d9acc008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.475,
+   "mid": 0.48,
    "share": 1.0,
-   "reward": 6.409876830674434,
+   "reward": 6.600472086690092,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
   "0x024afe205a21adbe2613c7e02eab8d9acc008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.47,
+   "mid": 0.485,
    "share": 1.0,
-   "reward": 6.456346199758074,
+   "reward": 6.654000539329869,
    "fills": 0,
    "q": "Will David Lisnard win the most votes in the first round of the 2027 French pres"
   },
   "0x024afe205a21adbe2613c7e02eab8d9acc008000000000000000000000000300": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.45,
+   "mid": 0.485,
    "share": 1.0,
-   "reward": 6.635325136242643,
+   "reward": 6.800909792932648,
    "fills": 0,
    "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French"
   },
@@ -34717,9 +34717,9 @@
   "0x02e31a8b5482556f83b9ca6314a8f3899a008000000000000000000000001000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.2325,
+   "mid": 0.442,
    "share": 1.0,
-   "reward": 4.723747270537747,
+   "reward": 4.819191268773542,
    "fills": 0,
    "q": "Will \"Far Far West\" win Better With Friends at the 2026 Steam Awards?"
   },
@@ -34728,25 +34728,25 @@
    "cash": 0.0,
    "mid": 0.665,
    "share": 0.6020748425342725,
-   "reward": 4.551239485457362,
+   "reward": 4.599275767481344,
    "fills": 0,
    "q": "Next Astra Model (6.4+) released by January 31, 2027?"
   },
   "0x02f21316d4fd2ae36d8fcdd32dd3adb18a008000000000000000000000000700": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.346,
+   "mid": 0.342,
    "share": 1.0,
-   "reward": 2.2179051859594052,
+   "reward": 2.4226186090873347,
    "fills": 0,
    "q": "Will \"Shift at Midnight\" win This Is My Job Now at the 2026 Steam Awards?"
   },
   "0x02894ab2cf1b68416a647e513f043ede04008000000000000000000000000500": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.269,
+   "mid": 0.26,
    "share": 1.0,
-   "reward": 1.9387138531053507,
+   "reward": 2.0869546077841954,
    "fills": 0,
    "q": "Will OpenAI\u2019s valuation be between $1.25T and $1.35T at the end of January 2027?"
   },
@@ -34764,7 +34764,7 @@
    "cash": 0.0,
    "mid": 0.2895,
    "share": 1.0,
-   "reward": 2.0120459349646613,
+   "reward": 2.3861773634398427,
    "fills": 0,
    "q": "Will Alina Habba be the next nominee for US Ambassador to the UN?"
   }
@@ -166994,17 +166994,30 @@
    "w": 2996246
   },
   {
-   "ts": "2026-12-20T06:37:35.626387+00:00",
-   "dt_h": 0.136,
-   "reward_tick": 5.9359,
-   "reward_total": 80766.28,
+   "ts": "2026-12-20T06:39:35.428044+00:00",
+   "dt_h": 0.17,
+   "reward_tick": 7.4121,
+   "reward_total": 80767.75,
    "mm_value": -688.26,
-   "net": 80078.02,
+   "net": 80079.5,
    "avg_share": 0.9895,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2996247
+  },
+  {
+   "ts": "2026-12-20T06:47:45.531206+00:00",
+   "dt_h": 0.138,
+   "reward_tick": 6.2844,
+   "reward_total": 80774.04,
+   "mm_value": -688.26,
+   "net": 80085.78,
+   "avg_share": 0.9895,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2996248
   }
  ],
  "fills": [
@@ -172940,8 +172953,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 80766.27844342489,
- "last_ts": 1797748655.626387,
+ "reward_total": 80774.03910984655,
+ "last_ts": 1797749265.5312061,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -172952,12 +172965,12 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-20T06:37:35.626387+00:00",
+  "ts": "2026-12-20T06:47:45.531206+00:00",
   "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
-    "mid": 0.482,
+    "mid": 0.483,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -173045,7 +173058,7 @@
    },
    {
     "q": "Will an Anthropic AI model reach 1550 Overall Aren",
-    "mid": 0.593,
+    "mid": 0.584,
     "share": 1.0,
     "earned": 0.0031,
     "inv": 0.0
@@ -173059,14 +173072,14 @@
    },
    {
     "q": "Will Anglo American (AAL) Q4 2026 De Beers price p",
-    "mid": 0.48,
+    "mid": 0.475,
     "share": 1.0,
-    "earned": 0.0007,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Ania Guillermina Lastres Morera leave Cuba by",
-    "mid": 0.57,
+    "mid": 0.56,
     "share": 1.0,
     "earned": 0.0042,
     "inv": 0.0
@@ -173115,9 +173128,9 @@
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
-    "mid": 0.44,
+    "mid": 0.445,
     "share": 1.0,
-    "earned": 0.0257,
+    "earned": 0.0258,
     "inv": 0.0
    },
    {
@@ -173129,14 +173142,14 @@
    },
    {
     "q": "Will David Lisnard win the most votes in the first",
-    "mid": 0.45,
+    "mid": 0.295,
     "share": 1.0,
-    "earned": 0.0257,
+    "earned": 0.0258,
     "inv": 0.0
    },
    {
     "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the ",
-    "mid": 0.465,
+    "mid": 0.47,
     "share": 1.0,
     "earned": 0.0459,
     "inv": 0.0
@@ -173150,28 +173163,28 @@
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
-    "mid": 0.475,
+    "mid": 0.48,
     "share": 1.0,
     "earned": 0.0188,
     "inv": 0.0
    },
    {
     "q": "Will David Lisnard win the most votes in the first",
-    "mid": 0.47,
+    "mid": 0.485,
     "share": 1.0,
     "earned": 0.0195,
     "inv": 0.0
    },
    {
     "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the ",
-    "mid": 0.45,
+    "mid": 0.485,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0181,
     "inv": 0.0
    },
    {
     "q": "Will \"Far Far West\" win Better With Friends at the",
-    "mid": 0.233,
+    "mid": 0.442,
     "share": 1.0,
     "earned": 0.0104,
     "inv": 0.0
@@ -173180,19 +173193,19 @@
     "q": "Next Astra Model (6.4+) released by January 31, 20",
     "mid": 0.665,
     "share": 0.6021,
-    "earned": 0.0015,
+    "earned": 0.0063,
     "inv": 0.0
    },
    {
     "q": "Will \"BOMBANANA!\" win Better With Friends at the 2",
-    "mid": 0.425,
+    "mid": 0.43,
     "share": 1.0,
     "earned": 0.023,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
-    "mid": 0.715,
+    "mid": 0.68,
     "share": 1.0,
     "earned": 0.0014,
     "inv": 0.0
@@ -173220,28 +173233,28 @@
    },
    {
     "q": "Will \"MECCHA CHAMELEON\" win Defies Description at ",
-    "mid": 0.702,
+    "mid": 0.704,
     "share": 1.0,
     "earned": 0.0383,
     "inv": 0.0
    },
    {
     "q": "Will \"Final Fantasy Resonance\" win Outstanding Sto",
-    "mid": 0.21,
+    "mid": 0.209,
     "share": 1.0,
     "earned": 0.0167,
     "inv": 0.0
    },
    {
     "q": "Will \"Shift at Midnight\" win This Is My Job Now at",
-    "mid": 0.346,
+    "mid": 0.342,
     "share": 1.0,
     "earned": 0.0202,
     "inv": 0.0
    },
    {
     "q": "Will OpenAI\u2019s valuation be between $1.25T and $1.3",
-    "mid": 0.269,
+    "mid": 0.26,
     "share": 1.0,
     "earned": 0.0146,
     "inv": 0.0
@@ -173268,44 +173281,30 @@
     "inv": 0.0
    },
    {
-    "q": "Will Pete Hegseth be the next to leave the Trump C",
-    "mid": 0.36,
+    "q": "Will \"The Witcher 3: Wild Hunt\" win Hall of Fame a",
+    "mid": 0.324,
     "share": 1.0,
-    "earned": 0.0348,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
-    "q": "Will \"The Witcher 3: Wild Hunt\" win Hall of Fame a",
-    "mid": 0.318,
+    "q": "Will Marine Le Pen win the most votes in the first",
+    "mid": 0.76,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0578,
     "inv": 0.0
    }
   ],
-  "reward_tick": 0.7461,
-  "reward_total": 80766.28,
+  "reward_tick": 0.7934,
+  "reward_total": 80774.04,
   "mm_value": -688.26,
-  "net": 80078.02,
+  "net": 80085.78,
   "avg_share": 0.9895,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-11-29T06:23:16.617181+00:00",
-   "swapped": 3,
-   "out": [
-    "Will Satanic have the most kills at BLAST Slam IX ",
-    "Will the 7-day average ship traffic through the Pa",
-    "Will the 7-day average ship traffic through the Su"
-   ],
-   "in": [
-    "Will Oded Forer be the next Israeli Minister of Ju",
-    "Will the 10-year Japanese government bond yield on",
-    "Will the 7-day average ship traffic through the St"
-   ]
-  },
   {
    "ts": "2026-11-29T07:24:08.562180+00:00",
    "swapped": 6,
@@ -181505,7 +181504,17 @@
     "Will Pete Hegseth be the next to leave the Trump C",
     "Will \"The Witcher 3: Wild Hunt\" win Hall of Fame a"
    ]
+  },
+  {
+   "ts": "2026-12-20T06:43:35.375989+00:00",
+   "swapped": 1,
+   "out": [
+    "Will Pete Hegseth be the next to leave the Trump C"
+   ],
+   "in": [
+    "Will Marine Le Pen win the most votes in the first"
+   ]
   }
  ],
- "reviewed_at": 1797745404.645042
+ "reviewed_at": 1797749015.3759887
 }

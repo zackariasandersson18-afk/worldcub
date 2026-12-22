@@ -619,21 +619,6 @@
    "rate0": 22.0
   },
   {
-   "cond": "0x014dd7d149a4af15ea7e5ec01971b958f7000000000000000000000000000000",
-   "question": "Will the Fed's upper bound reach 4.0% or lower in 2027?",
-   "yes": "589849590420159717830746626474003013014672566288631713913795740104155725824",
-   "no": "589849590420159717830746626474003013014672566288631713913795740104155725825",
-   "rate": 20.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 20.0,
-   "end": "2028-01-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 20.0
-  },
-  {
    "cond": "0x02f4e622420d0350fd5c89adbf3aad859f008000000000000000000000000000",
    "question": "Will Staehr join Falcons by February 1, 2027?",
    "yes": "1337324706226371535088581083195394765788815604992819419001729102579597574144",
@@ -769,34 +754,49 @@
    "rate0": 44.0
   },
   {
-   "cond": "0xc23fdf34eede9fb47841c4773c3937a56c1b6359b74da025979a32b9201e9afe",
-   "question": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 32+ by January 31?",
-   "yes": "78396210765134885642410883688522901595460511929398335779988791392734000827541",
-   "no": "95614034067800198049765946695028661064925496466051208215659969344884846460490",
-   "rate": 10.0,
+   "cond": "0x015ed7bba18b4324666e789d4e537ab3f0000000000000000000000000000000",
+   "question": "Daniel Ortega out as leader of Nicaragua by December 31, 2027?",
+   "yes": "619885406659589379078954751870691159331866905737041770259068364949056126976",
+   "no": "619885406659589379078954751870691159331866905737041770259068364949056126977",
+   "rate": 100.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
    "collateral": 18.7,
-   "est_reward_day": 40.0,
-   "end": "2027-02-01T04:59:00Z",
+   "est_reward_day": 100.0,
+   "end": "2028-01-01T04:59:00Z",
    "share0": 1.0,
-   "rate0": 40.0
+   "rate0": 100.0
   },
   {
-   "cond": "0x02dfb897f5b44b8dbd7ab682b3ab548191008000000000000000000000000200",
-   "question": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Nouvelle-Cal\u00e9donie?",
-   "yes": "1299906610767549259673869858906305787092622724134210194798284442769031168512",
-   "no": "1299906610767549259673869858906305787092622724134210194798284442769031168513",
-   "rate": 73.0,
+   "cond": "0x013ff27217c3456e60c3471b78598086ae000000000000000000000000000000",
+   "question": "Italy Election: PD & M5S Run in Same Coalition?",
+   "yes": "565297512216660599871653601742135264990391721747180633552504025652832239616",
+   "no": "565297512216660599871653601742135264990391721747180633552504025652832239617",
+   "rate": 100.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.7,
+   "est_reward_day": 100.0,
+   "end": "2027-12-23T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 100.0
+  },
+  {
+   "cond": "0x012abb4e25723329ba11de38e50c45e513000000000000000000000000000000",
+   "question": "Liu Guoliang purged by March 31, 2027?",
+   "yes": "527813158690182290778093727318992226290502872879532890758255014736434298880",
+   "no": "527813158690182290778093727318992226290502872879532890758255014736434298881",
+   "rate": 100.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
    "collateral": 18.700000000000003,
-   "est_reward_day": 69.0,
-   "end": "2027-04-19T03:59:00Z",
+   "est_reward_day": 100.0,
+   "end": "2027-04-01T03:59:00Z",
    "share0": 1.0,
-   "rate0": 69.0
+   "rate0": 100.0
   }
  ],
  "positions": {
@@ -4523,7 +4523,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.48,
+   "mid": 0.484,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -22423,9 +22423,9 @@
   "0xf062c34322fd3ff98b9eb32a5d6cc3ce687d61a332b7093dc7c3df3239848392": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.5740000000000001,
+   "mid": 0.5775,
    "share": 1.0,
-   "reward": 8.224532797140865,
+   "reward": 8.390743160319758,
    "fills": 0,
    "q": "Will Luka Doncic lead the NBA in three-pointers made per game in 2026-27?"
   },
@@ -25178,8 +25178,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.16,
-   "share": 0.2522388059701489,
-   "reward": 53.63982492173758,
+   "share": null,
+   "reward": 53.64887066798492,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 32+ b"
   },
@@ -27958,9 +27958,9 @@
   "0x020b91cc93206024af56aab6670fa3e14a008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.74,
+   "mid": 0.725,
    "share": 1.0,
-   "reward": 198.19458536096582,
+   "reward": 198.67153683791392,
    "fills": 0,
    "q": "Will Emir Zild\u017eovi\u0107 be the next Serbian Minister of Finance?"
   },
@@ -28534,9 +28534,9 @@
   "0x01fca37db8b80db527f4f91af4f2ca9ddb000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.52,
+   "mid": 0.525,
    "share": 1.0,
-   "reward": 98.97053824809268,
+   "reward": 99.00305766697552,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
@@ -28624,9 +28624,9 @@
   "0x011a3fa342540117a476d35c55af5ed6c3000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.5655,
+   "mid": 0.5800000000000001,
    "share": 1.0,
-   "reward": 89.39437051298114,
+   "reward": 89.41435901175582,
    "fills": 0,
    "q": "Will an Anthropic AI model reach 1550 Overall Arena Score by March 31, 2027?"
   },
@@ -29688,7 +29688,7 @@
    "cash": 0.0,
    "mid": 0.19999999999999998,
    "share": 1.0,
-   "reward": 244.45723789659345,
+   "reward": 244.6451278723609,
    "fills": 0,
    "q": "Will Rafael Fiziev fight Dan Hooker next?"
   },
@@ -30822,7 +30822,7 @@
    "cash": 0.0,
    "mid": 0.515,
    "share": 1.0,
-   "reward": 9.22258253279153,
+   "reward": 9.229809070321046,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $85?"
   },
@@ -30948,7 +30948,7 @@
    "cash": 0.0,
    "mid": 0.26,
    "share": 1.0,
-   "reward": 26.06303686430545,
+   "reward": 26.070263401834964,
    "fills": 0,
    "q": "Will \"Godzilla x Kong: Supernova\" Opening Weekend Box Office be between 50m and "
   },
@@ -31153,9 +31153,9 @@
   "0x02ebe157c0f33e07654d3e973381ae4168008000000000000000000000000600": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.458,
+   "mid": 0.368,
    "share": 1.0,
-   "reward": 14.659798125204912,
+   "reward": 14.67146832005815,
    "fills": 0,
    "q": "Will \"Little Nightmares VR: Altered Echoes\" win VR Game of the Year at the 2026 "
   },
@@ -31632,7 +31632,7 @@
    "cash": 0.0,
    "mid": 0.475,
    "share": 1.0,
-   "reward": 24.98163650513229,
+   "reward": 25.13339379325215,
    "fills": 0,
    "q": "Will Magomed Ankalaev fight Navajo Stirling next?"
   },
@@ -33133,9 +33133,9 @@
   "0x01def973d900d1e87674e3be906e8767d1000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.605,
+   "mid": 0.625,
    "share": 1.0,
-   "reward": 54.20614286757819,
+   "reward": 54.24950209275529,
    "fills": 0,
    "q": "Will Ania Guillermina Lastres Morera leave Cuba by June 30, 2027?"
   },
@@ -34133,8 +34133,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.645,
-   "share": 0.01477350210675385,
-   "reward": 18.10136267389209,
+   "share": null,
+   "reward": 18.106354207887684,
    "fills": 0,
    "q": "Will David Lisnard win the most votes in the first round of the 2027 French pres"
   },
@@ -34483,9 +34483,9 @@
   "0x027128b15b2b4e0b6ec297bafeb9336684008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.295,
+   "mid": 0.335,
    "share": 1.0,
-   "reward": 70.69916586655985,
+   "reward": 70.70569659507109,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -34528,9 +34528,9 @@
   "0x0199b7df131fc5e63e101752507eb73674000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.6599999999999999,
+   "mid": 0.665,
    "share": 1.0,
-   "reward": 33.357181585381795,
+   "reward": 33.57397771126732,
    "fills": 0,
    "q": "Will Waymo launch in Sacramento, CA by December 31, 2027?"
   },
@@ -34573,9 +34573,9 @@
   "0x0266d634b30a4e3d5af6fe5e39f25f3f2a008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.41500000000000004,
+   "mid": 0.43000000000000005,
    "share": 1.0,
-   "reward": 68.00048885197829,
+   "reward": 68.21005844033431,
    "fills": 0,
    "q": "Will David Lisnard win the most votes in the first round of the 2027 French pres"
   },
@@ -34591,9 +34591,9 @@
   "0x02871722cd0bd632fcd4a0f89e6c3b7639008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.44500000000000006,
+   "mid": 0.44000000000000006,
    "share": 1.0,
-   "reward": 10.22352341429619,
+   "reward": 10.671568741126249,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -34636,9 +34636,9 @@
   "0x02eed61e06101a4cfa33cf797068b019f0008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.45,
+   "mid": 0.455,
    "share": 1.0,
-   "reward": 52.38495755331496,
+   "reward": 52.55116791649386,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -34654,9 +34654,9 @@
   "0x02eed61e06101a4cfa33cf797068b019f0008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.28,
+   "mid": 0.41,
    "share": 1.0,
-   "reward": 45.96574626536012,
+   "reward": 46.05070739279473,
    "fills": 0,
    "q": "Will David Lisnard win the most votes in the first round of the 2027 French pres"
   },
@@ -34674,7 +34674,7 @@
    "cash": 0.0,
    "mid": 0.43,
    "share": 1.0,
-   "reward": 51.13283473517347,
+   "reward": 51.450802386472226,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -34683,7 +34683,7 @@
    "cash": 0.0,
    "mid": 0.185,
    "share": 1.0,
-   "reward": 46.97136675560531,
+   "reward": 47.14480365631373,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -34764,7 +34764,7 @@
    "cash": 0.0,
    "mid": 0.20149999999999998,
    "share": 1.0,
-   "reward": 28.763935345027893,
+   "reward": 28.785614957616446,
    "fills": 0,
    "q": "Will Alina Habba be the next nominee for US Ambassador to the UN?"
   },
@@ -34845,7 +34845,7 @@
    "cash": 0.0,
    "mid": 0.405,
    "share": 1.0,
-   "reward": 23.950318421260707,
+   "reward": 24.27551261008898,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -34890,7 +34890,7 @@
    "cash": 0.0,
    "mid": 0.36,
    "share": 1.0,
-   "reward": 31.943272153867607,
+   "reward": 32.07334982939892,
    "fills": 0,
    "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French"
   },
@@ -35032,9 +35032,9 @@
   "0x011bad0c070bb5afaf5fb47bd301d4383e000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.22499999999999998,
-   "share": 1.0,
-   "reward": 19.144498115117333,
+   "mid": 0.15000000000000002,
+   "share": 0.5398119282465362,
+   "reward": 19.33093806890196,
    "fills": 0,
    "q": "Will Waymo launch in Seattle, WA by December 31, 2027?"
   },
@@ -35059,9 +35059,9 @@
   "0x0266d634b30a4e3d5af6fe5e39f25f3f2a008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.37,
+   "mid": 0.34500000000000003,
    "share": 1.0,
-   "reward": 18.03225512618822,
+   "reward": 18.19846548936711,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -35104,9 +35104,9 @@
   "0x02eed61e06101a4cfa33cf797068b019f0008000000000000000000000000600": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.435,
+   "mid": 0.41,
    "share": 1.0,
-   "reward": 11.430877890774495,
+   "reward": 11.582635178894352,
    "fills": 0,
    "q": "Will Jordan Bardella win the most votes in the first round of the 2027 French pr"
   },
@@ -35142,7 +35142,7 @@
    "cash": 0.0,
    "mid": 0.322,
    "share": 1.0,
-   "reward": 9.996105046090154,
+   "reward": 10.162315409269047,
    "fills": 0,
    "q": "Will Rapha\u00ebl Glucksmann win the most votes in the first round of the 2027 French"
   },
@@ -35178,7 +35178,7 @@
    "cash": 0.0,
    "mid": 0.245,
    "share": 1.0,
-   "reward": 9.80348147808402,
+   "reward": 10.041957216558087,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -35203,9 +35203,9 @@
   "0x02894ab2cf1b68416a647e513f043ede04008000000000000000000000000400": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.3005,
+   "mid": 0.3035,
    "share": 1.0,
-   "reward": 7.231053659766918,
+   "reward": 7.404490560475327,
    "fills": 0,
    "q": "Will OpenAI\u2019s valuation be between $1.15T and $1.25T at the end of January 2027?"
   },
@@ -35223,7 +35223,7 @@
    "cash": 0.0,
    "mid": 0.29300000000000004,
    "share": 1.0,
-   "reward": 7.013424325041752,
+   "reward": 7.215767375868232,
    "fills": 0,
    "q": "Will Gaia represent Italy at Eurovision 2027?"
   },
@@ -35231,17 +35231,17 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.245,
-   "share": 0.22678069814460303,
-   "reward": 5.519219180662338,
+   "share": null,
+   "reward": 5.541701664690759,
    "fills": 0,
    "q": "Will the Fed's upper bound reach 4.0% or lower in 2027?"
   },
   "0x02f4e622420d0350fd5c89adbf3aad859f008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.465,
+   "mid": 0.47000000000000003,
    "share": 1.0,
-   "reward": 6.178451172356261,
+   "reward": 6.322981922946602,
    "fills": 0,
    "q": "Will Staehr join Falcons by February 1, 2027?"
   },
@@ -35250,9 +35250,36 @@
    "cash": 0.0,
    "mid": 0.42000000000000004,
    "share": 1.0,
-   "reward": 4.922740602429819,
+   "reward": 5.233481716199054,
    "fills": 0,
    "q": "Will \u00c9douard Philippe win the most votes in the first round of the 2027 French p"
+  },
+  "0x015ed7bba18b4324666e789d4e537ab3f0000000000000000000000000000000": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.17500000000000002,
+   "share": 1.0,
+   "reward": 0.13901318582119765,
+   "fills": 0,
+   "q": "Daniel Ortega out as leader of Nicaragua by December 31, 2027?"
+  },
+  "0x013ff27217c3456e60c3471b78598086ae000000000000000000000000000000": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.77,
+   "share": 1.0,
+   "reward": 0.13901318582119765,
+   "fills": 0,
+   "q": "Italy Election: PD & M5S Run in Same Coalition?"
+  },
+  "0x012abb4e25723329ba11de38e50c45e513000000000000000000000000000000": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.15000000000000002,
+   "share": 0.43852365432918955,
+   "reward": 0.0,
+   "fills": 0,
+   "q": "Liu Guoliang purged by March 31, 2027?"
   }
  },
  "history": [
@@ -170951,17 +170978,30 @@
    "w": 2996513
   },
   {
-   "ts": "2026-12-22T03:03:07.288109+00:00",
-   "dt_h": 0.061,
-   "reward_tick": 1.7572,
-   "reward_total": 82347.78,
+   "ts": "2026-12-22T03:09:31.652256+00:00",
+   "dt_h": 0.17,
+   "reward_tick": 4.8455,
+   "reward_total": 82350.87,
    "mm_value": -688.26,
-   "net": 81659.52,
-   "avg_share": 0.9323,
+   "net": 81662.61,
+   "avg_share": 0.9289,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2996514
+  },
+  {
+   "ts": "2026-12-22T03:13:31.660951+00:00",
+   "dt_h": 0.068,
+   "reward_tick": 2.1716,
+   "reward_total": 82353.04,
+   "mm_value": -688.26,
+   "net": 81664.78,
+   "avg_share": 0.9724,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2996515
   }
  ],
  "fills": [
@@ -176897,8 +176937,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 82347.77919050715,
- "last_ts": 1797908587.2881088,
+ "reward_total": 82353.03915097163,
+ "last_ts": 1797909211.6609514,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -176909,12 +176949,12 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-22T03:03:07.288109+00:00",
-  "dt_h": 0.027,
+  "ts": "2026-12-22T03:13:31.660951+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
-    "mid": 0.48,
+    "mid": 0.484,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -176988,9 +177028,9 @@
    },
    {
     "q": "Will any AI model reach 90% on HLE-Diamond by Marc",
-    "mid": 0.52,
+    "mid": 0.525,
     "share": 1.0,
-    "earned": 0.005,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
@@ -176999,7 +177039,7 @@
    },
    {
     "q": "Will an Anthropic AI model reach 1550 Overall Aren",
-    "mid": 0.566,
+    "mid": 0.58,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -177015,28 +177055,28 @@
     "q": "Will Anglo American (AAL) Q4 2026 De Beers price p",
     "mid": 0.515,
     "share": 1.0,
-    "earned": 0.0011,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will Ania Guillermina Lastres Morera leave Cuba by",
-    "mid": 0.605,
+    "mid": 0.625,
     "share": 1.0,
-    "earned": 0.0066,
+    "earned": 0.0042,
     "inv": 0.0
    },
    {
     "q": "Will David Lisnard win the most votes in the first",
-    "mid": 0.415,
+    "mid": 0.43,
     "share": 1.0,
-    "earned": 0.0321,
+    "earned": 0.0202,
     "inv": 0.0
    },
    {
     "q": "Will David Lisnard win the most votes in the first",
-    "mid": 0.28,
+    "mid": 0.41,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0091,
     "inv": 0.0
    },
    {
@@ -177050,224 +177090,202 @@
     "q": "Will Rafael Fiziev fight Dan Hooker next?",
     "mid": 0.2,
     "share": 1.0,
-    "earned": 0.0288,
+    "earned": 0.0181,
     "inv": 0.0
    },
    {
     "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the ",
     "mid": 0.36,
     "share": 1.0,
-    "earned": 0.0199,
+    "earned": 0.0125,
     "inv": 0.0
    },
    {
     "q": "Will Waymo launch in Sacramento, CA by December 31",
-    "mid": 0.66,
+    "mid": 0.665,
     "share": 1.0,
-    "earned": 0.0332,
+    "earned": 0.0209,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
-    "mid": 0.45,
+    "mid": 0.455,
     "share": 1.0,
-    "earned": 0.0255,
+    "earned": 0.016,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
-    "mid": 0.37,
+    "mid": 0.345,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.016,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
     "mid": 0.185,
     "share": 1.0,
-    "earned": 0.0266,
+    "earned": 0.0167,
     "inv": 0.0
    },
    {
     "q": "Will Magomed Ankalaev fight Navajo Stirling next?",
     "mid": 0.475,
     "share": 1.0,
-    "earned": 0.0233,
+    "earned": 0.0146,
     "inv": 0.0
    },
    {
     "q": "Will Jordan Bardella win the most votes in the fir",
-    "mid": 0.435,
+    "mid": 0.41,
     "share": 1.0,
-    "earned": 0.0233,
+    "earned": 0.0146,
     "inv": 0.0
    },
    {
     "q": "Will \"Little Nightmares VR: Altered Echoes\" win VR",
-    "mid": 0.458,
+    "mid": 0.368,
     "share": 1.0,
-    "earned": 0.0022,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Waymo launch in Seattle, WA by December 31, 2",
-    "mid": 0.225,
-    "share": 1.0,
-    "earned": 0.0332,
+    "mid": 0.15,
+    "share": 0.5398,
+    "earned": 0.0113,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
-    "mid": 0.295,
+    "mid": 0.335,
     "share": 1.0,
-    "earned": 0.0011,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
     "mid": 0.245,
     "share": 1.0,
-    "earned": 0.0365,
+    "earned": 0.023,
     "inv": 0.0
    },
    {
     "q": "Will Luka Doncic lead the NBA in three-pointers ma",
-    "mid": 0.574,
+    "mid": 0.578,
     "share": 1.0,
-    "earned": 0.0255,
+    "earned": 0.016,
     "inv": 0.0
    },
    {
     "q": "Will OpenAI\u2019s valuation be between $1.15T and $1.2",
-    "mid": 0.3,
+    "mid": 0.303,
     "share": 1.0,
-    "earned": 0.0266,
+    "earned": 0.0167,
     "inv": 0.0
    },
    {
     "q": "Will Gaia represent Italy at Eurovision 2027?",
     "mid": 0.293,
     "share": 1.0,
-    "earned": 0.031,
-    "inv": 0.0
-   },
-   {
-    "q": "Will the Fed's upper bound reach 4.0% or lower in ",
-    "mid": 0.245,
-    "share": 0.2268,
-    "earned": 0.005,
+    "earned": 0.0195,
     "inv": 0.0
    },
    {
     "q": "Will Staehr join Falcons by February 1, 2027?",
-    "mid": 0.465,
+    "mid": 0.47,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will \"Godzilla x Kong: Supernova\" Opening Weekend ",
     "mid": 0.26,
     "share": 1.0,
-    "earned": 0.0011,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will Alina Habba be the next nominee for US Ambass",
     "mid": 0.201,
     "share": 1.0,
-    "earned": 0.0033,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Rapha\u00ebl Glucksmann win the most votes in the ",
     "mid": 0.322,
     "share": 1.0,
-    "earned": 0.0255,
+    "earned": 0.016,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
     "mid": 0.43,
     "share": 1.0,
-    "earned": 0.0487,
+    "earned": 0.0306,
     "inv": 0.0
    },
    {
     "q": "Will Emir Zild\u017eovi\u0107 be the next Serbian Minister o",
-    "mid": 0.74,
+    "mid": 0.725,
     "share": 1.0,
-    "earned": 0.0731,
+    "earned": 0.046,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
-    "mid": 0.445,
+    "mid": 0.44,
     "share": 1.0,
-    "earned": 0.0687,
+    "earned": 0.0432,
     "inv": 0.0
    },
    {
     "q": "Will \u00c9douard Philippe win the most votes in the fi",
     "mid": 0.42,
     "share": 1.0,
-    "earned": 0.0476,
+    "earned": 0.03,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
     "mid": 0.405,
     "share": 1.0,
-    "earned": 0.0498,
+    "earned": 0.0313,
     "inv": 0.0
    },
    {
-    "q": "Will the 7-day average ship traffic through the Ba",
-    "mid": 0.16,
-    "share": 0.2522,
-    "earned": 0.0014,
+    "q": "Daniel Ortega out as leader of Nicaragua by Decemb",
+    "mid": 0.175,
+    "share": 1.0,
+    "earned": 0.0697,
     "inv": 0.0
    },
    {
-    "q": "Will David Lisnard win the most votes in the first",
-    "mid": 0.645,
-    "share": 0.0148,
-    "earned": 0.0012,
+    "q": "Italy Election: PD & M5S Run in Same Coalition?",
+    "mid": 0.77,
+    "share": 1.0,
+    "earned": 0.0697,
+    "inv": 0.0
+   },
+   {
+    "q": "Liu Guoliang purged by March 31, 2027?",
+    "mid": 0.15,
+    "share": 0.4385,
+    "earned": 0.0,
     "inv": 0.0
    }
   ],
-  "reward_tick": 0.7069,
-  "reward_total": 82347.78,
+  "reward_tick": 0.6085,
+  "reward_total": 82353.04,
   "mm_value": -688.26,
-  "net": 81659.52,
-  "avg_share": 0.9323,
+  "net": 81664.78,
+  "avg_share": 0.9724,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-12-01T02:51:43.611405+00:00",
-   "swapped": 7,
-   "out": [
-    "Will There be 10-14 Knife Kills at PGL Major Singa",
-    "Twin Prime Conjecture solved by end of 2027?",
-    "Will Dust II be the most played map at PGL Major S",
-    "Odd Perfect Number Problem solved by end of 2027?",
-    "Will FlyQuest go 3-0 in Stage 3 of the PGL Major S",
-    "Cheng Li-wun announced resignation or removal by D",
-    "Cheng Li-wun announced resignation or removal by M"
-   ],
-   "in": [
-    "Ramsey Number R(5,5) solved by end of 2027?",
-    "Strong Goldbach Conjecture solved by end of 2027?",
-    "Will Coinbase delist WLFI by March 31, 2027?",
-    "Will Binance delist WLFI by March 31, 2027?",
-    "Will OKX delist WLFI by March 31, 2027?",
-    "Will Kraken delist WLFI by March 31, 2027?",
-    "Pedro S\u00e1nchez out as PM of Spain by February 15, 2"
-   ]
-  },
   {
    "ts": "2026-12-01T03:52:35.043949+00:00",
    "swapped": 6,
@@ -185571,7 +185589,21 @@
    "in": [
     "Will David Lisnard win the most votes in the first"
    ]
+  },
+  {
+   "ts": "2026-12-22T03:11:31.553559+00:00",
+   "swapped": 3,
+   "out": [
+    "Will David Lisnard win the most votes in the first",
+    "Will the 7-day average ship traffic through the Ba",
+    "Will the Fed's upper bound reach 4.0% or lower in "
+   ],
+   "in": [
+    "Daniel Ortega out as leader of Nicaragua by Decemb",
+    "Italy Election: PD & M5S Run in Same Coalition?",
+    "Liu Guoliang purged by March 31, 2027?"
+   ]
   }
  ],
- "reviewed_at": 1797905491.5417252
+ "reviewed_at": 1797909091.5535588
 }

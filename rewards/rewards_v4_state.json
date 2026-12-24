@@ -559,21 +559,6 @@
    "rate0": 32.0
   },
   {
-   "cond": "0x019cf0b7901bc707df43766172b2ff0973000000000000000000000000000000",
-   "question": "Cloudflare warning finding revealed as Anthropic's by March 31?",
-   "yes": "729602358658561153783463754181933431557096341970327963713613320674342862848",
-   "no": "729602358658561153783463754181933431557096341970327963713613320674342862849",
-   "rate": 30.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 30.0,
-   "end": "2027-04-01T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 30.0
-  },
-  {
    "cond": "0x029c45079c5377e1a86752d5ab34c639b8008000000000000000000000000000",
    "question": "Will frozen join Falcons by February 1, 2027?",
    "yes": "1180730264952570313081192169427228919222443648439273242509689294032247717888",
@@ -647,21 +632,6 @@
    "end": "2027-04-01T03:59:00Z",
    "share0": 1.0,
    "rate0": 81.0
-  },
-  {
-   "cond": "0x021cd344440d730cf0a85ca62dcc3944a7008000000000000000000000000300",
-   "question": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French presidential election from Is\u00e8re?",
-   "yes": "955555523902642315552037389123826581188472335802007575694573984657327522560",
-   "no": "955555523902642315552037389123826581188472335802007575694573984657327522561",
-   "rate": 45.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.7,
-   "est_reward_day": 46.0,
-   "end": "2027-04-19T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 46.0
   },
   {
    "cond": "0x023ff3dd04b1b53390771073ab6b31cfda008000000000000000000000000a00",
@@ -739,21 +709,6 @@
    "rate0": 57.0
   },
   {
-   "cond": "0x021caee1a004e911144f05269c5a2169b2008000000000000000000000000200",
-   "question": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Vend\u00e9e?",
-   "yes": "955304401684655900267428218978300742369169328215595768294025756961155318272",
-   "no": "955304401684655900267428218978300742369169328215595768294025756961155318273",
-   "rate": 44.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.7,
-   "est_reward_day": 52.0,
-   "end": "2027-04-19T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 52.0
-  },
-  {
    "cond": "0x02f11517245b88ebfbbe861bd62bee7050008000000000000000000000000100",
    "question": "Will Miguel Tellado be the next Spanish Minister of the Interior?",
    "yes": "1330581400359077100093268275106007235704558528237264604087335634961183015168",
@@ -797,6 +752,51 @@
    "end": "2027-05-01T00:00:00Z",
    "share0": 1.0,
    "rate0": 36.0
+  },
+  {
+   "cond": "0x02cd28ce1561faf132cae999fc102ceafe008000000000000000000000000000",
+   "question": "Will Mike Lawler be the next nominee for US Ambassador to the UN?",
+   "yes": "1267110971300851478987274132204341099816682545411290727851690020581972901888",
+   "no": "1267110971300851478987274132204341099816682545411290727851690020581972901889",
+   "rate": 72.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 72.0,
+   "end": "2029-01-20T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 72.0
+  },
+  {
+   "cond": "0x02cd28ce1561faf132cae999fc102ceafe008000000000000000000000000100",
+   "question": "Will Jason Chaffetz be the next nominee for US Ambassador to the UN?",
+   "yes": "1267110971300851478987274132204341099816682545411290727851690020581972902144",
+   "no": "1267110971300851478987274132204341099816682545411290727851690020581972902145",
+   "rate": 44.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.7,
+   "est_reward_day": 44.0,
+   "end": "2029-01-20T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 44.0
+  },
+  {
+   "cond": "0x01fbd69b4e2694263acc68799d85afbde6000000000000000000000000000000",
+   "question": "By Dec 31, 2027: \u2191 40%",
+   "yes": "897272622582816554342573607941421279623403958077014903529454201333134393344",
+   "no": "897272622582816554342573607941421279623403958077014903529454201333134393345",
+   "rate": 40.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.7,
+   "est_reward_day": 40.0,
+   "end": "2027-12-31T14:59:00Z",
+   "share0": 1.0,
+   "rate0": 40.0
   }
  ],
  "positions": {
@@ -2252,7 +2252,7 @@
    "cash": 0.0,
    "mid": 0.7050000000000001,
    "share": 1.0,
-   "reward": 28.316233452178835,
+   "reward": 28.59812275769095,
    "fills": 0,
    "q": "Will Ilia Topuria fight Paddy Pimblett next?"
   },
@@ -4523,7 +4523,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.484,
+   "mid": 0.483,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -7412,9 +7412,9 @@
   "0x267de1156f571d8da9c4caada261a17ca7a44a8c6f518c1f6e9a395b17c577d4": {
    "inv": 0.0,
    "cash": -0.6761999999999997,
-   "mid": 0.62,
+   "mid": 0.615,
    "share": 1.0,
-   "reward": 68.91379219824348,
+   "reward": 69.16749257320438,
    "fills": 1,
    "q": "Will Magomed Ankalaev fight Carlos Ulberg next?",
    "closed_at": 0.37
@@ -27328,9 +27328,9 @@
   "0x023ff3dd04b1b53390771073ab6b31cfda008000000000000000000000000a00": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.265,
+   "mid": 0.25,
    "share": 1.0,
-   "reward": 163.36188032199783,
+   "reward": 163.36892755463563,
    "fills": 0,
    "q": "Will no one be elected KMT Chairperson by June 30, 2028?"
   },
@@ -27744,7 +27744,7 @@
    "cash": 0.0,
    "mid": 0.42500000000000004,
    "share": 1.0,
-   "reward": 204.43449037681344,
+   "reward": 205.0053162204755,
    "fills": 0,
    "q": "Will Ognjen Pribi\u0107evi\u0107 be the next Serbian Minister of Foreign Affairs?"
   },
@@ -27796,9 +27796,9 @@
   "0x019cf0b7901bc707df43766172b2ff0973000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.6950000000000001,
-   "share": 0.01873409914424472,
-   "reward": 173.9768957011004,
+   "mid": 0.685,
+   "share": null,
+   "reward": 173.9797262679284,
    "fills": 0,
    "q": "Cloudflare warning finding revealed as Anthropic's by March 31?"
   },
@@ -28536,7 +28536,7 @@
    "cash": 0.0,
    "mid": 0.38,
    "share": 1.0,
-   "reward": 108.56039836885591,
+   "reward": 108.59211091572602,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
@@ -28615,8 +28615,8 @@
   "0x01443241f12d2d842293864c001b04cf37000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.48000000000000004,
-   "share": null,
+   "mid": 0.49,
+   "share": 1.0,
    "reward": 47.88981854386781,
    "fills": 0,
    "q": "Will a Google AI model reach 1625 Overall Arena Score by December 31, 2027?"
@@ -28624,9 +28624,9 @@
   "0x011a3fa342540117a476d35c55af5ed6c3000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4445,
+   "mid": 0.493,
    "share": 1.0,
-   "reward": 95.99579489369584,
+   "reward": 96.00562563888127,
    "fills": 0,
    "q": "Will an Anthropic AI model reach 1550 Overall Arena Score by March 31, 2027?"
   },
@@ -28860,7 +28860,7 @@
    "cash": 0.0,
    "mid": 0.71,
    "share": 1.0,
-   "reward": 58.18547355543542,
+   "reward": 58.6505909095304,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -29274,7 +29274,7 @@
    "cash": 0.0,
    "mid": 0.255,
    "share": 1.0,
-   "reward": 54.01594752972882,
+   "reward": 54.02299476236663,
    "fills": 0,
    "q": "Will Alma Ezcurra be the next Spanish Minister of Labour?"
   },
@@ -29688,7 +29688,7 @@
    "cash": 0.0,
    "mid": 0.519,
    "share": 1.0,
-   "reward": 280.26573786814816,
+   "reward": 280.448965916731,
    "fills": 0,
    "q": "Will Rafael Fiziev fight Dan Hooker next?"
   },
@@ -30255,7 +30255,7 @@
    "cash": 0.0,
    "mid": 0.26,
    "share": 1.0,
-   "reward": 50.28425002754355,
+   "reward": 50.62251719415808,
    "fills": 0,
    "q": "Will Miguel Tellado be the next Spanish Minister of the Interior?"
   },
@@ -30820,9 +30820,9 @@
   "0x010ceaa89ef3e6250a69271c1527066d80000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.545,
+   "mid": 0.555,
    "share": 1.0,
-   "reward": 11.337481533667447,
+   "reward": 11.344528766305245,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $85?"
   },
@@ -31522,9 +31522,9 @@
   "0x02cd28ce1561faf132cae999fc102ceafe008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.29000000000000004,
-   "share": null,
-   "reward": 140.1392680828835,
+   "mid": 0.34500000000000003,
+   "share": 1.0,
+   "reward": 140.43930874318534,
    "fills": 0,
    "q": "Will Mike Lawler be the next nominee for US Ambassador to the UN?"
   },
@@ -31632,7 +31632,7 @@
    "cash": 0.0,
    "mid": 0.33999999999999997,
    "share": 1.0,
-   "reward": 44.21207328915927,
+   "reward": 44.33892347663972,
    "fills": 0,
    "q": "Will Magomed Ankalaev fight Navajo Stirling next?"
   },
@@ -32431,9 +32431,9 @@
   "0x01fbd69b4e2694263acc68799d85afbde6000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.28500000000000003,
-   "share": null,
-   "reward": 118.26492773846697,
+   "mid": 0.28,
+   "share": 1.0,
+   "reward": 118.43161699419021,
    "fills": 0,
    "q": "By Dec 31, 2027: \u2191 40%"
   },
@@ -32737,9 +32737,9 @@
   "0x02cd28ce1561faf132cae999fc102ceafe008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.21000000000000002,
-   "share": null,
-   "reward": 7.205703935928965,
+   "mid": 0.16999999999999998,
+   "share": 0.046978495153709506,
+   "reward": 7.267124376151954,
    "fills": 0,
    "q": "Will Jason Chaffetz be the next nominee for US Ambassador to the UN?"
   },
@@ -33135,7 +33135,7 @@
    "cash": 0.0,
    "mid": 0.46,
    "share": 1.0,
-   "reward": 66.89844067222948,
+   "reward": 66.9407240680563,
    "fills": 0,
    "q": "Will Ania Guillermina Lastres Morera leave Cuba by June 30, 2027?"
   },
@@ -34258,9 +34258,9 @@
   "0x02f9e17379b460b0afe54d8e93904ccf4a008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.75,
+   "mid": 0.735,
    "share": 1.0,
-   "reward": 22.726535825565517,
+   "reward": 23.08222084742073,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -34467,7 +34467,7 @@
    "cash": 0.0,
    "mid": 0.245,
    "share": 1.0,
-   "reward": 19.35559854823524,
+   "reward": 19.369693013510837,
    "fills": 0,
    "q": "Will David Lisnard win the most votes in the first round of the 2027 French pres"
   },
@@ -34538,8 +34538,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.265,
-   "share": 0.02629215301099609,
-   "reward": 12.031801867356526,
+   "share": null,
+   "reward": 12.034062813010157,
    "fills": 0,
    "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French"
   },
@@ -35177,8 +35177,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.21000000000000002,
-   "share": 0.7130801687763725,
-   "reward": 49.30317690276663,
+   "share": 0.6787148594377522,
+   "reward": 49.32422093642949,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -35203,9 +35203,9 @@
   "0x02894ab2cf1b68416a647e513f043ede04008000000000000000000000000400": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.23249999999999998,
-   "share": 0.2043902180309069,
-   "reward": 25.144760595726463,
+   "mid": 0.258,
+   "share": 0.5881517696059876,
+   "reward": 25.211301408914043,
    "fills": 0,
    "q": "Will OpenAI\u2019s valuation be between $1.15T and $1.25T at the end of January 2027?"
   },
@@ -35438,8 +35438,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.26,
-   "share": 0.00839354501622091,
-   "reward": 2.4143344820556396,
+   "share": null,
+   "reward": 2.415052020378682,
    "fills": 0,
    "q": "Will David Lisnard win the most votes in the first round of the 2027 French pres"
   },
@@ -35527,9 +35527,9 @@
   "0x02ef97c3e9f99729af502898b5bd8a1e46008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.28500000000000003,
+   "mid": 0.25,
    "share": 1.0,
-   "reward": 29.115859681856172,
+   "reward": 29.24975710197442,
    "fills": 0,
    "q": "Will Chris Sununu be the 2028 Republican nominee for Senate in New Hampshire?"
   },
@@ -35556,7 +35556,7 @@
    "cash": 0.0,
    "mid": 0.41000000000000003,
    "share": 1.0,
-   "reward": 8.085781370451471,
+   "reward": 8.276056651672144,
    "fills": 0,
    "q": "Will open-weight models take between 75% and 80% of OpenRouter tokens the week o"
   },
@@ -35601,7 +35601,7 @@
    "cash": 0.0,
    "mid": 0.7150000000000001,
    "share": 1.0,
-   "reward": 19.151947960977743,
+   "reward": 19.305935589916718,
    "fills": 0,
    "q": "Will frozen join Falcons by February 1, 2027?"
   },
@@ -35943,7 +35943,7 @@
    "cash": 0.0,
    "mid": 0.20500000000000002,
    "share": 1.0,
-   "reward": 6.228392886819046,
+   "reward": 6.2354401194568485,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -36040,9 +36040,9 @@
   "0x96a0ec8a67424c9b5318f95faccb4cd96de6f8f8c4fb88b8fc52697d2983757e": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.813,
+   "mid": 0.806,
    "share": 1.0,
-   "reward": 18.760522156561727,
+   "reward": 18.901466809317785,
    "fills": 0,
    "q": "Will another candidate win the next Abbotsford-Mission by-election?"
   },
@@ -36103,9 +36103,9 @@
   "0xd946285dbb42ccb750d5e41183378234316a7f1aac6707b1d50ebeb7541bf852": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.31,
+   "mid": 0.385,
    "share": 1.0,
-   "reward": 12.563157735304141,
+   "reward": 12.602760651732474,
    "fills": 0,
    "q": "Will Xun's Worlds 2026 skin be Wukong?"
   },
@@ -36204,7 +36204,7 @@
    "cash": 0.0,
    "mid": 0.47500000000000003,
    "share": 1.0,
-   "reward": 13.702426452501502,
+   "reward": 13.857465570533162,
    "fills": 0,
    "q": "Will karrigan have no new team by February 1, 2027?"
   },
@@ -36229,18 +36229,18 @@
   "0x7a65049c83e98605e23518a06f57a6b86f1f2c1ed79077aa40cec3b1587569a7": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.53,
+   "mid": 0.5349999999999999,
    "share": 1.0,
-   "reward": 8.343760740260285,
+   "reward": 8.428327531913917,
    "fills": 0,
    "q": "US federally charges Cuba leader Miguel Diaz-Canel by June 30, 2027?"
   },
   "0x029073434c76748d7a6ebea8b5eb680ae1008000000000000000000000000a00": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.33,
+   "mid": 0.335,
    "share": 1.0,
-   "reward": 6.998652135379343,
+   "reward": 7.069124461757371,
    "fills": 0,
    "q": "Will Daniel Penny be the 2028 Republican nominee for Senate in New York?"
   },
@@ -36256,9 +36256,9 @@
   "0x02f7b1142202e8babf29fb4b64934cabf8008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.32999999999999996,
+   "mid": 0.32499999999999996,
    "share": 1.0,
-   "reward": 7.829057459027453,
+   "reward": 7.913624250681086,
    "fills": 0,
    "q": "Will Brian Fitzpatrick be the 2028 Republican nominee for Senate in Pennsylvania"
   },
@@ -36393,7 +36393,7 @@
    "cash": 0.0,
    "mid": 0.5449999999999999,
    "share": 1.0,
-   "reward": 4.808078170451808,
+   "reward": 5.435281875216252,
    "fills": 0,
    "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French"
   },
@@ -36490,9 +36490,9 @@
   "0x027bdd7d923dba4c4616bfc9732f414ae6000800000000000000000000000400": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.245,
+   "mid": 0.24,
    "share": 1.0,
-   "reward": 4.383054874068279,
+   "reward": 4.390102106706081,
    "fills": 0,
    "q": "Will Vox have 3 ministers in the next Spanish government?"
   },
@@ -176286,17 +176286,30 @@
    "w": 2996823
   },
   {
-   "ts": "2026-12-24T06:41:08.767412+00:00",
-   "dt_h": 0.031,
-   "reward_tick": 0.8309,
-   "reward_total": 83606.89,
+   "ts": "2026-12-24T06:49:17.560152+00:00",
+   "dt_h": 0.169,
+   "reward_tick": 4.7837,
+   "reward_total": 83610.85,
    "mm_value": -688.26,
-   "net": 82918.64,
-   "avg_share": 0.8881,
+   "net": 82922.59,
+   "avg_share": 0.9536,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2996824
+  },
+  {
+   "ts": "2026-12-24T06:51:17.648312+00:00",
+   "dt_h": 0.034,
+   "reward_tick": 1.0579,
+   "reward_total": 83611.9,
+   "mm_value": -688.26,
+   "net": 82923.65,
+   "avg_share": 0.9544,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2996825
   }
  ],
  "fills": [
@@ -182232,8 +182245,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 83606.89333955638,
- "last_ts": 1798094468.7674117,
+ "reward_total": 83611.90416106132,
+ "last_ts": 1798095077.6483116,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -182244,12 +182257,12 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-24T06:41:08.767412+00:00",
-  "dt_h": 0.031,
+  "ts": "2026-12-24T06:51:17.648312+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
-    "mid": 0.484,
+    "mid": 0.483,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -182325,18 +182338,21 @@
     "q": "Will any AI model reach 90% on HLE-Diamond by Marc",
     "mid": 0.38,
     "share": 1.0,
-    "earned": 0.0058,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
     "q": "Will a Google AI model reach 1625 Overall Arena Sc",
-    "status": "no book"
+    "mid": 0.49,
+    "share": 1.0,
+    "earned": 0.0,
+    "inv": 0.0
    },
    {
     "q": "Will an Anthropic AI model reach 1550 Overall Aren",
-    "mid": 0.445,
+    "mid": 0.493,
     "share": 1.0,
-    "earned": 0.0058,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
@@ -182348,16 +182364,16 @@
    },
    {
     "q": "Will Anglo American (AAL) Q4 2026 De Beers price p",
-    "mid": 0.545,
+    "mid": 0.555,
     "share": 1.0,
-    "earned": 0.0013,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will Ania Guillermina Lastres Morera leave Cuba by",
     "mid": 0.46,
     "share": 1.0,
-    "earned": 0.0078,
+    "earned": 0.0042,
     "inv": 0.0
    },
    {
@@ -182366,107 +182382,100 @@
    },
    {
     "q": "Will another candidate win the next Abbotsford-Mis",
-    "mid": 0.813,
+    "mid": 0.806,
     "share": 1.0,
-    "earned": 0.0259,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will Xun's Worlds 2026 skin be Wukong?",
-    "mid": 0.31,
+    "mid": 0.385,
     "share": 1.0,
-    "earned": 0.0091,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
     "mid": 0.21,
-    "share": 0.7131,
-    "earned": 0.0037,
+    "share": 0.6787,
+    "earned": 0.0019,
     "inv": 0.0
    },
    {
     "q": "Will Rafael Fiziev fight Dan Hooker next?",
     "mid": 0.519,
     "share": 1.0,
-    "earned": 0.0337,
+    "earned": 0.0181,
     "inv": 0.0
    },
    {
     "q": "Will karrigan have no new team by February 1, 2027",
     "mid": 0.475,
     "share": 1.0,
-    "earned": 0.0285,
+    "earned": 0.0153,
     "inv": 0.0
    },
    {
     "q": "Will Magomed Ankalaev fight Navajo Stirling next?",
     "mid": 0.34,
     "share": 1.0,
-    "earned": 0.0233,
+    "earned": 0.0125,
     "inv": 0.0
    },
    {
     "q": "Will Chris Sununu be the 2028 Republican nominee f",
-    "mid": 0.285,
+    "mid": 0.25,
     "share": 1.0,
-    "earned": 0.0246,
+    "earned": 0.0132,
     "inv": 0.0
    },
    {
     "q": "US federally charges Cuba leader Miguel Diaz-Canel",
-    "mid": 0.53,
+    "mid": 0.535,
     "share": 1.0,
-    "earned": 0.0156,
+    "earned": 0.0083,
     "inv": 0.0
    },
    {
     "q": "Will Daniel Penny be the 2028 Republican nominee f",
-    "mid": 0.33,
+    "mid": 0.335,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.007,
     "inv": 0.0
    },
    {
     "q": "Will Brian Fitzpatrick be the 2028 Republican nomi",
-    "mid": 0.33,
+    "mid": 0.325,
     "share": 1.0,
-    "earned": 0.0156,
+    "earned": 0.0083,
     "inv": 0.0
    },
    {
     "q": "Will Vox have 3 ministers in the next Spanish gove",
-    "mid": 0.245,
+    "mid": 0.24,
     "share": 1.0,
-    "earned": 0.0013,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
     "mid": 0.205,
     "share": 1.0,
-    "earned": 0.0013,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will OpenAI\u2019s valuation be between $1.15T and $1.2",
-    "mid": 0.232,
-    "share": 0.2044,
-    "earned": 0.005,
-    "inv": 0.0
-   },
-   {
-    "q": "Cloudflare warning finding revealed as Anthropic's",
-    "mid": 0.695,
-    "share": 0.0187,
-    "earned": 0.0007,
+    "mid": 0.258,
+    "share": 0.5882,
+    "earned": 0.0078,
     "inv": 0.0
    },
    {
     "q": "Will frozen join Falcons by February 1, 2027?",
     "mid": 0.715,
     "share": 1.0,
-    "earned": 0.0402,
+    "earned": 0.0215,
     "inv": 0.0
    },
    {
@@ -182480,114 +182489,111 @@
     "q": "Will open-weight models take between 75% and 80% o",
     "mid": 0.41,
     "share": 1.0,
-    "earned": 0.035,
+    "earned": 0.0188,
     "inv": 0.0
    },
    {
     "q": "Will David Lisnard win the most votes in the first",
     "mid": 0.245,
     "share": 1.0,
-    "earned": 0.0026,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will Ognjen Pribi\u0107evi\u0107 be the next Serbian Ministe",
     "mid": 0.425,
     "share": 1.0,
-    "earned": 0.105,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the ",
-    "mid": 0.265,
-    "share": 0.0263,
-    "earned": 0.0015,
+    "earned": 0.0563,
     "inv": 0.0
    },
    {
     "q": "Will no one be elected KMT Chairperson by June 30,",
-    "mid": 0.265,
+    "mid": 0.25,
     "share": 1.0,
-    "earned": 0.0013,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will Alma Ezcurra be the next Spanish Minister of ",
     "mid": 0.255,
     "share": 1.0,
-    "earned": 0.0013,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
     "mid": 0.71,
     "share": 1.0,
-    "earned": 0.0856,
+    "earned": 0.0459,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the most votes in the first",
-    "mid": 0.75,
+    "mid": 0.735,
     "share": 1.0,
-    "earned": 0.0726,
+    "earned": 0.0389,
     "inv": 0.0
    },
    {
     "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the ",
     "mid": 0.545,
     "share": 1.0,
-    "earned": 0.1154,
-    "inv": 0.0
-   },
-   {
-    "q": "Will David Lisnard win the most votes in the first",
-    "mid": 0.26,
-    "share": 0.0084,
-    "earned": 0.0005,
+    "earned": 0.0619,
     "inv": 0.0
    },
    {
     "q": "Will Miguel Tellado be the next Spanish Minister o",
     "mid": 0.26,
     "share": 1.0,
-    "earned": 0.0622,
+    "earned": 0.0334,
     "inv": 0.0
    },
    {
     "q": "Will Ilia Topuria fight Paddy Pimblett next?",
     "mid": 0.705,
     "share": 1.0,
-    "earned": 0.0519,
+    "earned": 0.0278,
     "inv": 0.0
    },
    {
     "q": "Will Magomed Ankalaev fight Carlos Ulberg next?",
-    "mid": 0.62,
+    "mid": 0.615,
     "share": 1.0,
-    "earned": 0.0467,
+    "earned": 0.025,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Mike Lawler be the next nominee for US Ambass",
+    "mid": 0.345,
+    "share": 1.0,
+    "earned": 0.05,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Jason Chaffetz be the next nominee for US Amb",
+    "mid": 0.17,
+    "share": 0.047,
+    "earned": 0.0014,
+    "inv": 0.0
+   },
+   {
+    "q": "By Dec 31, 2027: \u2191 40%",
+    "mid": 0.28,
+    "share": 1.0,
+    "earned": 0.0278,
     "inv": 0.0
    }
   ],
-  "reward_tick": 0.8309,
-  "reward_total": 83606.89,
+  "reward_tick": 0.5272,
+  "reward_total": 83611.9,
   "mm_value": -688.26,
-  "net": 82918.64,
-  "avg_share": 0.8881,
+  "net": 82923.65,
+  "avg_share": 0.9544,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-12-03T06:20:50.422055+00:00",
-   "swapped": 1,
-   "out": [
-    "Will another result occur for the next governing c"
-   ],
-   "in": [
-    "Will the Popular initiative \u2018Yes to a ban on the i"
-   ]
-  },
   {
    "ts": "2026-12-03T07:21:51.628972+00:00",
    "swapped": 1,
@@ -191389,7 +191395,21 @@
     "Will Ilia Topuria fight Paddy Pimblett next?",
     "Will Magomed Ankalaev fight Carlos Ulberg next?"
    ]
+  },
+  {
+   "ts": "2026-12-24T06:45:17.599519+00:00",
+   "swapped": 3,
+   "out": [
+    "Will David Lisnard win the most votes in the first",
+    "Will Jean-Luc M\u00e9lenchon win the most votes in the ",
+    "Cloudflare warning finding revealed as Anthropic's"
+   ],
+   "in": [
+    "Will Mike Lawler be the next nominee for US Ambass",
+    "Will Jason Chaffetz be the next nominee for US Amb",
+    "By Dec 31, 2027: \u2191 40%"
+   ]
   }
  ],
- "reviewed_at": 1798091071.1951952
+ "reviewed_at": 1798094717.5995193
 }

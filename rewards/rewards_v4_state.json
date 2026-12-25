@@ -694,21 +694,6 @@
    "rate0": 40.0
   },
   {
-   "cond": "0x013862882c67370760ea370d539f47f2ff000000000000000000000000000000",
-   "question": "Will the 2-year Treasury yield dip below 4.75% in 2027?",
-   "yes": "551936326581789122244199658961291524931512564953524943891553549623521968128",
-   "no": "551936326581789122244199658961291524931512564953524943891553549623521968129",
-   "rate": 40.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.7,
-   "est_reward_day": 40.0,
-   "end": "2028-01-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 40.0
-  },
-  {
    "cond": "0x01bcff016525d5b60d238613075f86c4ee000000000000000000000000000000",
    "question": "Will the 2-year Treasury yield dip below 3.75% in 2027?",
    "yes": "786240079692086699489021335084535635810820296532488887666566870232626888704",
@@ -797,6 +782,21 @@
    "end": "2028-01-01T04:59:00Z",
    "share0": 1.0,
    "rate0": 40.0
+  },
+  {
+   "cond": "0x021e80851262c64bbcf43010e3567be9e4008000000000000000000000000000",
+   "question": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Mayenne?",
+   "yes": "958518120251434990670959055073789481829993879515540153159466246767177105408",
+   "no": "958518120251434990670959055073789481829993879515540153159466246767177105409",
+   "rate": 61.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.7,
+   "est_reward_day": 61.0,
+   "end": "2027-04-19T03:59:00Z",
+   "share0": 1.0,
+   "rate0": 61.0
   }
  ],
  "positions": {
@@ -4523,7 +4523,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4815,
+   "mid": 0.484,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -6542,7 +6542,7 @@
    "cash": 0.0,
    "mid": 0.6145,
    "share": 1.0,
-   "reward": 24.366308848185547,
+   "reward": 24.56334153325567,
    "fills": 0,
    "q": "Will Tyran Stokes be the first pick in the 2027 NBA Draft?"
   },
@@ -7145,9 +7145,9 @@
   "0x1bfb6a3c07fa6cc1e670defc5b9edd83b2a2610fdfa035b3b8daaee835284748": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.298,
+   "mid": 0.2975,
    "share": 1.0,
-   "reward": 30.62592867952823,
+   "reward": 30.724445022063293,
    "fills": 0,
    "q": "Will Stephen Curry lead the NBA in three-pointers made per game in 2026-27?"
   },
@@ -28534,9 +28534,9 @@
   "0x01fca37db8b80db527f4f91af4f2ca9ddb000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.45,
+   "mid": 0.45499999999999996,
    "share": 1.0,
-   "reward": 113.24514333781676,
+   "reward": 113.27680930506015,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
@@ -28615,7 +28615,7 @@
   "0x01443241f12d2d842293864c001b04cf37000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.52,
+   "mid": 0.47500000000000003,
    "share": 1.0,
    "reward": 47.88981854386781,
    "fills": 0,
@@ -28624,9 +28624,9 @@
   "0x011a3fa342540117a476d35c55af5ed6c3000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.441,
+   "mid": 0.45299999999999996,
    "share": 1.0,
-   "reward": 98.06766475548999,
+   "reward": 98.08372164828732,
    "fills": 0,
    "q": "Will an Anthropic AI model reach 1550 Overall Arena Score by March 31, 2027?"
   },
@@ -30822,7 +30822,7 @@
    "cash": 0.0,
    "mid": 0.5449999999999999,
    "share": 1.0,
-   "reward": 12.384138261074716,
+   "reward": 12.391175142684363,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $85?"
   },
@@ -32206,9 +32206,9 @@
   "0xff70513b77fc3a79fbbff8b3ec7f1314860e50d644802abde38c6d48f27f8e23": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.31000000000000005,
-   "share": 0.2195121951219518,
-   "reward": 6.7843779677627785,
+   "mid": 0.305,
+   "share": 1.0,
+   "reward": 6.854936407255151,
    "fills": 0,
    "q": "US federally charges Cuba leader Miguel Diaz-Canel by March 31, 2027?"
   },
@@ -33133,9 +33133,9 @@
   "0x01def973d900d1e87674e3be906e8767d1000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.585,
+   "mid": 0.5700000000000001,
    "share": 1.0,
-   "reward": 73.18481841718537,
+   "reward": 73.22703970684324,
    "fills": 0,
    "q": "Will Ania Guillermina Lastres Morera leave Cuba by June 30, 2027?"
   },
@@ -34456,9 +34456,9 @@
   "0x021e80851262c64bbcf43010e3567be9e4008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.705,
-   "share": null,
-   "reward": 34.048267696725304,
+   "mid": 0.605,
+   "share": 1.0,
+   "reward": 34.21764081204024,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -35583,7 +35583,7 @@
    "cash": 0.0,
    "mid": 0.5355,
    "share": 1.0,
-   "reward": 25.911329185481804,
+   "reward": 26.00735557056339,
    "fills": 0,
    "q": "Will ON's Worlds 2026 skin be Lulu?"
   },
@@ -36105,7 +36105,7 @@
    "cash": 0.0,
    "mid": 0.38,
    "share": 1.0,
-   "reward": 21.421404468044408,
+   "reward": 21.477699520921586,
    "fills": 0,
    "q": "Will Xun's Worlds 2026 skin be Wukong?"
   },
@@ -36787,18 +36787,18 @@
   "0x01ccb7ff9f0ed91eca1bc30faaa210af63000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.495,
+   "mid": 0.48000000000000004,
    "share": 1.0,
-   "reward": 3.069655654198594,
+   "reward": 3.1457664915588177,
    "fills": 0,
    "q": "Will Manuel Marrero Cruz visit T\u00fcrkiye by June 30, 2027?"
   },
   "0x01ec7bdfd83a9d5d32815bf60547187cb0000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.285,
+   "mid": 0.28,
    "share": 1.0,
-   "reward": 3.3613660634151565,
+   "reward": 3.4458086427309254,
    "fills": 0,
    "q": "Will Mariela Castro visit T\u00fcrkiye by June 30, 2027?"
   },
@@ -36841,9 +36841,9 @@
   "0x01cb5a096f3a6d434a87563ac2e0fc6a45000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.225,
-   "share": 1.0,
-   "reward": 9.54794782253371,
+   "mid": 0.20500000000000002,
+   "share": 0.7984251968503938,
+   "reward": 9.82383136810072,
    "fills": 0,
    "q": "Will the 2-year Treasury yield hit 6.00% in 2027?"
   },
@@ -36852,7 +36852,7 @@
    "cash": 0.0,
    "mid": 0.81,
    "share": 1.0,
-   "reward": 10.995297256506896,
+   "reward": 11.276772520892791,
    "fills": 0,
    "q": "Will the 2-year Treasury yield dip below 4.50% in 2027?"
   },
@@ -36861,25 +36861,25 @@
    "cash": 0.0,
    "mid": 0.37,
    "share": 1.0,
-   "reward": 9.82115744741181,
+   "reward": 10.102632711797705,
    "fills": 0,
    "q": "Will the 5-year Treasury yield hit 5.30% in 2027?"
   },
   "0x01b7089cb285ce0b22a4c799bef5d92c15000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.21500000000000002,
-   "share": 0.21257719025784283,
-   "reward": 6.996505138760579,
+   "mid": 0.17,
+   "share": 0.05701831333756191,
+   "reward": 7.1049476880617135,
    "fills": 0,
    "q": "Will the 5-year Treasury yield hit 6.00% in 2027?"
   },
   "0x01f70e31ac37d9a20e5f00e0aaf39b1a4e000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.65,
+   "mid": 0.63,
    "share": 1.0,
-   "reward": 6.671289934842851,
+   "reward": 6.952765199228746,
    "fills": 0,
    "q": "Will the 5-year Treasury yield dip below 4.75% in 2027?"
   },
@@ -36906,16 +36906,16 @@
    "cash": 0.0,
    "mid": 0.625,
    "share": 1.0,
-   "reward": 9.84600560378145,
+   "reward": 10.127480868167344,
    "fills": 0,
    "q": "Will the 2-year Treasury yield hit 5.50% in 2027?"
   },
   "0x01072721272fef993aac5a58d63ca4a2af000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.745,
+   "mid": 0.785,
    "share": 1.0,
-   "reward": 8.044061357455737,
+   "reward": 8.186666306974224,
    "fills": 0,
    "q": "Will the 2-year Treasury yield dip below 4.60% in 2027?"
   },
@@ -36924,7 +36924,7 @@
    "cash": 0.0,
    "mid": 0.7150000000000001,
    "share": 1.0,
-   "reward": 9.56767144225262,
+   "reward": 9.849146706638514,
    "fills": 0,
    "q": "Will the 2-year Treasury yield dip below 4.25% in 2027?"
   },
@@ -36942,7 +36942,7 @@
    "cash": 0.0,
    "mid": 0.25,
    "share": 1.0,
-   "reward": 8.865466725617516,
+   "reward": 9.14694199000341,
    "fills": 0,
    "q": "Will the 10-year Treasury yield hit 6.50% in 2027?"
   },
@@ -36951,16 +36951,16 @@
    "cash": 0.0,
    "mid": 0.56,
    "share": 1.0,
-   "reward": 8.596522464414562,
+   "reward": 8.877997728800457,
    "fills": 0,
    "q": "Will the 30-year Treasury yield hit 5.60% in 2027?"
   },
   "0x014879d36b0a6e28a9f5317b9c143c2916000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.5900000000000001,
-   "share": 0.7788018433179686,
-   "reward": 8.132932179788728,
+   "mid": 0.6799999999999999,
+   "share": 1.0,
+   "reward": 8.370930741599237,
    "fills": 0,
    "q": "Will the 30-year Treasury yield hit 5.80% in 2027?"
   },
@@ -36978,7 +36978,7 @@
    "cash": 0.0,
    "mid": 0.575,
    "share": 1.0,
-   "reward": 7.433330659893447,
+   "reward": 7.714805924279342,
    "fills": 0,
    "q": "Will the 2-year Treasury yield hit 5.00% in 2027?"
   },
@@ -36987,7 +36987,7 @@
    "cash": 0.0,
    "mid": 0.63,
    "share": 1.0,
-   "reward": 7.9177573960824,
+   "reward": 8.199232660468295,
    "fills": 0,
    "q": "Will the 2-year Treasury yield hit 4.95% in 2027?"
   },
@@ -36996,7 +36996,7 @@
    "cash": 0.0,
    "mid": 0.48,
    "share": 1.0,
-   "reward": 6.749941252073845,
+   "reward": 7.03141651645974,
    "fills": 0,
    "q": "Will the 2-year Treasury yield hit 5.10% in 2027?"
   },
@@ -37005,25 +37005,25 @@
    "cash": 0.0,
    "mid": 0.7749999999999999,
    "share": 1.0,
-   "reward": 4.340577300389608,
+   "reward": 4.622052564775503,
    "fills": 0,
    "q": "Will the 2-year Treasury yield dip below 4.40% in 2027?"
   },
   "0x013862882c67370760ea370d539f47f2ff000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.865,
-   "share": 0.055796938762034426,
-   "reward": 1.4148676675093723,
+   "mid": 0.86,
+   "share": null,
+   "reward": 1.4224452032358934,
    "fills": 0,
    "q": "Will the 2-year Treasury yield dip below 4.75% in 2027?"
   },
   "0x01bcff016525d5b60d238613075f86c4ee000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.5800000000000001,
+   "mid": 0.585,
    "share": 1.0,
-   "reward": 1.4858311200583418,
+   "reward": 1.7673063844442365,
    "fills": 0,
    "q": "Will the 2-year Treasury yield dip below 3.75% in 2027?"
   },
@@ -37032,25 +37032,25 @@
    "cash": 0.0,
    "mid": 0.19,
    "share": 1.0,
-   "reward": 1.5135829651797257,
+   "reward": 1.7950582295656203,
    "fills": 0,
    "q": "Will the 2-year Treasury yield dip below 3.50% in 2027?"
   },
   "0x013525d5194b2cabf9a0b87932d42164d9000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.28500000000000003,
+   "mid": 0.29000000000000004,
    "share": 1.0,
-   "reward": 1.5135829651797257,
+   "reward": 1.7950582295656203,
    "fills": 0,
    "q": "Will the 5-year Treasury yield hit 5.50% in 2027?"
   },
   "0x014f292fab60bba369817e1feca0b68505000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.225,
+   "mid": 0.24,
    "share": 1.0,
-   "reward": 0.8141330032765411,
+   "reward": 1.0956082676624357,
    "fills": 0,
    "q": "Will the 5-year Treasury yield hit 5.75% in 2027?"
   },
@@ -37059,7 +37059,7 @@
    "cash": 0.0,
    "mid": 0.275,
    "share": 1.0,
-   "reward": 1.4302442754860274,
+   "reward": 1.711719539871922,
    "fills": 0,
    "q": "Will the 5-year Treasury yield dip below 4.10% in 2027?"
   },
@@ -37068,7 +37068,7 @@
    "cash": 0.0,
    "mid": 0.225,
    "share": 1.0,
-   "reward": 1.256676300308636,
+   "reward": 1.5381515646945307,
    "fills": 0,
    "q": "Will the 5-year Treasury yield dip below 3.75% in 2027?"
   }
@@ -178762,17 +178762,30 @@
    "w": 2996974
   },
   {
-   "ts": "2026-12-25T07:53:52.432692+00:00",
-   "dt_h": 0.081,
-   "reward_tick": 3.0171,
-   "reward_total": 84114.03,
+   "ts": "2026-12-25T07:59:00.531751+00:00",
+   "dt_h": 0.168,
+   "reward_tick": 6.1925,
+   "reward_total": 84117.21,
    "mm_value": -688.26,
-   "net": 83425.78,
-   "avg_share": 0.9261,
+   "net": 83428.95,
+   "avg_share": 0.9739,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2996975
+  },
+  {
+   "ts": "2026-12-25T08:04:00.419263+00:00",
+   "dt_h": 0.085,
+   "reward_tick": 3.3274,
+   "reward_total": 84120.54,
+   "mm_value": -688.26,
+   "net": 83432.28,
+   "avg_share": 0.9691,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2996976
   }
  ],
  "fills": [
@@ -184708,8 +184721,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 84114.03392591105,
- "last_ts": 1798185232.4326916,
+ "reward_total": 84120.53684901589,
+ "last_ts": 1798185840.4192626,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -184720,12 +184733,12 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-25T07:53:52.432692+00:00",
-  "dt_h": 0.047,
+  "ts": "2026-12-25T08:04:00.419263+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
-    "mid": 0.481,
+    "mid": 0.484,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -184799,23 +184812,23 @@
    },
    {
     "q": "Will any AI model reach 90% on HLE-Diamond by Marc",
-    "mid": 0.45,
+    "mid": 0.455,
     "share": 1.0,
-    "earned": 0.0089,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
     "q": "Will a Google AI model reach 1625 Overall Arena Sc",
-    "mid": 0.52,
+    "mid": 0.475,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will an Anthropic AI model reach 1550 Overall Aren",
-    "mid": 0.441,
+    "mid": 0.453,
     "share": 1.0,
-    "earned": 0.0089,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
@@ -184829,14 +184842,14 @@
     "q": "Will Anglo American (AAL) Q4 2026 De Beers price p",
     "mid": 0.545,
     "share": 1.0,
-    "earned": 0.002,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will Ania Guillermina Lastres Morera leave Cuba by",
-    "mid": 0.585,
+    "mid": 0.57,
     "share": 1.0,
-    "earned": 0.0118,
+    "earned": 0.0042,
     "inv": 0.0
    },
    {
@@ -184847,228 +184860,216 @@
     "q": "Will Xun's Worlds 2026 skin be Wukong?",
     "mid": 0.38,
     "share": 1.0,
-    "earned": 0.0158,
+    "earned": 0.0055,
     "inv": 0.0
    },
    {
     "q": "Will Tyran Stokes be the first pick in the 2027 NB",
     "mid": 0.615,
     "share": 1.0,
-    "earned": 0.0553,
+    "earned": 0.0194,
     "inv": 0.0
    },
    {
     "q": "Will ON's Worlds 2026 skin be Lulu?",
     "mid": 0.535,
     "share": 1.0,
-    "earned": 0.0336,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "US federally charges Cuba leader Miguel Diaz-Canel",
-    "mid": 0.31,
-    "share": 0.2195,
-    "earned": 0.0052,
+    "mid": 0.305,
+    "share": 1.0,
+    "earned": 0.0083,
     "inv": 0.0
    },
    {
     "q": "Will Stephen Curry lead the NBA in three-pointers ",
-    "mid": 0.298,
+    "mid": 0.297,
     "share": 1.0,
-    "earned": 0.0276,
+    "earned": 0.0097,
     "inv": 0.0
    },
    {
     "q": "Will Manuel Marrero Cruz visit T\u00fcrkiye by June 30,",
-    "mid": 0.495,
+    "mid": 0.48,
     "share": 1.0,
-    "earned": 0.0237,
+    "earned": 0.0083,
     "inv": 0.0
    },
    {
     "q": "Will Mariela Castro visit T\u00fcrkiye by June 30, 2027",
-    "mid": 0.285,
+    "mid": 0.28,
     "share": 1.0,
-    "earned": 0.0237,
+    "earned": 0.0083,
     "inv": 0.0
    },
    {
     "q": "Will the 2-year Treasury yield hit 6.00% in 2027?",
-    "mid": 0.225,
-    "share": 1.0,
-    "earned": 0.079,
+    "mid": 0.205,
+    "share": 0.7984,
+    "earned": 0.0221,
     "inv": 0.0
    },
    {
     "q": "Will the 2-year Treasury yield dip below 4.50% in ",
     "mid": 0.81,
     "share": 1.0,
-    "earned": 0.079,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will the 5-year Treasury yield hit 5.30% in 2027?",
     "mid": 0.37,
     "share": 1.0,
-    "earned": 0.079,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will the 5-year Treasury yield hit 6.00% in 2027?",
-    "mid": 0.215,
-    "share": 0.2126,
-    "earned": 0.0168,
+    "mid": 0.17,
+    "share": 0.057,
+    "earned": 0.0016,
     "inv": 0.0
    },
    {
     "q": "Will the 5-year Treasury yield dip below 4.75% in ",
-    "mid": 0.65,
+    "mid": 0.63,
     "share": 1.0,
-    "earned": 0.079,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will the 2-year Treasury yield hit 5.50% in 2027?",
     "mid": 0.625,
     "share": 1.0,
-    "earned": 0.079,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will the 2-year Treasury yield dip below 4.60% in ",
-    "mid": 0.745,
+    "mid": 0.785,
     "share": 1.0,
-    "earned": 0.079,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will the 2-year Treasury yield dip below 4.25% in ",
     "mid": 0.715,
     "share": 1.0,
-    "earned": 0.079,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will the 10-year Treasury yield hit 6.50% in 2027?",
     "mid": 0.25,
     "share": 1.0,
-    "earned": 0.079,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will the 30-year Treasury yield hit 5.60% in 2027?",
     "mid": 0.56,
     "share": 1.0,
-    "earned": 0.079,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will the 30-year Treasury yield hit 5.80% in 2027?",
-    "mid": 0.59,
-    "share": 0.7788,
-    "earned": 0.0615,
+    "mid": 0.68,
+    "share": 1.0,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will the 2-year Treasury yield hit 5.00% in 2027?",
     "mid": 0.575,
     "share": 1.0,
-    "earned": 0.079,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will the 2-year Treasury yield hit 4.95% in 2027?",
     "mid": 0.63,
     "share": 1.0,
-    "earned": 0.079,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will the 2-year Treasury yield hit 5.10% in 2027?",
     "mid": 0.48,
     "share": 1.0,
-    "earned": 0.079,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will the 2-year Treasury yield dip below 4.40% in ",
     "mid": 0.775,
     "share": 1.0,
-    "earned": 0.079,
-    "inv": 0.0
-   },
-   {
-    "q": "Will the 2-year Treasury yield dip below 4.75% in ",
-    "mid": 0.865,
-    "share": 0.0558,
-    "earned": 0.0044,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will the 2-year Treasury yield dip below 3.75% in ",
-    "mid": 0.58,
+    "mid": 0.585,
     "share": 1.0,
-    "earned": 0.079,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will the 2-year Treasury yield dip below 3.50% in ",
     "mid": 0.19,
     "share": 1.0,
-    "earned": 0.079,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will the 5-year Treasury yield hit 5.50% in 2027?",
-    "mid": 0.285,
+    "mid": 0.29,
     "share": 1.0,
-    "earned": 0.079,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will the 5-year Treasury yield hit 5.75% in 2027?",
-    "mid": 0.225,
+    "mid": 0.24,
     "share": 1.0,
-    "earned": 0.079,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will the 5-year Treasury yield dip below 4.10% in ",
     "mid": 0.275,
     "share": 1.0,
-    "earned": 0.079,
+    "earned": 0.0277,
     "inv": 0.0
    },
    {
     "q": "Will the 5-year Treasury yield dip below 3.75% in ",
     "mid": 0.225,
     "share": 1.0,
-    "earned": 0.079,
+    "earned": 0.0277,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Marine Le Pen win the most votes in the first",
+    "mid": 0.605,
+    "share": 1.0,
+    "earned": 0.0423,
     "inv": 0.0
    }
   ],
-  "reward_tick": 1.8001,
-  "reward_total": 84114.03,
+  "reward_tick": 0.6638,
+  "reward_total": 84120.54,
   "mm_value": -688.26,
-  "net": 83425.78,
-  "avg_share": 0.9261,
+  "net": 83432.28,
+  "avg_share": 0.9691,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-12-04T07:32:49.595942+00:00",
-   "swapped": 2,
-   "out": [
-    "Will the Bharatiya Janata Party (BJP) win the most",
-    "Will Avigdor Lieberman be the next Israeli Ministe"
-   ],
-   "in": [
-    "Will Aleksandar Baucal be the next Serbian Ministe",
-    "Will Jos\u00e9 Ramos-Horta win the 2027 Timor-Leste pre"
-   ]
-  },
   {
    "ts": "2026-12-04T08:33:49.468915+00:00",
    "swapped": 0,
@@ -194124,7 +194125,17 @@
     "Will the 5-year Treasury yield dip below 4.10% in ",
     "Will the 5-year Treasury yield dip below 3.75% in "
    ]
+  },
+  {
+   "ts": "2026-12-25T08:00:00.520293+00:00",
+   "swapped": 1,
+   "out": [
+    "Will the 2-year Treasury yield dip below 4.75% in "
+   ],
+   "in": [
+    "Will Marine Le Pen win the most votes in the first"
+   ]
   }
  ],
- "reviewed_at": 1798181963.0934868
+ "reviewed_at": 1798185600.5202928
 }

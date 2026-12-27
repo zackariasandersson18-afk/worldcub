@@ -428,7 +428,7 @@
    "question": "Will Bernie Sanders first endorse Ro Khanna for the 2028 Democratic presidential nomination?",
    "yes": "1265102130706414683809881079887240118779122341005186103262783172457434975232",
    "no": "1265102130706414683809881079887240118779122341005186103262783172457434975233",
-   "rate": 12.0,
+   "rate": 10.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
@@ -473,7 +473,7 @@
    "question": "Will John Fetterman be the 2028 Republican nominee for Senate in Pennsylvania?",
    "yes": "1342259074050923629821017879754278453245604228069042497668252451864332730880",
    "no": "1342259074050923629821017879754278453245604228069042497668252451864332730881",
-   "rate": 11.0,
+   "rate": 9.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
@@ -619,26 +619,11 @@
    "rate0": 44.0
   },
   {
-   "cond": "0xe614fb0bcf8380a2f2668ddfa4c205c4e3870f86555fe0ed1330973dc4e7315e",
-   "question": "Will Johnny Walker fight Rizvan Kuniev next?",
-   "yes": "13091159272728513654071297379921245270053872723409828588313981572179946106688",
-   "no": "29143083628186452451056530958328106918501458174005093070573596850333290369214",
-   "rate": 4.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 32.0,
-   "end": "2027-11-09T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 32.0
-  },
-  {
    "cond": "0x02894ab2cf1b68416a647e513f043ede04008000000000000000000000000400",
    "question": "Will OpenAI\u2019s valuation be between $1.15T and $1.25T at the end of January 2027?",
    "yes": "1147199294952259747763923018398298668636326859634325567308786235020222137344",
    "no": "1147199294952259747763923018398298668636326859634325567308786235020222137345",
-   "rate": 2.0,
+   "rate": 3.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -662,21 +647,6 @@
    "end": "2027-01-30T04:59:00Z",
    "share0": 1.0,
    "rate0": 16.0
-  },
-  {
-   "cond": "0x35cf46233ec98cbb94dad965f6f2e8ec90e8085b6f4d9121013d1e6bb3ef11a1",
-   "question": "Will Team Liquid win the LCS 2027 season?",
-   "yes": "46627445984417795150119619374909805295721701677431740639122398680750925427081",
-   "no": "97263187353041521301611431534498576850830583547841958218186228742962744662080",
-   "rate": 22.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 25.0,
-   "end": "2028-01-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 25.0
   },
   {
    "cond": "0x01a121e95c679473cf5f7eced07ae016f2000000000000000000000000000000",
@@ -709,94 +679,124 @@
    "rate0": 19.0
   },
   {
-   "cond": "0x013dc061858dd249a6472b940a8968e715000000000000000000000000000000",
-   "question": "Will the 10-year Treasury yield hit 6.50% in 2027?",
-   "yes": "561418284013035081195677188630959218246696882733939922000370061227876941824",
-   "no": "561418284013035081195677188630959218246696882733939922000370061227876941825",
+   "cond": "0x0376d627e96d7c38c7deaa309196745a6d18f615ca5f9f6e416b809ce04b32b1",
+   "question": "Will the 7-day average ship traffic through the Suez Canal be 44+ on January 31?",
+   "yes": "36422189964736502644041109474656344260443868858571430786731687120935260564511",
+   "no": "47101284860636051127792335214847139501259749340482141078963525383506878902218",
+   "rate": 5.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 40.0,
+   "end": "2027-02-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 40.0
+  },
+  {
+   "cond": "0x01ed940c39087d522ccf311bbbbb9d64da000000000000000000000000000000",
+   "question": "Will the 30-year Treasury yield dip below 4.75% in 2027?",
+   "yes": "872077390920721501031782172534346073049040159866595217153341540143680454656",
+   "no": "872077390920721501031782172534346073049040159866595217153341540143680454657",
    "rate": 40.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
-   "collateral": 18.7,
+   "collateral": 18.700000000000003,
    "est_reward_day": 40.0,
    "end": "2028-01-01T04:59:00Z",
    "share0": 1.0,
    "rate0": 40.0
   },
   {
-   "cond": "0x02903c073c96612bc744768372c2d43fb3008000000000000000000000000000",
-   "question": "Will the Democrats win the Washington Senate race in 2028?",
-   "yes": "1159465974375654292893035229967105114522829086264896939110710196345497452544",
-   "no": "1159465974375654292893035229967105114522829086264896939110710196345497452545",
-   "rate": 23.0,
+   "cond": "0xc32fbc0f44e9676ba66915b7549941dc0868517af3112d4ac1b64de873b6293c",
+   "question": "Will Tyran Stokes be the first pick in the 2027 NBA Draft?",
+   "yes": "20787840783342051755292094193577893878101878135992253957701754482392071780739",
+   "no": "91068896328177515709385581042437605735600745245124303095619463449255302317787",
+   "rate": 27.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
    "collateral": 19.1,
-   "est_reward_day": 30.0,
-   "end": "2028-11-08T04:59:00Z",
+   "est_reward_day": 27.0,
+   "end": "2027-07-09T03:59:00Z",
    "share0": 1.0,
-   "rate0": 30.0
+   "rate0": 27.0
   },
   {
-   "cond": "0x0290432874991ae8797d5437c246888a76008000000000000000000000000600",
-   "question": "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Office be at least 90m?",
-   "yes": "1159515182176931396531831705491042630843631315760170732511257986573191349760",
-   "no": "1159515182176931396531831705491042630843631315760170732511257986573191349761",
-   "rate": 50.0,
+   "cond": "0x02eed61e06101a4cfa33cf797068b019f0008000000000000000000000000000",
+   "question": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Ille-et-Vilaine?",
+   "yes": "1326613081738899474181633189191469561110424280582016777706764030307070902272",
+   "no": "1326613081738899474181633189191469561110424280582016777706764030307070902273",
+   "rate": 0.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
-   "collateral": 18.7,
-   "est_reward_day": 72.0,
-   "end": "2027-03-21T12:00:00Z",
-   "share0": 1.0,
-   "rate0": 72.0
+   "collateral": 18.699999999999996,
+   "est_reward_day": 25.816124469589806,
+   "end": "2027-04-19T03:59:00Z",
+   "share0": 0.7171145685997168,
+   "rate0": 36.0
   },
   {
-   "cond": "0x0282b406b03031a2c92511155edd66214a008000000000000000000000000100",
-   "question": "Will \u00c9douard Philippe win the most votes in the first round of the 2027 French presidential election from Ni\u00e8vre?",
-   "yes": "1135558310244614194118679121090665352348589294321105296349660278370301116672",
-   "no": "1135558310244614194118679121090665352348589294321105296349660278370301116673",
+   "cond": "0x021b73e0f6c7d2b17059eddedcb960c7c3008000000000000000000000000000",
+   "question": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from C\u00f4te-d'Or?",
+   "yes": "953130333762509683207211348539932975497483338008155758514395326014898044928",
+   "no": "953130333762509683207211348539932975497483338008155758514395326014898044929",
    "rate": 82.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 44.0,
+   "collateral": 18.7,
+   "est_reward_day": 24.957517397637506,
    "end": "2027-04-19T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 44.0
+   "share0": 0.34188379996763707,
+   "rate0": 73.0
   },
   {
-   "cond": "0x02aa92667fd34862f74745690730a4b229008000000000000000000000000100",
-   "question": "Will Coalici\u00f3n Canaria (CCa) win the Canary Islands regional election?",
-   "yes": "1206000116521627312517895266380146367956845360934373923363959926126779826432",
-   "no": "1206000116521627312517895266380146367956845360934373923363959926126779826433",
-   "rate": 39.0,
-   "v": 6.5,
+   "cond": "0xd638569ea59abc5dec70d2aed1cb5f4c86353da8614f06d0e3a88751ba2d420b",
+   "question": "Will Jaxon Smith-Njigba finish the 2026-27 NFL regular season with the most receptions?",
+   "yes": "14883888049958770871814726166755415554943361157176630010109700645723954226962",
+   "no": "105008973794628286461440453748007157519980814450395486316922022618430164849046",
+   "rate": 24.0,
+   "v": 4.5,
    "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 38.0,
-   "end": "2027-05-24T03:59:00Z",
+   "d": 0.0225,
+   "collateral": 19.1,
+   "est_reward_day": 21.0,
+   "end": "2027-01-27T04:59:00Z",
    "share0": 1.0,
-   "rate0": 38.0
+   "rate0": 21.0
   },
   {
-   "cond": "0x0290432874991ae8797d5437c246888a76008000000000000000000000000300",
-   "question": "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Office be between 60m and 70m?",
-   "yes": "1159515182176931396531831705491042630843631315760170732511257986573191348992",
-   "no": "1159515182176931396531831705491042630843631315760170732511257986573191348993",
-   "rate": 41.0,
+   "cond": "0x02672d86a8158c7da0de76af565f25ecd3008000000000000000000000000000",
+   "question": "Will Marine Le Pen win the second round of the 2027 French presidential election by at least 20%?",
+   "yes": "1086925153758494995401848256839464398198290164382717013454272517417505652736",
+   "no": "1086925153758494995401848256839464398198290164382717013454272517417505652737",
+   "rate": 2.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
    "collateral": 18.7,
-   "est_reward_day": 37.0,
-   "end": "2027-03-21T12:00:00Z",
+   "est_reward_day": 16.0,
+   "end": "2027-05-03T03:59:00Z",
    "share0": 1.0,
-   "rate0": 37.0
+   "rate0": 16.0
+  },
+  {
+   "cond": "0xccd1ffffe0e180cb1e5433b22a10a9b93e0a44c1516299f34a1b2f288c17cf03",
+   "question": "Will Jean Silva fight Kevin Vallejos next?",
+   "yes": "39714801126509130184528422953604172715561310050719858592898244120091642683432",
+   "no": "25895126703919825867386356793922263476783016175281464342043983743190995712035",
+   "rate": 14.0,
+   "v": 4.5,
+   "min_size": 20.0,
+   "d": 0.0225,
+   "collateral": 19.1,
+   "est_reward_day": 16.0,
+   "end": "2027-09-15T03:59:00Z",
+   "share0": 1.0,
+   "rate0": 16.0
   }
  ],
  "positions": {
@@ -4523,7 +4523,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4795,
+   "mid": 0.4835,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -6540,9 +6540,9 @@
   "0xc32fbc0f44e9676ba66915b7549941dc0868517af3112d4ac1b64de873b6293c": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.6000000000000001,
-   "share": null,
-   "reward": 35.656737806605584,
+   "mid": 0.5845,
+   "share": 0.017307115403845528,
+   "reward": 35.66053688650521,
    "fills": 0,
    "q": "Will Tyran Stokes be the first pick in the 2027 NBA Draft?"
   },
@@ -7256,9 +7256,9 @@
   "0x1f668181696c70a4b2bc1ff818b03be0f005218ee3eae2f8a60dc80927752fa9": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.216,
+   "mid": 0.1655,
    "share": 1.0,
-   "reward": 22.060367996213778,
+   "reward": 22.096487114107884,
    "fills": 0,
    "q": "Will Caleb Holt be the first pick in the 2027 NBA Draft?"
   },
@@ -7676,9 +7676,9 @@
   "0xd638569ea59abc5dec70d2aed1cb5f4c86353da8614f06d0e3a88751ba2d420b": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.297,
-   "share": null,
-   "reward": 28.876862894686568,
+   "mid": 0.4175,
+   "share": 0.10409705443890377,
+   "reward": 28.89773790058132,
    "fills": 0,
    "q": "Will Jaxon Smith-Njigba finish the 2026-27 NFL regular season with the most rece"
   },
@@ -16024,7 +16024,7 @@
   "0x8ea966333094c05db58c2c5af2a21262aad3d3ea3ecae518fa671366978841d2": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.27,
+   "mid": 0.25,
    "share": 1.0,
    "reward": 101.06796161997823,
    "fills": 0,
@@ -17420,8 +17420,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.265,
-   "share": 0.3732718894009225,
-   "reward": 65.51991248994332,
+   "share": null,
+   "reward": 65.5209492236014,
    "fills": 0,
    "q": "Will Johnny Walker fight Rizvan Kuniev next?"
   },
@@ -17907,7 +17907,7 @@
    "cash": 0.0,
    "mid": 0.745,
    "share": 1.0,
-   "reward": 79.90652233453974,
+   "reward": 79.92082071222802,
    "fills": 0,
    "q": "Gemini Krypton released by March 31, 2027?"
   },
@@ -25456,9 +25456,9 @@
   "0x0376d627e96d7c38c7deaa309196745a6d18f615ca5f9f6e416b809ce04b32b1": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.6,
-   "share": null,
-   "reward": 7.108468167847591,
+   "mid": 0.5900000000000001,
+   "share": 0.46811292324055775,
+   "reward": 7.223635569266808,
    "fills": 0,
    "q": "Will the 7-day average ship traffic through the Suez Canal be 44+ on January 31?"
   },
@@ -27868,9 +27868,9 @@
   "0x01903efdc16e1247ac7ea8021b658d4c8e000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.485,
-   "share": 1.0,
-   "reward": 69.54957112165586,
+   "mid": 0.495,
+   "share": 0.06508533410471512,
+   "reward": 69.58051099841386,
    "fills": 0,
    "q": "BIP-360 merged into Bitcoin Core by December 31, 2028?"
   },
@@ -28534,9 +28534,9 @@
   "0x01fca37db8b80db527f4f91af4f2ca9ddb000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.445,
+   "mid": 0.43,
    "share": 1.0,
-   "reward": 123.69552888070085,
+   "reward": 123.71831517808921,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
@@ -28615,7 +28615,7 @@
   "0x01443241f12d2d842293864c001b04cf37000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.7,
+   "mid": 0.675,
    "share": 1.0,
    "reward": 47.88981854386781,
    "fills": 0,
@@ -28966,7 +28966,7 @@
   "0x029fc18fbeaa9e0649bc0ed698f916faae008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.3,
+   "mid": 0.305,
    "share": 1.0,
    "reward": 21.742634012847198,
    "fills": 0,
@@ -29974,9 +29974,9 @@
   "0x02aa92667fd34862f74745690730a4b229008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.355,
-   "share": 0.0610964094110159,
-   "reward": 2.731388210422843,
+   "mid": 0.345,
+   "share": null,
+   "reward": 2.733042693071481,
    "fills": 0,
    "q": "Will Coalici\u00f3n Canaria (CCa) win the Canary Islands regional election?"
   },
@@ -30776,8 +30776,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.22,
-   "share": 0.003900828175828098,
-   "reward": 23.866968567798175,
+   "share": null,
+   "reward": 23.86706327936468,
    "fills": 0,
    "q": "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Office be between 60m and 70m?"
   },
@@ -30820,9 +30820,9 @@
   "0x010ceaa89ef3e6250a69271c1527066d80000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.515,
+   "mid": 0.5,
    "share": 1.0,
-   "reward": 14.724017114962592,
+   "reward": 14.731166303806734,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $85?"
   },
@@ -31632,7 +31632,7 @@
    "cash": 0.0,
    "mid": 0.375,
    "share": 1.0,
-   "reward": 57.93599125712837,
+   "reward": 57.950289634816656,
    "fills": 0,
    "q": "Will Magomed Ankalaev fight Navajo Stirling next?"
   },
@@ -32935,9 +32935,9 @@
   "0x02672d86a8158c7da0de76af565f25ecd3008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.275,
-   "share": null,
-   "reward": 9.553706633468602,
+   "mid": 0.21500000000000002,
+   "share": 1.0,
+   "reward": 9.622161544117796,
    "fills": 0,
    "q": "Will Marine Le Pen win the second round of the 2027 French presidential election"
   },
@@ -34636,9 +34636,9 @@
   "0x02eed61e06101a4cfa33cf797068b019f0008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.32,
-   "share": null,
-   "reward": 60.30942686143552,
+   "mid": 0.35,
+   "share": 1.0,
+   "reward": 60.44277699950371,
    "fills": 0,
    "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   },
@@ -35203,9 +35203,9 @@
   "0x02894ab2cf1b68416a647e513f043ede04008000000000000000000000000400": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.2965,
+   "mid": 0.293,
    "share": 1.0,
-   "reward": 26.93539300256852,
+   "reward": 26.950587354937035,
    "fills": 0,
    "q": "Will OpenAI\u2019s valuation be between $1.15T and $1.25T at the end of January 2027?"
   },
@@ -35779,9 +35779,9 @@
   "0x02894ab2cf1b68416a647e513f043ede04008000000000000000000000000700": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.2175,
+   "mid": 0.2165,
    "share": 1.0,
-   "reward": 10.787892967497468,
+   "reward": 10.80219134518575,
    "fills": 0,
    "q": "Will OpenAI\u2019s valuation be at least $1.50T at the end of January 2027?"
   },
@@ -36166,9 +36166,9 @@
   "0x02cc05be0b6d8628a5c481d25fabfa7e3c008000000000000000000000000c00": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.21,
-   "share": 1.0,
-   "reward": 9.53034630306644,
+   "mid": 0.25,
+   "share": 0.11894273127753308,
+   "reward": 9.573212139878134,
    "fills": 0,
    "q": "Will Bernie Sanders first endorse Ro Khanna for the 2028 Democratic presidential"
   },
@@ -36202,9 +36202,9 @@
   "0x025628e7462ce5bb65acf1ee1e8e63f528008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.235,
-   "share": 1.0,
-   "reward": 32.28657249251738,
+   "mid": 0.22499999999999998,
+   "share": 0.08571428571428577,
+   "reward": 32.32441276452789,
    "fills": 0,
    "q": "Will karrigan have no new team by February 1, 2027?"
   },
@@ -36787,18 +36787,18 @@
   "0x01ccb7ff9f0ed91eca1bc30faaa210af63000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.385,
+   "mid": 0.32,
    "share": 1.0,
-   "reward": 17.93879695967614,
+   "reward": 17.997121231381552,
    "fills": 0,
    "q": "Will Manuel Marrero Cruz visit T\u00fcrkiye by June 30, 2027?"
   },
   "0x01ec7bdfd83a9d5d32815bf60547187cb0000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.385,
-   "share": 1.0,
-   "reward": 27.841451065064895,
+   "mid": 0.41500000000000004,
+   "share": 0.08571428571428563,
+   "reward": 27.863008649900483,
    "fills": 0,
    "q": "Will Mariela Castro visit T\u00fcrkiye by June 30, 2027?"
   },
@@ -36941,8 +36941,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.16999999999999998,
-   "share": 0.15948411450141534,
-   "reward": 30.41951173857275,
+   "share": null,
+   "reward": 30.423941285884727,
    "fills": 0,
    "q": "Will the 10-year Treasury yield hit 6.50% in 2027?"
   },
@@ -37462,9 +37462,9 @@
   "0x02572b1c0cc8a809aa8a38cf1b170c47e1008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.19999999999999998,
+   "mid": 0.16999999999999998,
    "share": 1.0,
-   "reward": 9.594812332168036,
+   "reward": 9.637707465232888,
    "fills": 0,
    "q": "Will David Bride win the 2027 Indianapolis mayoral election?"
   },
@@ -37536,16 +37536,16 @@
    "cash": 0.0,
    "mid": 0.185,
    "share": 1.0,
-   "reward": 6.566038508627611,
+   "reward": 6.616082830536606,
    "fills": 0,
    "q": "Will Alexander Vindman be the 2028 Democratic nominee for Senate in Florida?"
   },
   "0x02572b1c0cc8a809aa8a38cf1b170c47e1008000000000000000000000000300": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.175,
+   "mid": 0.16,
    "share": 1.0,
-   "reward": 7.314856035676673,
+   "reward": 7.347125980368772,
    "fills": 0,
    "q": "Will Ryan Mears win the 2027 Indianapolis mayoral election?"
   },
@@ -37579,9 +37579,9 @@
   "0xccd1ffffe0e180cb1e5433b22a10a9b93e0a44c1516299f34a1b2f288c17cf03": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.34299999999999997,
-   "share": null,
-   "reward": 0.624562893066536,
+   "mid": 0.3645,
+   "share": 0.7609539795074802,
+   "reward": 0.6793627432126751,
    "fills": 0,
    "q": "Will Jean Silva fight Kevin Vallejos next?"
   },
@@ -37633,9 +37633,9 @@
   "0x01e084f07091ee0338218322f1b01d0424000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.455,
-   "share": 1.0,
-   "reward": 10.2917157609108,
+   "mid": 0.43,
+   "share": 0.9101123595505611,
+   "reward": 10.332743864579117,
    "fills": 0,
    "q": "Will BLS12-381 be broken by December 31, 2028?"
   },
@@ -37894,9 +37894,9 @@
   "0x02f7b1142202e8babf29fb4b64934cabf8008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.26,
-   "share": 1.0,
-   "reward": 3.361059365347029,
+   "mid": 0.24,
+   "share": 0.2707520891364903,
+   "reward": 3.4097445286004646,
    "fills": 0,
    "q": "Will John Fetterman be the 2028 Republican nominee for Senate in Pennsylvania?"
   },
@@ -37905,7 +37905,7 @@
    "cash": 0.0,
    "mid": 0.40499999999999997,
    "share": 1.0,
-   "reward": 1.9161657799559595,
+   "reward": 1.9662101018649543,
    "fills": 0,
    "q": "Will the USS George H.W. Bush depart CENTCOM by February 28, 2027?"
   },
@@ -37914,7 +37914,7 @@
    "cash": 0.0,
    "mid": 0.55,
    "share": 1.0,
-   "reward": 2.049815979547522,
+   "reward": 2.099860301456517,
    "fills": 0,
    "q": "Will Ukraine re-enter Uspenivka by March 31, 2027?"
   },
@@ -37930,18 +37930,18 @@
   "0x015846942535082bf43b2da9338464370b000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.34500000000000003,
+   "mid": 0.325,
    "share": 1.0,
-   "reward": 1.983692857915603,
+   "reward": 2.033737179824598,
    "fills": 0,
    "q": "Will Iran target Jordan by January 31, 2027?"
   },
   "0x019b989fe6bd3e6f86acb3801fe00c9779000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.41000000000000003,
+   "mid": 0.395,
    "share": 1.0,
-   "reward": 2.020641177233169,
+   "reward": 2.070685499142164,
    "fills": 0,
    "q": "Will the USS George H.W. Bush depart CENTCOM by March 31, 2027?"
   },
@@ -37950,7 +37950,7 @@
    "cash": 0.0,
    "mid": 0.505,
    "share": 1.0,
-   "reward": 2.040114070966287,
+   "reward": 2.0901583928752823,
    "fills": 0,
    "q": "Will Ukraine re-enter Rai-Oleksandrivka by January 31, 2027?"
   },
@@ -37966,9 +37966,9 @@
   "0x024b780b43e02b11d74c9c2d9a637ff701008000000000000000000000000400": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.12,
+   "mid": 0.125,
    "share": 1.0,
-   "reward": 0.1859338947880348,
+   "reward": 0.19308308363217697,
    "fills": 0,
    "q": "Will Core PCE YoY be 3.5% in December?"
   },
@@ -37976,8 +37976,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.30000000000000004,
-   "share": 0.24904277386506452,
-   "reward": 2.552415385355154,
+   "share": null,
+   "reward": 2.5561283904512657,
    "fills": 0,
    "q": "Will Team Liquid win the LCS 2027 season?"
   },
@@ -37986,7 +37986,7 @@
    "cash": 0.0,
    "mid": 0.5,
    "share": 1.0,
-   "reward": 0.86443553585949,
+   "reward": 0.9144798577684848,
    "fills": 0,
    "q": "Will Ukraine re-enter Rai-Oleksandrivka by March 31, 2027?"
   },
@@ -37994,17 +37994,17 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.84,
-   "share": 0.0017905907770574517,
-   "reward": 1.1873401296406747,
+   "share": null,
+   "reward": 1.1873687256941952,
    "fills": 0,
    "q": "Will the Democrats win the Washington Senate race in 2028?"
   },
   "0x0290432874991ae8797d5437c246888a76008000000000000000000000000600": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.23,
-   "share": 0.031857619689140096,
-   "reward": 1.271437003424008,
+   "mid": 0.225,
+   "share": null,
+   "reward": 1.2721378560471799,
    "fills": 0,
    "q": "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Office be at least 90m?"
   },
@@ -38012,10 +38012,28 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.0165,
-   "share": 0.013113989486667234,
+   "share": null,
    "reward": 0.4009281731396913,
    "fills": 0,
    "q": "Will \u00c9douard Philippe win the most votes in the first round of the 2027 French p"
+  },
+  "0x01ed940c39087d522ccf311bbbbb9d64da000000000000000000000000000000": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.375,
+   "share": 0.04956573765940225,
+   "reward": 0.09063500930115459,
+   "fills": 0,
+   "q": "Will the 30-year Treasury yield dip below 4.75% in 2027?"
+  },
+  "0x021b73e0f6c7d2b17059eddedcb960c7c3008000000000000000000000000000": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.78,
+   "share": 0.03586587436332761,
+   "reward": 0.008998637406599945,
+   "fills": 0,
+   "q": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres"
   }
  },
  "history": [
@@ -184114,17 +184132,30 @@
    "w": 2997313
   },
   {
-   "ts": "2026-12-27T16:20:06.328552+00:00",
-   "dt_h": 0.017,
-   "reward_tick": 0.1277,
-   "reward_total": 85070.23,
+   "ts": "2026-12-27T16:29:06.606256+00:00",
+   "dt_h": 0.17,
+   "reward_tick": 1.3823,
+   "reward_total": 85071.48,
    "mm_value": -688.26,
-   "net": 84381.97,
-   "avg_share": 0.8079,
+   "net": 84383.23,
+   "avg_share": 0.7611,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2997314
+  },
+  {
+   "ts": "2026-12-27T16:30:24.018468+00:00",
+   "dt_h": 0.022,
+   "reward_tick": 0.0911,
+   "reward_total": 85071.57,
+   "mm_value": -688.26,
+   "net": 84383.32,
+   "avg_share": 0.756,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2997315
   }
  ],
  "fills": [
@@ -190060,8 +190091,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 85070.22663825698,
- "last_ts": 1798388406.3285518,
+ "reward_total": 85071.57238593728,
+ "last_ts": 1798389024.018468,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -190072,12 +190103,12 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-27T16:20:06.328552+00:00",
-  "dt_h": 0.017,
+  "ts": "2026-12-27T16:30:24.018468+00:00",
+  "dt_h": 0.022,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
-    "mid": 0.479,
+    "mid": 0.483,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -190092,7 +190123,7 @@
    },
    {
     "q": "Will Marine Le Pen hit 42% in any poll before the ",
-    "mid": 0.27,
+    "mid": 0.25,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -190151,14 +190182,14 @@
    },
    {
     "q": "Will any AI model reach 90% on HLE-Diamond by Marc",
-    "mid": 0.445,
+    "mid": 0.43,
     "share": 1.0,
-    "earned": 0.0031,
+    "earned": 0.004,
     "inv": 0.0
    },
    {
     "q": "Will a Google AI model reach 1625 Overall Arena Sc",
-    "mid": 0.7,
+    "mid": 0.675,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -190172,9 +190203,9 @@
    },
    {
     "q": "Will Anglo American (AAL) Q4 2026 De Beers price p",
-    "mid": 0.515,
+    "mid": 0.5,
     "share": 1.0,
-    "earned": 0.0007,
+    "earned": 0.0009,
     "inv": 0.0
    },
    {
@@ -190183,246 +190214,232 @@
    },
    {
     "q": "Will Caleb Holt be the first pick in the 2027 NBA ",
-    "mid": 0.216,
+    "mid": 0.166,
     "share": 1.0,
-    "earned": 0.009,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Mariela Castro visit T\u00fcrkiye by June 30, 2027",
-    "mid": 0.385,
-    "share": 1.0,
-    "earned": 0.0083,
+    "mid": 0.415,
+    "share": 0.0857,
+    "earned": 0.0009,
     "inv": 0.0
    },
    {
     "q": "Will David Bride win the 2027 Indianapolis mayoral",
-    "mid": 0.2,
+    "mid": 0.17,
     "share": 1.0,
-    "earned": 0.0042,
+    "earned": 0.0054,
     "inv": 0.0
    },
    {
     "q": "Will Ryan Mears win the 2027 Indianapolis mayoral ",
-    "mid": 0.175,
+    "mid": 0.16,
     "share": 1.0,
-    "earned": 0.0035,
+    "earned": 0.0045,
     "inv": 0.0
    },
    {
     "q": "Gemini Krypton released by March 31, 2027?",
     "mid": 0.745,
     "share": 1.0,
-    "earned": 0.0014,
+    "earned": 0.0018,
     "inv": 0.0
    },
    {
     "q": "Will BLS12-381 be broken by December 31, 2028?",
-    "mid": 0.455,
-    "share": 1.0,
-    "earned": 0.0069,
+    "mid": 0.43,
+    "share": 0.9101,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Bernie Sanders first endorse Ro Khanna for th",
-    "mid": 0.21,
-    "share": 1.0,
-    "earned": 0.0083,
+    "mid": 0.25,
+    "share": 0.1189,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will karrigan have no new team by February 1, 2027",
-    "mid": 0.235,
-    "share": 1.0,
-    "earned": 0.0083,
+    "mid": 0.225,
+    "share": 0.0857,
+    "earned": 0.0009,
     "inv": 0.0
    },
    {
     "q": "Will Manuel Marrero Cruz visit T\u00fcrkiye by June 30,",
-    "mid": 0.385,
+    "mid": 0.32,
     "share": 1.0,
-    "earned": 0.0083,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will John Fetterman be the 2028 Republican nominee",
-    "mid": 0.26,
-    "share": 1.0,
-    "earned": 0.0076,
+    "mid": 0.24,
+    "share": 0.2708,
+    "earned": 0.0022,
     "inv": 0.0
    },
    {
     "q": "Will Alexander Vindman be the 2028 Democratic nomi",
     "mid": 0.185,
     "share": 1.0,
-    "earned": 0.0049,
+    "earned": 0.0063,
     "inv": 0.0
    },
    {
     "q": "BIP-360 merged into Bitcoin Core by December 31, 2",
-    "mid": 0.485,
-    "share": 1.0,
-    "earned": 0.0069,
+    "mid": 0.495,
+    "share": 0.0651,
+    "earned": 0.0006,
     "inv": 0.0
    },
    {
     "q": "Will the USS George H.W. Bush depart CENTCOM by Fe",
     "mid": 0.405,
     "share": 1.0,
-    "earned": 0.0049,
+    "earned": 0.0063,
     "inv": 0.0
    },
    {
     "q": "Will Ukraine re-enter Uspenivka by March 31, 2027?",
     "mid": 0.55,
     "share": 1.0,
-    "earned": 0.0049,
+    "earned": 0.0063,
     "inv": 0.0
    },
    {
     "q": "Will Iran target Jordan by January 31, 2027?",
-    "mid": 0.345,
+    "mid": 0.325,
     "share": 1.0,
-    "earned": 0.0049,
+    "earned": 0.0063,
     "inv": 0.0
    },
    {
     "q": "Will the USS George H.W. Bush depart CENTCOM by Ma",
-    "mid": 0.41,
+    "mid": 0.395,
     "share": 1.0,
-    "earned": 0.0049,
+    "earned": 0.0063,
     "inv": 0.0
    },
    {
     "q": "Will Ukraine re-enter Rai-Oleksandrivka by January",
     "mid": 0.505,
     "share": 1.0,
-    "earned": 0.0049,
+    "earned": 0.0063,
     "inv": 0.0
    },
    {
     "q": "Will Core PCE YoY be 3.5% in December?",
-    "mid": 0.12,
+    "mid": 0.125,
     "share": 1.0,
-    "earned": 0.0007,
+    "earned": 0.0009,
     "inv": 0.0
    },
    {
     "q": "Will Partido Popular (PP) win the Asturias regiona",
-    "mid": 0.3,
+    "mid": 0.305,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
    },
    {
-    "q": "Will Johnny Walker fight Rizvan Kuniev next?",
-    "mid": 0.265,
-    "share": 0.3733,
-    "earned": 0.001,
-    "inv": 0.0
-   },
-   {
     "q": "Will OpenAI\u2019s valuation be between $1.15T and $1.2",
-    "mid": 0.296,
+    "mid": 0.293,
     "share": 1.0,
-    "earned": 0.0014,
+    "earned": 0.0027,
     "inv": 0.0
    },
    {
     "q": "Will OpenAI\u2019s valuation be at least $1.50T at the ",
-    "mid": 0.217,
+    "mid": 0.216,
     "share": 1.0,
-    "earned": 0.0014,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Team Liquid win the LCS 2027 season?",
-    "mid": 0.3,
-    "share": 0.249,
-    "earned": 0.0038,
+    "earned": 0.0018,
     "inv": 0.0
    },
    {
     "q": "Will Ukraine re-enter Rai-Oleksandrivka by March 3",
     "mid": 0.5,
     "share": 1.0,
-    "earned": 0.0049,
+    "earned": 0.0063,
     "inv": 0.0
    },
    {
     "q": "Will Magomed Ankalaev fight Navajo Stirling next?",
     "mid": 0.375,
     "share": 1.0,
-    "earned": 0.0014,
+    "earned": 0.0018,
     "inv": 0.0
    },
    {
-    "q": "Will the 10-year Treasury yield hit 6.50% in 2027?",
-    "mid": 0.17,
-    "share": 0.1595,
-    "earned": 0.0044,
-    "inv": 0.0
-   },
-   {
-    "q": "Will the Democrats win the Washington Senate race ",
-    "mid": 0.84,
-    "share": 0.0018,
-    "earned": 0.0,
-    "inv": 0.0
-   },
-   {
-    "q": "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Of",
-    "mid": 0.23,
-    "share": 0.0319,
+    "q": "Will the 7-day average ship traffic through the Su",
+    "mid": 0.59,
+    "share": 0.4681,
     "earned": 0.0011,
     "inv": 0.0
    },
    {
-    "q": "Will \u00c9douard Philippe win the most votes in the fi",
-    "mid": 0.017,
-    "share": 0.0131,
+    "q": "Will the 30-year Treasury yield dip below 4.75% in",
+    "mid": 0.375,
+    "share": 0.0496,
+    "earned": 0.0018,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Tyran Stokes be the first pick in the 2027 NB",
+    "mid": 0.585,
+    "share": 0.0173,
+    "earned": 0.0004,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Marine Le Pen win the most votes in the first",
+    "mid": 0.35,
+    "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
    },
    {
-    "q": "Will Coalici\u00f3n Canaria (CCa) win the Canary Island",
-    "mid": 0.355,
-    "share": 0.0611,
-    "earned": 0.0017,
+    "q": "Will Marine Le Pen win the most votes in the first",
+    "mid": 0.78,
+    "share": 0.0359,
+    "earned": 0.0026,
     "inv": 0.0
    },
    {
-    "q": "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Of",
-    "mid": 0.22,
-    "share": 0.0039,
-    "earned": 0.0001,
+    "q": "Will Jaxon Smith-Njigba finish the 2026-27 NFL reg",
+    "mid": 0.417,
+    "share": 0.1041,
+    "earned": 0.0016,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Marine Le Pen win the second round of the 202",
+    "mid": 0.215,
+    "share": 1.0,
+    "earned": 0.0018,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Jean Silva fight Kevin Vallejos next?",
+    "mid": 0.364,
+    "share": 0.761,
+    "earned": 0.0095,
     "inv": 0.0
    }
   ],
-  "reward_tick": 0.1277,
-  "reward_total": 85070.23,
+  "reward_tick": 0.0911,
+  "reward_total": 85071.57,
   "mm_value": -688.26,
-  "net": 84381.97,
-  "avg_share": 0.8079,
+  "net": 84383.32,
+  "avg_share": 0.756,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-12-06T15:59:20.487510+00:00",
-   "swapped": 3,
-   "out": [
-    "Will Emir Zild\u017eovi\u0107 be the next Serbian Minister o",
-    "Will the ECB make no change to the deposit facilit",
-    "Will any AI model reach 1650 Overall Arena Score b"
-   ],
-   "in": [
-    "Will Germany GDP growth in Q4 2026 be between 1.6%",
-    "Will Partit dels Socialistes de Catalunya (PSC) wi",
-    "Will Partido Popular (PP) win the Melilla assembly"
-   ]
-  },
   {
    "ts": "2026-12-06T16:59:29.161527+00:00",
    "swapped": 2,
@@ -199936,7 +199953,31 @@
     "Will Coalici\u00f3n Canaria (CCa) win the Canary Island",
     "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Of"
    ]
+  },
+  {
+   "ts": "2026-12-27T16:22:06.252921+00:00",
+   "swapped": 8,
+   "out": [
+    "Will the Democrats win the Washington Senate race ",
+    "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Of",
+    "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Of",
+    "Will \u00c9douard Philippe win the most votes in the fi",
+    "Will Johnny Walker fight Rizvan Kuniev next?",
+    "Will Coalici\u00f3n Canaria (CCa) win the Canary Island",
+    "Will Team Liquid win the LCS 2027 season?",
+    "Will the 10-year Treasury yield hit 6.50% in 2027?"
+   ],
+   "in": [
+    "Will the 7-day average ship traffic through the Su",
+    "Will the 30-year Treasury yield dip below 4.75% in",
+    "Will Tyran Stokes be the first pick in the 2027 NB",
+    "Will Marine Le Pen win the most votes in the first",
+    "Will Marine Le Pen win the most votes in the first",
+    "Will Jaxon Smith-Njigba finish the 2026-27 NFL reg",
+    "Will Marine Le Pen win the second round of the 202",
+    "Will Jean Silva fight Kevin Vallejos next?"
+   ]
   }
  ],
- "reviewed_at": 1798384866.373439
+ "reviewed_at": 1798388526.252921
 }

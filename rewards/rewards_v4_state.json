@@ -413,7 +413,7 @@
    "question": "Will OpenAI\u2019s valuation be between $1.15T and $1.25T at the end of January 2027?",
    "yes": "1147199294952259747763923018398298668636326859634325567308786235020222137344",
    "no": "1147199294952259747763923018398298668636326859634325567308786235020222137345",
-   "rate": 22.0,
+   "rate": 3.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -428,7 +428,7 @@
    "question": "Will OpenAI\u2019s valuation be at least $1.50T at the end of January 2027?",
    "yes": "1147199294952259747763923018398298668636326859634325567308786235020222138112",
    "no": "1147199294952259747763923018398298668636326859634325567308786235020222138113",
-   "rate": 20.0,
+   "rate": 2.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -458,7 +458,7 @@
    "question": "Will ON's Worlds 2026 skin be Lulu?",
    "yes": "24491324292476806479366320071565664624792611405667080918068925515053530033766",
    "no": "32948795226628087371976778267688638922700044934172169814283915210431251395849",
-   "rate": 8.0,
+   "rate": 9.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
@@ -488,7 +488,7 @@
    "question": "Israel military action against Iraq by January 31, 2027?",
    "yes": "481913407811668715187102211139715552897977056040561488157927337898950000640",
    "no": "481913407811668715187102211139715552897977056040561488157927337898950000641",
-   "rate": 3.5,
+   "rate": 7.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -503,7 +503,7 @@
    "question": "Will Cristiano Ronaldo join the Serie A next?",
    "yes": "30518229258167144550586012970591865768291779239591040851517571914209780436037",
    "no": "72047137094553901236625664553615937358783984349480017355331934051219375936074",
-   "rate": 12.0,
+   "rate": 7.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
@@ -548,7 +548,7 @@
    "question": "Will Jaxon Smith-Njigba finish the 2026-27 NFL regular season with the most receptions?",
    "yes": "14883888049958770871814726166755415554943361157176630010109700645723954226962",
    "no": "105008973794628286461440453748007157519980814450395486316922022618430164849046",
-   "rate": 23.0,
+   "rate": 22.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
@@ -563,7 +563,7 @@
    "question": "Will Scott Brown be the 2028 Republican nominee for Senate in New Hampshire?",
    "yes": "1327949591176971627795308047477030633107362321461499066958176160193942914048",
    "no": "1327949591176971627795308047477030633107362321461499066958176160193942914049",
-   "rate": 17.0,
+   "rate": 16.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
@@ -623,7 +623,7 @@
    "question": "Will Patrick Mahomes win the 2026 NFL Comeback Player of the Year award for the 2026-27 NFL season?",
    "yes": "29740359665221711214231303108542270905981730427079405669408445468267262484028",
    "no": "18146951508434162834986559868169145042419465081062110914456325949613735010703",
-   "rate": 21.0,
+   "rate": 22.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
@@ -679,26 +679,11 @@
    "rate0": 26.0
   },
   {
-   "cond": "0xd217f95ba5eac0d2d687de8082e663b47057ba388bd4de437d0604e7650f20ea",
-   "question": "Will George Kittle win the 2026 NFL Comeback Player of the Year award for the 2026-27 NFL season?",
-   "yes": "6530483458749728508429385254209674705276463818352375223146751788075733835378",
-   "no": "101071842759637928261757408251779110848362440861146797642063768048523035252582",
-   "rate": 19.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 17.0,
-   "end": "2027-02-11T23:59:00Z",
-   "share0": 1.0,
-   "rate0": 17.0
-  },
-  {
    "cond": "0x01afb58a1a7e4bf3aee99bd3250c825737000000000000000000000000000000",
    "question": "Will the 30-year Treasury yield hit 5.70% in 2027?",
    "yes": "762764024270967831800207398445014015872816016016846397249527778549509914624",
    "no": "762764024270967831800207398445014015872816016016846397249527778549509914625",
-   "rate": 3.0,
+   "rate": 40.0,
    "v": 6.5,
    "min_size": 20.0,
    "d": 0.0325,
@@ -707,21 +692,6 @@
    "end": "2028-01-01T04:59:00Z",
    "share0": 1.0,
    "rate0": 40.0
-  },
-  {
-   "cond": "0x43b6521c31574fcb09371039a994806d700b42eb50493f9a2ea0a270c30eab4c",
-   "question": "Will Karl-Anthony Towns lead the NBA in rebounds per game in 2026-27?",
-   "yes": "57721021604765081423200629398624424048365926046344906743747161562166682088071",
-   "no": "9209729267492451120380079333979941371479174537803356893838186735924312054775",
-   "rate": 25.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 23.0,
-   "end": "2027-04-26T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 23.0
   },
   {
    "cond": "0xa929899bae49ff4cc51a87d247455ac95a2275eae42e462716f551fabbe989ba",
@@ -743,7 +713,7 @@
    "question": "Will Bernie Sanders first endorse Jon Ossoff for the 2028 Democratic presidential nomination?",
    "yes": "1265102130706414683809881079887240118779122341005186103262783172457434972160",
    "no": "1265102130706414683809881079887240118779122341005186103262783172457434972161",
-   "rate": 14.0,
+   "rate": 17.0,
    "v": 4.5,
    "min_size": 20.0,
    "d": 0.0225,
@@ -752,21 +722,6 @@
    "end": "2028-09-01T03:59:00Z",
    "share0": 1.0,
    "rate0": 16.0
-  },
-  {
-   "cond": "0x0266ddc673c18bda20744fb3d6be069443008000000000000000000000000100",
-   "question": "Will Israel pass a two-or-more-year national budget by May 9, 2027?",
-   "yes": "1086374733976542659154780196148440708626762794269073265316558715977813983488",
-   "no": "1086374733976542659154780196148440708626762794269073265316558715977813983489",
-   "rate": 5.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 15.218897201440875,
-   "end": "2027-05-10T03:59:00Z",
-   "share0": 0.29267110002770913,
-   "rate0": 52.0
   },
   {
    "cond": "0xe614910e39a99012e5145e67c310b50baeebb14426ba80730f014b042d990da0",
@@ -797,6 +752,51 @@
    "end": "2028-03-08T04:59:00Z",
    "share0": 1.0,
    "rate0": 15.0
+  },
+  {
+   "cond": "0x0285bf4298ba3460612e3b279cc95270f4008000000000000000000000000000",
+   "question": "Will Partido Socialista Obrero Espa\u00f1ol (PSOE) win the Castilla-La Mancha regional election?",
+   "yes": "1140936385774843383505911034549536115216833154571909088837780899024655613952",
+   "no": "1140936385774843383505911034549536115216833154571909088837780899024655613953",
+   "rate": 78.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 78.0,
+   "end": "2027-05-24T03:59:00Z",
+   "share0": 1.0,
+   "rate0": 78.0
+  },
+  {
+   "cond": "0x011d8818169c07c1b02cfb1763d6799617000000000000000000000000000000",
+   "question": "Will the 5-year Treasury yield dip below 4.40% in 2027?",
+   "yes": "504490700384780621032231622326363412195834265371420372325953411840028442624",
+   "no": "504490700384780621032231622326363412195834265371420372325953411840028442625",
+   "rate": 40.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 40.0,
+   "end": "2028-01-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 40.0
+  },
+  {
+   "cond": "0x0223ed6f8799f5ff56e9be7052e5f390ed008000000000000000000000000100",
+   "question": "Will \u00c9ric Zemmour win the fifth-most votes in the first round of the 2027 French presidential election?",
+   "yes": "968104065152540872806347371783285672975310343975104498943384274806664855808",
+   "no": "968104065152540872806347371783285672975310343975104498943384274806664855809",
+   "rate": 2.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.7,
+   "est_reward_day": 22.0,
+   "end": "2027-04-19T03:59:00Z",
+   "share0": 1.0,
+   "rate0": 22.0
   }
  ],
  "positions": {
@@ -4523,7 +4523,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4845,
+   "mid": 0.485,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -7676,9 +7676,9 @@
   "0xd638569ea59abc5dec70d2aed1cb5f4c86353da8614f06d0e3a88751ba2d420b": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.48950000000000005,
+   "mid": 0.511,
    "share": 1.0,
-   "reward": 35.71421540710808,
+   "reward": 35.87740181436564,
    "fills": 0,
    "q": "Will Jaxon Smith-Njigba finish the 2026-27 NFL regular season with the most rece"
   },
@@ -16024,7 +16024,7 @@
   "0x8ea966333094c05db58c2c5af2a21262aad3d3ea3ecae518fa671366978841d2": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.215,
+   "mid": 0.23500000000000001,
    "share": 1.0,
    "reward": 101.06796161997823,
    "fills": 0,
@@ -17907,7 +17907,7 @@
    "cash": 0.0,
    "mid": 0.8400000000000001,
    "share": 0.7019166339013289,
-   "reward": 80.72028422016261,
+   "reward": 80.72579699468993,
    "fills": 0,
    "q": "Gemini Krypton released by March 31, 2027?"
   },
@@ -22702,9 +22702,9 @@
   "0xe614910e39a99012e5145e67c310b50baeebb14426ba80730f014b042d990da0": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.49,
-   "share": 1.0,
-   "reward": 3.300845268029716,
+   "mid": 0.515,
+   "share": 0.336099585062242,
+   "reward": 3.403582305278629,
    "fills": 0,
    "q": "Will Ron DeSantis run but lose the 2028 Republican nomination?"
   },
@@ -23206,9 +23206,9 @@
   "0x43b6521c31574fcb09371039a994806d700b42eb50493f9a2ea0a270c30eab4c": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.535,
-   "share": 0.021473367827868673,
-   "reward": 5.063633959236488,
+   "mid": 0.542,
+   "share": null,
+   "reward": 5.065328996730753,
    "fills": 0,
    "q": "Will Karl-Anthony Towns lead the NBA in rebounds per game in 2026-27?"
   },
@@ -23629,9 +23629,9 @@
   "0xfb7f7d7ddb1e10b44b28308b993b8e54eb1cbf3a1186508d24db660fa3e9c652": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.505,
-   "share": 0.13978494623655963,
-   "reward": 0.3354785815473256,
+   "mid": 0.5449999999999999,
+   "share": 0.6787148594377482,
+   "reward": 0.3428751193223284,
    "fills": 0,
    "q": "Will Glenn Jacobs be the next to hold Blackburn's Senate seat by March 31?"
   },
@@ -23640,7 +23640,7 @@
    "cash": 0.0,
    "mid": 0.815,
    "share": 1.0,
-   "reward": 5.401576050234198,
+   "reward": 5.575925335165755,
    "fills": 0,
    "q": "Will Jahmyr Gibbs finish the 2026-27 NFL regular season with the most rushing to"
   },
@@ -28120,9 +28120,9 @@
   "0x0285bf4298ba3460612e3b279cc95270f4008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.76,
-   "share": null,
-   "reward": 117.8556229365827,
+   "mid": 0.52,
+   "share": 1.0,
+   "reward": 118.03504423601376,
    "fills": 0,
    "q": "Will Partido Socialista Obrero Espa\u00f1ol (PSOE) win the Castilla-La Mancha regiona"
   },
@@ -28536,7 +28536,7 @@
    "cash": 0.0,
    "mid": 0.44,
    "share": 1.0,
-   "reward": 125.72493723040631,
+   "reward": 125.76027972576085,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
@@ -28615,7 +28615,7 @@
   "0x01443241f12d2d842293864c001b04cf37000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.55,
+   "mid": 0.61,
    "share": 1.0,
    "reward": 47.88981854386781,
    "fills": 0,
@@ -28966,7 +28966,7 @@
   "0x029fc18fbeaa9e0649bc0ed698f916faae008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.265,
+   "mid": 0.26,
    "share": 1.0,
    "reward": 22.066960971006804,
    "fills": 0,
@@ -30822,7 +30822,7 @@
    "cash": 0.0,
    "mid": 0.5349999999999999,
    "share": 1.0,
-   "reward": 15.180553647122888,
+   "reward": 15.188407534979447,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $85?"
   },
@@ -31632,7 +31632,7 @@
    "cash": 0.0,
    "mid": 0.41000000000000003,
    "share": 1.0,
-   "reward": 60.35694030152353,
+   "reward": 60.51401805865469,
    "fills": 0,
    "q": "Will Magomed Ankalaev fight Navajo Stirling next?"
   },
@@ -33116,8 +33116,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.54,
-   "share": 0.0343724246104933,
-   "reward": 56.02124266823316,
+   "share": null,
+   "reward": 56.02208112168428,
    "fills": 0,
    "q": "Will Israel pass a two-or-more-year national budget by May 9, 2027?"
   },
@@ -35203,9 +35203,9 @@
   "0x02894ab2cf1b68416a647e513f043ede04008000000000000000000000000400": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.21150000000000002,
+   "mid": 0.2565,
    "share": 1.0,
-   "reward": 28.325455036401095,
+   "reward": 28.454146607755963,
    "fills": 0,
    "q": "Will OpenAI\u2019s valuation be between $1.15T and $1.25T at the end of January 2027?"
   },
@@ -35581,18 +35581,18 @@
   "0xf1d836ee1e9e99d714bdcb5b608c26c5da8c7ae1b1fdf7cd0ae5561fa1e8b9f1": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.244,
+   "mid": 0.23700000000000002,
    "share": 1.0,
-   "reward": 48.5132539189902,
+   "reward": 48.57759842960286,
    "fills": 0,
    "q": "Will ON's Worlds 2026 skin be Lulu?"
   },
   "0x02cc05be0b6d8628a5c481d25fabfa7e3c008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.3,
+   "mid": 0.31,
    "share": 1.0,
-   "reward": 1.5029331475503018,
+   "reward": 1.607700220098771,
    "fills": 0,
    "q": "Will Bernie Sanders first endorse Jon Ossoff for the 2028 Democratic presidentia"
   },
@@ -35601,7 +35601,7 @@
    "cash": 0.0,
    "mid": 0.7050000000000001,
    "share": 1.0,
-   "reward": 47.33439132856331,
+   "reward": 47.6014235156863,
    "fills": 0,
    "q": "Will frozen join Falcons by February 1, 2027?"
   },
@@ -35779,9 +35779,9 @@
   "0x02894ab2cf1b68416a647e513f043ede04008000000000000000000000000700": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.217,
+   "mid": 0.218,
    "share": 1.0,
-   "reward": 12.16027997678195,
+   "reward": 12.29011639422959,
    "fills": 0,
    "q": "Will OpenAI\u2019s valuation be at least $1.50T at the end of January 2027?"
   },
@@ -36661,9 +36661,9 @@
   "0x0223ed6f8799f5ff56e9be7052e5f390ed008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.19,
-   "share": null,
-   "reward": 0.1870943960345204,
+   "mid": 0.22000000000000003,
+   "share": 1.0,
+   "reward": 0.20743224836243235,
    "fills": 0,
    "q": "Will \u00c9ric Zemmour win the fifth-most votes in the first round of the 2027 French"
   },
@@ -36724,9 +36724,9 @@
   "0x02879f97f67e8fb2290bbfd4bcb12b1965008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.23,
+   "mid": 0.245,
    "share": 1.0,
-   "reward": 1.8724437765476953,
+   "reward": 1.8881515522608123,
    "fills": 0,
    "q": "Will Canada's GDP growth rate MoM in November 2026 be less than -0.2%?"
   },
@@ -36789,7 +36789,7 @@
    "cash": 0.0,
    "mid": 0.33499999999999996,
    "share": 1.0,
-   "reward": 22.630782466277008,
+   "reward": 22.72502912055571,
    "fills": 0,
    "q": "Will Manuel Marrero Cruz visit T\u00fcrkiye by June 30, 2027?"
   },
@@ -37300,9 +37300,9 @@
   "0x01afb58a1a7e4bf3aee99bd3250c825737000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.52,
-   "share": 0.15358982126628315,
-   "reward": 11.973223080581414,
+   "mid": 0.495,
+   "share": 0.1503704986724688,
+   "reward": 11.991145455036618,
    "fills": 0,
    "q": "Will the 30-year Treasury yield hit 5.70% in 2027?"
   },
@@ -37372,9 +37372,9 @@
   "0x02ef97c3e9f99729af502898b5bd8a1e46008000000000000000000000000400": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.313,
+   "mid": 0.3055,
    "share": 1.0,
-   "reward": 10.520027387787456,
+   "reward": 10.652030073588756,
    "fills": 0,
    "q": "Will Scott Brown be the 2028 Republican nominee for Senate in New Hampshire?"
   },
@@ -37905,7 +37905,7 @@
    "cash": 0.0,
    "mid": 0.43,
    "share": 1.0,
-   "reward": 4.879696121809105,
+   "reward": 4.934673336805014,
    "fills": 0,
    "q": "Will the USS George H.W. Bush depart CENTCOM by February 28, 2027?"
   },
@@ -37932,7 +37932,7 @@
    "cash": 0.0,
    "mid": 0.34,
    "share": 1.0,
-   "reward": 4.960687598792833,
+   "reward": 5.015664813788742,
    "fills": 0,
    "q": "Will Iran target Jordan by January 31, 2027?"
   },
@@ -37941,16 +37941,16 @@
    "cash": 0.0,
    "mid": 0.47,
    "share": 1.0,
-   "reward": 5.0910262232301395,
+   "reward": 5.146003438226049,
    "fills": 0,
    "q": "Will the USS George H.W. Bush depart CENTCOM by March 31, 2027?"
   },
   "0x01a5775a52f663b40d371202a7056f08c5000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.385,
+   "mid": 0.38,
    "share": 1.0,
-   "reward": 5.230994711010541,
+   "reward": 5.28597192600645,
    "fills": 0,
    "q": "Will Ukraine re-enter Rai-Oleksandrivka by January 31, 2027?"
   },
@@ -37986,7 +37986,7 @@
    "cash": 0.0,
    "mid": 0.45,
    "share": 1.0,
-   "reward": 4.0456454528065535,
+   "reward": 4.100622667802463,
    "fills": 0,
    "q": "Will Ukraine re-enter Rai-Oleksandrivka by March 31, 2027?"
   },
@@ -38065,18 +38065,18 @@
   "0x02cc80f010360b81b6e5877f4db1ead930008000000000000000000000000300": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.265,
+   "mid": 0.22999999999999998,
    "share": 1.0,
-   "reward": 2.2173946058067844,
+   "reward": 2.2723718208026944,
    "fills": 0,
    "q": "Will Mark Lamb be the 2028 Republican nominee for Senate in Arizona?"
   },
   "0x0110c0d9c3773620fa28107d0a50b69c41000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.265,
+   "mid": 0.23,
    "share": 1.0,
-   "reward": 2.06367132862659,
+   "reward": 2.0785661949711436,
    "fills": 0,
    "q": "Israel military action against Iraq by January 31, 2027?"
   },
@@ -38094,7 +38094,7 @@
    "cash": 0.0,
    "mid": 0.1715,
    "share": 1.0,
-   "reward": 4.470840523299899,
+   "reward": 4.557520138777621,
    "fills": 0,
    "q": "Will Cristiano Ronaldo join the Serie A next?"
   },
@@ -38103,16 +38103,16 @@
    "cash": 0.0,
    "mid": 0.16,
    "share": 1.0,
-   "reward": 1.9104839713043626,
+   "reward": 1.9418995227305968,
    "fills": 0,
    "q": "Will Joe Lombardo be the 2028 Republican nominee for Senate in Nevada?"
   },
   "0x238c58aa8ea888538a6236251278776e672923aa99fc252ea73b3b4107446fc3": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.6950000000000001,
-   "share": 0.5465587044534375,
-   "reward": 2.72588390315318,
+   "mid": 0.7,
+   "share": 0.2093845644801046,
+   "reward": 2.772853986457627,
    "fills": 0,
    "q": "Will Patrick Mahomes win the 2026 NFL Comeback Player of the Year award for the "
   },
@@ -38129,28 +38129,37 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.255,
-   "share": 0.02499639969551716,
-   "reward": 1.0120515323158576,
+   "share": null,
+   "reward": 1.0141014740812764,
    "fills": 0,
    "q": "Will George Kittle win the 2026 NFL Comeback Player of the Year award for the 20"
   },
   "0xa929899bae49ff4cc51a87d247455ac95a2275eae42e462716f551fabbe989ba": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.17250000000000001,
+   "mid": 0.1475,
    "share": 1.0,
-   "reward": 0.5125868149114328,
+   "reward": 0.5903320009135988,
    "fills": 0,
    "q": "Will Chuba Hubbard finish the 2026-27 NFL regular season with the most rushing t"
   },
   "0x021973020898bec2b94c02638c925665a4008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.355,
+   "mid": 0.35,
    "share": 1.0,
-   "reward": 0.5393108889598537,
+   "reward": 0.6492653189516728,
    "fills": 0,
    "q": "Will Brad Briner be the 2028 Republican nominee for Governor of North Carolina?"
+  },
+  "0x011d8818169c07c1b02cfb1763d6799617000000000000000000000000000000": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.285,
+   "share": 1.0,
+   "reward": 0.03147461237730803,
+   "fills": 0,
+   "q": "Will the 5-year Treasury yield dip below 4.40% in 2027?"
   }
  },
  "history": [
@@ -185094,17 +185103,30 @@
    "w": 2997378
   },
   {
-   "ts": "2026-12-28T03:17:31.084930+00:00",
-   "dt_h": 0.136,
-   "reward_tick": 1.7135,
-   "reward_total": 85191.17,
+   "ts": "2026-12-28T03:19:31.071589+00:00",
+   "dt_h": 0.17,
+   "reward_tick": 2.1516,
+   "reward_total": 85191.61,
    "mm_value": -688.26,
-   "net": 84502.91,
-   "avg_share": 0.8547,
+   "net": 84503.35,
+   "avg_share": 0.868,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2997379
+  },
+  {
+   "ts": "2026-12-28T03:28:49.660841+00:00",
+   "dt_h": 0.157,
+   "reward_tick": 2.1033,
+   "reward_total": 85193.71,
+   "mm_value": -688.26,
+   "net": 84505.46,
+   "avg_share": 0.921,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2997380
   }
  ],
  "fills": [
@@ -191040,8 +191062,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 85191.17031926563,
- "last_ts": 1798427851.0849304,
+ "reward_total": 85193.7116669164,
+ "last_ts": 1798428529.6608412,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -191052,12 +191074,12 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-28T03:17:31.084930+00:00",
-  "dt_h": 0.017,
+  "ts": "2026-12-28T03:28:49.660841+00:00",
+  "dt_h": 0.036,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
-    "mid": 0.484,
+    "mid": 0.485,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -191072,7 +191094,7 @@
    },
    {
     "q": "Will Marine Le Pen hit 42% in any poll before the ",
-    "mid": 0.215,
+    "mid": 0.235,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -191133,12 +191155,12 @@
     "q": "Will any AI model reach 90% on HLE-Diamond by Marc",
     "mid": 0.44,
     "share": 1.0,
-    "earned": 0.0031,
+    "earned": 0.0068,
     "inv": 0.0
    },
    {
     "q": "Will a Google AI model reach 1625 Overall Arena Sc",
-    "mid": 0.55,
+    "mid": 0.61,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -191154,7 +191176,7 @@
     "q": "Will Anglo American (AAL) Q4 2026 De Beers price p",
     "mid": 0.535,
     "share": 1.0,
-    "earned": 0.0007,
+    "earned": 0.0015,
     "inv": 0.0
    },
    {
@@ -191165,246 +191187,230 @@
     "q": "Gemini Krypton released by March 31, 2027?",
     "mid": 0.84,
     "share": 0.7019,
-    "earned": 0.0005,
+    "earned": 0.0011,
     "inv": 0.0
    },
    {
     "q": "Will the USS George H.W. Bush depart CENTCOM by Fe",
     "mid": 0.43,
     "share": 1.0,
-    "earned": 0.0048,
+    "earned": 0.0106,
     "inv": 0.0
    },
    {
     "q": "Will Iran target Jordan by January 31, 2027?",
     "mid": 0.34,
     "share": 1.0,
-    "earned": 0.0048,
+    "earned": 0.0106,
     "inv": 0.0
    },
    {
     "q": "Will the USS George H.W. Bush depart CENTCOM by Ma",
     "mid": 0.47,
     "share": 1.0,
-    "earned": 0.0048,
+    "earned": 0.0106,
     "inv": 0.0
    },
    {
     "q": "Will Ukraine re-enter Rai-Oleksandrivka by January",
-    "mid": 0.385,
+    "mid": 0.38,
     "share": 1.0,
-    "earned": 0.0048,
+    "earned": 0.0106,
     "inv": 0.0
    },
    {
     "q": "Will OpenAI\u2019s valuation be between $1.15T and $1.2",
-    "mid": 0.212,
+    "mid": 0.257,
     "share": 1.0,
-    "earned": 0.0152,
+    "earned": 0.0045,
     "inv": 0.0
    },
    {
     "q": "Will OpenAI\u2019s valuation be at least $1.50T at the ",
-    "mid": 0.217,
+    "mid": 0.218,
     "share": 1.0,
-    "earned": 0.0138,
+    "earned": 0.003,
     "inv": 0.0
    },
    {
     "q": "Will Ukraine re-enter Rai-Oleksandrivka by March 3",
     "mid": 0.45,
     "share": 1.0,
-    "earned": 0.0048,
+    "earned": 0.0106,
     "inv": 0.0
    },
    {
     "q": "Will ON's Worlds 2026 skin be Lulu?",
-    "mid": 0.244,
+    "mid": 0.237,
     "share": 1.0,
-    "earned": 0.0055,
+    "earned": 0.0136,
     "inv": 0.0
    },
    {
     "q": "Will Mark Lamb be the 2028 Republican nominee for ",
-    "mid": 0.265,
+    "mid": 0.23,
     "share": 1.0,
-    "earned": 0.0048,
+    "earned": 0.0106,
     "inv": 0.0
    },
    {
     "q": "Israel military action against Iraq by January 31,",
-    "mid": 0.265,
+    "mid": 0.23,
     "share": 1.0,
-    "earned": 0.0024,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Cristiano Ronaldo join the Serie A next?",
     "mid": 0.172,
     "share": 1.0,
-    "earned": 0.0083,
+    "earned": 0.0106,
     "inv": 0.0
    },
    {
     "q": "Will Manuel Marrero Cruz visit T\u00fcrkiye by June 30,",
     "mid": 0.335,
     "share": 1.0,
-    "earned": 0.0083,
+    "earned": 0.0182,
     "inv": 0.0
    },
    {
     "q": "Will Joe Lombardo be the 2028 Republican nominee f",
     "mid": 0.16,
     "share": 1.0,
-    "earned": 0.0028,
+    "earned": 0.0061,
     "inv": 0.0
    },
    {
     "q": "Will Jaxon Smith-Njigba finish the 2026-27 NFL reg",
-    "mid": 0.49,
+    "mid": 0.511,
     "share": 1.0,
-    "earned": 0.0159,
+    "earned": 0.0333,
     "inv": 0.0
    },
    {
     "q": "Will Scott Brown be the 2028 Republican nominee fo",
-    "mid": 0.313,
+    "mid": 0.305,
     "share": 1.0,
-    "earned": 0.0117,
+    "earned": 0.0242,
     "inv": 0.0
    },
    {
     "q": "Will frozen join Falcons by February 1, 2027?",
     "mid": 0.705,
     "share": 1.0,
-    "earned": 0.0235,
+    "earned": 0.0515,
     "inv": 0.0
    },
    {
     "q": "Will Canada's GDP growth rate MoM in November 2026",
-    "mid": 0.23,
+    "mid": 0.245,
     "share": 1.0,
-    "earned": 0.0014,
+    "earned": 0.003,
     "inv": 0.0
    },
    {
     "q": "Will Partido Popular (PP) win the Asturias regiona",
-    "mid": 0.265,
+    "mid": 0.26,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Patrick Mahomes win the 2026 NFL Comeback Pla",
-    "mid": 0.695,
-    "share": 0.5466,
-    "earned": 0.0079,
+    "mid": 0.7,
+    "share": 0.2094,
+    "earned": 0.007,
     "inv": 0.0
    },
    {
     "q": "Will Jahmyr Gibbs finish the 2026-27 NFL regular s",
     "mid": 0.815,
     "share": 1.0,
-    "earned": 0.0166,
+    "earned": 0.0363,
     "inv": 0.0
    },
    {
     "q": "Will Magomed Ankalaev fight Navajo Stirling next?",
     "mid": 0.41,
     "share": 1.0,
-    "earned": 0.0138,
+    "earned": 0.0303,
     "inv": 0.0
    },
    {
     "q": "Will Glenn Jacobs be the next to hold Blackburn's ",
-    "mid": 0.505,
-    "share": 0.1398,
-    "earned": 0.0003,
-    "inv": 0.0
-   },
-   {
-    "q": "Will George Kittle win the 2026 NFL Comeback Playe",
-    "mid": 0.255,
-    "share": 0.025,
-    "earned": 0.0003,
-    "inv": 0.0
-   },
-   {
-    "q": "Will the 30-year Treasury yield hit 5.70% in 2027?",
-    "mid": 0.52,
-    "share": 0.1536,
+    "mid": 0.545,
+    "share": 0.6787,
     "earned": 0.0002,
     "inv": 0.0
    },
    {
-    "q": "Will Karl-Anthony Towns lead the NBA in rebounds p",
-    "mid": 0.535,
-    "share": 0.0215,
-    "earned": 0.0001,
+    "q": "Will the 30-year Treasury yield hit 5.70% in 2027?",
+    "mid": 0.495,
+    "share": 0.1504,
+    "earned": 0.0091,
     "inv": 0.0
    },
    {
     "q": "Will Chuba Hubbard finish the 2026-27 NFL regular ",
-    "mid": 0.173,
+    "mid": 0.147,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Bernie Sanders first endorse Jon Ossoff for t",
-    "mid": 0.3,
+    "mid": 0.31,
     "share": 1.0,
-    "earned": 0.0097,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Israel pass a two-or-more-year national budge",
-    "mid": 0.54,
-    "share": 0.0344,
-    "earned": 0.0001,
+    "earned": 0.0257,
     "inv": 0.0
    },
    {
     "q": "Will Ron DeSantis run but lose the 2028 Republican",
-    "mid": 0.49,
-    "share": 1.0,
-    "earned": 0.0104,
+    "mid": 0.515,
+    "share": 0.3361,
+    "earned": 0.0076,
     "inv": 0.0
    },
    {
     "q": "Will Brad Briner be the 2028 Republican nominee fo",
-    "mid": 0.355,
+    "mid": 0.35,
     "share": 1.0,
-    "earned": 0.0097,
+    "earned": 0.0212,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Partido Socialista Obrero Espa\u00f1ol (PSOE) win ",
+    "mid": 0.52,
+    "share": 1.0,
+    "earned": 0.118,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the 5-year Treasury yield dip below 4.40% in ",
+    "mid": 0.285,
+    "share": 1.0,
+    "earned": 0.0,
+    "inv": 0.0
+   },
+   {
+    "q": "Will \u00c9ric Zemmour win the fifth-most votes in the ",
+    "mid": 0.22,
+    "share": 1.0,
+    "earned": 0.003,
     "inv": 0.0
    }
   ],
-  "reward_tick": 0.211,
-  "reward_total": 85191.17,
+  "reward_tick": 0.4995,
+  "reward_total": 85193.71,
   "mm_value": -688.26,
-  "net": 84502.91,
-  "avg_share": 0.8547,
+  "net": 84505.46,
+  "avg_share": 0.921,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-12-07T03:05:53.735933+00:00",
-   "swapped": 4,
-   "out": [
-    "Will Marine Le Pen win the most votes in the first",
-    "Bitcoin puzzle #140 funds moved by December 31, 20",
-    "Will Discord not IPO by December 31, 2027?",
-    "Will Japan Q4 GDP growth (annualized) be between 0"
-   ],
-   "in": [
-    "Will Mexico GDP growth in Q4 2026 be between 2.0% ",
-    "Will the Bank of England make no change to the Ban",
-    "Will Jean-Luc M\u00e9lenchon win the most votes in the ",
-    "Will the 7-day average ship traffic through the Ba"
-   ]
-  },
   {
    "ts": "2026-12-07T04:06:45.696694+00:00",
    "swapped": 2,
@@ -201008,7 +201014,21 @@
     "Will Ron DeSantis run but lose the 2028 Republican",
     "Will Brad Briner be the 2028 Republican nominee fo"
    ]
+  },
+  {
+   "ts": "2026-12-28T03:25:30.917248+00:00",
+   "swapped": 3,
+   "out": [
+    "Will Karl-Anthony Towns lead the NBA in rebounds p",
+    "Will Israel pass a two-or-more-year national budge",
+    "Will George Kittle win the 2026 NFL Comeback Playe"
+   ],
+   "in": [
+    "Will Partido Socialista Obrero Espa\u00f1ol (PSOE) win ",
+    "Will the 5-year Treasury yield dip below 4.40% in ",
+    "Will \u00c9ric Zemmour win the fifth-most votes in the "
+   ]
   }
  ],
- "reviewed_at": 1798424695.9145339
+ "reviewed_at": 1798428330.917248
 }

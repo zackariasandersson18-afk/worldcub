@@ -394,21 +394,6 @@
    "rate0": 100.0
   },
   {
-   "cond": "0x019a4d7e14f911c07e6e57c601ba917795000000000000000000000000000000",
-   "question": "Will ByteDance's valuation hit (HIGH) $650B by June 30, 2027?",
-   "yes": "724942130189827527836152743890536493128395337312155107294943442077831135232",
-   "no": "724942130189827527836152743890536493128395337312155107294943442077831135233",
-   "rate": 3.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.1,
-   "est_reward_day": 50.0,
-   "end": "2027-07-01T03:59:00Z",
-   "share0": 1.0,
-   "rate0": 50.0
-  },
-  {
    "cond": "0x0187e7fa302c5fab7d69bca88db33a0416000000000000000000000000000000",
    "question": "Will ByteDance's valuation hit (HIGH) $575B by June 30, 2027?",
    "yes": "692438250794367966556913670521547211235469356930524268041994099428404756480",
@@ -437,21 +422,6 @@
    "end": "2028-01-01T04:59:00Z",
    "share0": 1.0,
    "rate0": 50.0
-  },
-  {
-   "cond": "0x01f01d5eed07336165f526daf38b00089b000000000000000000000000000000",
-   "question": "Will Donald Trump visit Michigan in 2027?",
-   "yes": "876558853971097589625776435474797061903691164597286096633240991034672939008",
-   "no": "876558853971097589625776435474797061903691164597286096633240991034672939009",
-   "rate": 1.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.7,
-   "est_reward_day": 56.90235690235673,
-   "end": "2028-01-01T04:59:00Z",
-   "share0": 0.5690235690235673,
-   "rate0": 100.0
   },
   {
    "cond": "0xe3fc413eebfe31ac5bb7a0334bb89aa310e7ca54fd922df22384ab92aa9829c8",
@@ -572,21 +542,6 @@
    "end": "2027-03-02T04:59:00Z",
    "share0": 1.0,
    "rate0": 9.0
-  },
-  {
-   "cond": "0x015610a02da59b1a61ede32e156eed5492000000000000000000000000000000",
-   "question": "Will BLS12-381 be broken by December 31, 2027?",
-   "yes": "604376442494402262917750430019423016448839964557452693983288669702113460224",
-   "no": "604376442494402262917750430019423016448839964557452693983288669702113460225",
-   "rate": 10.0,
-   "v": 4.5,
-   "min_size": 20.0,
-   "d": 0.0225,
-   "collateral": 19.099999999999998,
-   "est_reward_day": 9.101123595505628,
-   "end": "2028-01-01T04:59:00Z",
-   "share0": 0.9101123595505628,
-   "rate0": 10.0
   },
   {
    "cond": "0xcd388cee174472ba495d55da94f6c17554b9fb1713dfc07f7a247f68a7830873",
@@ -797,6 +752,51 @@
    "end": "2027-02-01T04:59:00Z",
    "share0": 1.0,
    "rate0": 15.0
+  },
+  {
+   "cond": "0xadbbe8e6047b156a4bfb0dd44545d48f934150ac09a7031c77ae4677ec5a6f68",
+   "question": "Frontier AI lab pulls a model over safety concerns by June 30, 2027?",
+   "yes": "107521035794287972317836251567093691277000066266830108238359228946636940293597",
+   "no": "27622514094615004242583707459188651373099832138270072988894068111807929662736",
+   "rate": 200.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 190.9604519774012,
+   "end": "2027-07-01T03:59:00Z",
+   "share0": 0.954802259887006,
+   "rate0": 200.0
+  },
+  {
+   "cond": "0x023a0242cf33b1078e08791eb12cbd08a4008000000000000000000000000000",
+   "question": "Will SpaceX have less than 100 launches in 2027?",
+   "yes": "1007118431593761714885651338399216292088527652042479256440264103837015474176",
+   "no": "1007118431593761714885651338399216292088527652042479256440264103837015474177",
+   "rate": 25.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.700000000000003,
+   "est_reward_day": 25.0,
+   "end": "2028-01-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 25.0
+  },
+  {
+   "cond": "0x024e0ff5e337f8de44f754c304b1957823008000000000000000000000000400",
+   "question": "Will Nvidia\u2019s market capitalization be between $3.00T and $3.50T at the end of 2027?",
+   "yes": "1042549923530297877085960950658468384128680939863256502274232676419186459648",
+   "no": "1042549923530297877085960950658468384128680939863256502274232676419186459649",
+   "rate": 27.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.7,
+   "est_reward_day": 22.701492537313435,
+   "end": "2028-01-01T04:59:00Z",
+   "share0": 0.8407960199004976,
+   "rate0": 27.0
   }
  ],
  "positions": {
@@ -22666,9 +22666,9 @@
   "0xd7599f743c9b33d6e12a383b960bd449acf80209eef2f628f57b478f737c7932": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4355,
+   "mid": 0.4395,
    "share": 1.0,
-   "reward": 48.61339705201984,
+   "reward": 48.75231992367462,
    "fills": 0,
    "q": "Will the 2027 Big Game national anthem last between 110 and 120 seconds?"
   },
@@ -28536,7 +28536,7 @@
    "cash": 0.0,
    "mid": 0.525,
    "share": 1.0,
-   "reward": 141.59193335002516,
+   "reward": 141.62535169782345,
    "fills": 0,
    "q": "Will any AI model reach 90% on HLE-Diamond by March 31, 2027?"
   },
@@ -29047,9 +29047,9 @@
   "0x011f30a0efc72ea2779a9698821def3380000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.275,
-   "share": 1.0,
-   "reward": 12.693856619382712,
+   "mid": 0.20500000000000002,
+   "share": 0.5690235690235689,
+   "reward": 12.715446231331446,
    "fills": 0,
    "q": "Israel military action on Damascus by March 31, 2027?"
   },
@@ -30822,7 +30822,7 @@
    "cash": 0.0,
    "mid": 0.53,
    "share": 1.0,
-   "reward": 18.842423969267532,
+   "reward": 18.849850268778262,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $85?"
   },
@@ -32935,7 +32935,7 @@
   "0x02672d86a8158c7da0de76af565f25ecd3008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.215,
+   "mid": 0.2,
    "share": 1.0,
    "reward": 10.098937185985944,
    "fills": 0,
@@ -35583,7 +35583,7 @@
    "cash": 0.0,
    "mid": 0.265,
    "share": 1.0,
-   "reward": 61.14139639581685,
+   "reward": 61.20080679190271,
    "fills": 0,
    "q": "Will ON's Worlds 2026 skin be Lulu?"
   },
@@ -36679,9 +36679,9 @@
   "0x023a0242cf33b1078e08791eb12cbd08a4008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.28800000000000003,
-   "share": null,
-   "reward": 6.615475781763335,
+   "mid": 0.3145,
+   "share": 1.0,
+   "reward": 6.78086917573298,
    "fills": 0,
    "q": "Will SpaceX have less than 100 launches in 2027?"
   },
@@ -37111,9 +37111,9 @@
   "0x018f8e9919b494d7f48199293db7389e34000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.6799999999999999,
-   "share": 0.7622272068507276,
-   "reward": 6.134665270129266,
+   "mid": 0.675,
+   "share": 0.2276817951564381,
+   "reward": 6.277144928685957,
    "fills": 0,
    "q": "Will the 10-year Treasury yield hit 5.30% in 2027?"
   },
@@ -37680,7 +37680,7 @@
    "cash": 0.0,
    "mid": 0.495,
    "share": 1.0,
-   "reward": 2.9382891004702176,
+   "reward": 2.9754205980238706,
    "fills": 0,
    "q": "Will CCTV broadcast another Real Madrid match by December 31, 2027?"
   },
@@ -38056,9 +38056,9 @@
   "0x02572b1c0cc8a809aa8a38cf1b170c47e1008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.45,
+   "mid": 0.445,
    "share": 1.0,
-   "reward": 0.7966336291375882,
+   "reward": 0.9154544213092785,
    "fills": 0,
    "q": "Will Andrea Hunley win the 2027 Indianapolis mayoral election?"
   },
@@ -38569,9 +38569,9 @@
   "0x01a0e6bcc0f794edee9e648ef769286440000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.36,
+   "mid": 0.42000000000000004,
    "share": 1.0,
-   "reward": 16.550605512585356,
+   "reward": 16.672815158284195,
    "fills": 0,
    "q": "Will at least 8 ships transit the Strait of Hormuz on any day by January 31, 202"
   },
@@ -38679,7 +38679,7 @@
    "cash": 0.0,
    "mid": 0.36,
    "share": 1.0,
-   "reward": 18.58907976637618,
+   "reward": 18.60393236539764,
    "fills": 0,
    "q": "Jeremy Renner as Hawkeye?"
   },
@@ -38695,9 +38695,9 @@
   "0x010622afb5bb5de3fe6a7cf55094fd3361000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.415,
+   "mid": 0.385,
    "share": 1.0,
-   "reward": 7.257492769937348,
+   "reward": 7.272345368958808,
    "fills": 0,
    "q": "Tobey Maguire as Spider-Man?"
   },
@@ -38832,7 +38832,7 @@
    "cash": 0.0,
    "mid": 0.19,
    "share": 1.0,
-   "reward": 9.593931469710139,
+   "reward": 9.61621036824233,
    "fills": 0,
    "q": "Will Kraken's valuation hit (HIGH) $12.5B by December 31, 2027?"
   },
@@ -38931,7 +38931,7 @@
    "cash": 0.0,
    "mid": 0.5,
    "share": 1.0,
-   "reward": 5.4340155094586144,
+   "reward": 5.448868108480075,
    "fills": 0,
    "q": "Zendaya as MJ?"
   },
@@ -39084,7 +39084,7 @@
    "cash": 0.0,
    "mid": 0.565,
    "share": 1.0,
-   "reward": 9.814059279040924,
+   "reward": 9.85119077659458,
    "fills": 0,
    "q": "Will ByteDance's valuation hit (HIGH) $575B by June 30, 2027?"
   },
@@ -39388,8 +39388,8 @@
   "0x019a4d7e14f911c07e6e57c601ba917795000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.11,
-   "share": 1.0,
+   "mid": 0.08,
+   "share": null,
    "reward": 6.448439169685051,
    "fills": 0,
    "q": "Will ByteDance's valuation hit (HIGH) $650B by June 30, 2027?"
@@ -39613,9 +39613,9 @@
   "0x0147931c1a9b145cddf2163e9807490db3000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.405,
-   "share": 1.0,
-   "reward": 2.299281228471099,
+   "mid": 0.18,
+   "share": 0.05816634887418857,
+   "reward": 2.319806319355371,
    "fills": 0,
    "q": "Will Trump meet with Andy Burnham by January 31, 2027?"
   },
@@ -40595,8 +40595,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.7050000000000001,
-   "share": 0.22684563758389362,
-   "reward": 1.2609069680243403,
+   "share": null,
+   "reward": 1.2609334762240363,
    "fills": 0,
    "q": "Will Donald Trump visit Michigan in 2027?"
   },
@@ -40747,9 +40747,9 @@
   "0xe3fc413eebfe31ac5bb7a0334bb89aa310e7ca54fd922df22384ab92aa9829c8": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.432,
+   "mid": 0.4335,
    "share": 1.0,
-   "reward": 4.715522637665277,
+   "reward": 4.767506734240392,
    "fills": 0,
    "q": "Will Knight's Worlds 2026 skin be Akali?"
   },
@@ -40774,9 +40774,9 @@
   "0x01ab22df55e18bfe8a7b43463b175d31b76ab1380beb889974a82a9b9545aa7b": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.585,
+   "mid": 0.5800000000000001,
    "share": 1.0,
-   "reward": 5.05467007582387,
+   "reward": 5.099227872888254,
    "fills": 0,
    "q": "Will Knight's Worlds 2026 skin be Ahri?"
   },
@@ -41233,7 +41233,7 @@
   "0x02422029fc9e6523fff9f0750438f17c4d008000000000000000000000000300": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.2835,
+   "mid": 0.2995,
    "share": 1.0,
    "reward": 0.1630036636547397,
    "fills": 0,
@@ -41307,7 +41307,7 @@
    "cash": 0.0,
    "mid": 0.375,
    "share": 1.0,
-   "reward": 2.1732328764569977,
+   "reward": 2.2846273691179566,
    "fills": 0,
    "q": "Will global temperature increase by more than 1.59\u00baC in January 2027?"
   },
@@ -41332,9 +41332,9 @@
   "0x02558891f275f53f4d8d89c128e3aa8e1a008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.3655,
+   "mid": 0.32349999999999995,
    "share": 1.0,
-   "reward": 1.5500921825457499,
+   "reward": 1.6392077766745177,
    "fills": 0,
    "q": "Will global temperature increase by between 1.45\u00baC and 1.49\u00baC in January 2027?"
   },
@@ -41351,8 +41351,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.48,
-   "share": 0.060402684563758476,
-   "reward": 0.5160070255029537,
+   "share": null,
+   "reward": 0.5160776094666413,
    "fills": 0,
    "q": "Will BLS12-381 be broken by December 31, 2027?"
   },
@@ -41361,7 +41361,7 @@
    "cash": 0.0,
    "mid": 0.16999999999999998,
    "share": 1.0,
-   "reward": 1.0053703355568426,
+   "reward": 1.064780731642688,
    "fills": 0,
    "q": "Will Viper's Worlds 2026 skin be Ashe?"
   },
@@ -41379,16 +41379,16 @@
    "cash": 0.0,
    "mid": 0.5800000000000001,
    "share": 1.0,
-   "reward": 0.6248753473300626,
+   "reward": 0.6620068448837154,
    "fills": 0,
    "q": "Rahul Gandhi arrested by December 31, 2027?"
   },
   "0x36726c47c4321d11b255ff2e0b4d8ff384a26b583192cc876baadf7cd2e2e389": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.3365,
+   "mid": 0.3325,
    "share": 1.0,
-   "reward": 1.4803910955677138,
+   "reward": 1.7254589794218245,
    "fills": 0,
    "q": "Will Navajo Stirling fight Carlos Ulberg next?"
   },
@@ -41404,9 +41404,9 @@
   "0x79499b5eb0c094f0dbb7b4592846f7d10ce42e4fc8cf2e3882a841ccfbbc0b08": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.36000000000000004,
+   "mid": 0.395,
    "share": 1.0,
-   "reward": 0.5071648989093525,
+   "reward": 0.5434022441147655,
    "fills": 0,
    "q": "Will Knight's Worlds 2026 skin be Orianna?"
   },
@@ -41415,7 +41415,7 @@
    "cash": 0.0,
    "mid": 0.25,
    "share": 1.0,
-   "reward": 0.7594492349911621,
+   "reward": 0.8188596310770072,
    "fills": 0,
    "q": "Will Andy Biggs be the 2028 Republican nominee for Senate in Arizona?"
   },
@@ -41467,20 +41467,38 @@
   "0x025fe5823724df48694b5707013311f1cc008000000000000000000000000300": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.18,
-   "share": 0.9548022598870056,
-   "reward": 0.07316650952853565,
+   "mid": 0.2,
+   "share": 0.03961866062358362,
+   "reward": 0.1870974381795498,
    "fills": 0,
    "q": "Will Kim win Luxembourg Song Contest 2027?"
   },
   "0x0218fd3f69199e954a66a490956719bbe6008000000000000000000000000200": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.17500000000000002,
-   "share": 1.0,
-   "reward": 0.7121148391150766,
+   "mid": 0.13,
+   "share": 0.3268707061954577,
+   "reward": 0.7974847954515569,
    "fills": 0,
    "q": "Will OpenAI be the best AI lab on the Vals RSI Index at the end of February 2027"
+  },
+  "0xadbbe8e6047b156a4bfb0dd44545d48f934150ac09a7031c77ae4677ec5a6f68": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.16999999999999998,
+   "share": 0.03141116810141978,
+   "reward": 0.2648481165038485,
+   "fills": 0,
+   "q": "Frontier AI lab pulls a model over safety concerns by June 30, 2027?"
+  },
+  "0x024e0ff5e337f8de44f754c304b1957823008000000000000000000000000400": {
+   "inv": 0.0,
+   "cash": 0.0,
+   "mid": 0.195,
+   "share": 0.03336623889437312,
+   "reward": 0.027198275818972887,
+   "fills": 0,
+   "q": "Will Nvidia\u2019s market capitalization be between $3.00T and $3.50T at the end of 2"
   }
  },
  "history": [
@@ -195353,17 +195371,30 @@
    "w": 2997911
   },
   {
-   "ts": "2026-12-31T20:09:05.401433+00:00",
-   "dt_h": 0.163,
-   "reward_tick": 1.7526,
-   "reward_total": 86653.43,
+   "ts": "2026-12-31T20:09:15.497763+00:00",
+   "dt_h": 0.166,
+   "reward_tick": 1.7887,
+   "reward_total": 86653.47,
    "mm_value": -688.26,
-   "net": 85965.18,
+   "net": 85965.21,
    "avg_share": 0.9461,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2997912
+  },
+  {
+   "ts": "2026-12-31T20:19:47.033711+00:00",
+   "dt_h": 0.179,
+   "reward_tick": 2.1611,
+   "reward_total": 86655.63,
+   "mm_value": -688.26,
+   "net": 85967.37,
+   "avg_share": 0.8456,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2997913
   }
  ],
  "fills": [
@@ -201299,8 +201330,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 86653.43133271522,
- "last_ts": 1798747745.4014332,
+ "reward_total": 86655.6283823829,
+ "last_ts": 1798748387.033711,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -201311,8 +201342,8 @@
   }
  ],
  "last_tick": {
-  "ts": "2026-12-31T20:09:05.401433+00:00",
-  "dt_h": 0.044,
+  "ts": "2026-12-31T20:19:47.033711+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
@@ -201392,7 +201423,7 @@
     "q": "Will any AI model reach 90% on HLE-Diamond by Marc",
     "mid": 0.525,
     "share": 1.0,
-    "earned": 0.0083,
+    "earned": 0.0031,
     "inv": 0.0
    },
    {
@@ -201413,7 +201444,7 @@
     "q": "Will Anglo American (AAL) Q4 2026 De Beers price p",
     "mid": 0.53,
     "share": 1.0,
-    "earned": 0.0018,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
@@ -201431,89 +201462,75 @@
     "q": "Zendaya as MJ?",
     "mid": 0.5,
     "share": 1.0,
-    "earned": 0.0037,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Jeremy Renner as Hawkeye?",
     "mid": 0.36,
     "share": 1.0,
-    "earned": 0.0037,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Tobey Maguire as Spider-Man?",
-    "mid": 0.415,
+    "mid": 0.385,
     "share": 1.0,
-    "earned": 0.0037,
-    "inv": 0.0
-   },
-   {
-    "q": "Will ByteDance's valuation hit (HIGH) $650B by Jun",
-    "mid": 0.11,
-    "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will ByteDance's valuation hit (HIGH) $575B by Jun",
     "mid": 0.565,
     "share": 1.0,
-    "earned": 0.0092,
+    "earned": 0.0035,
     "inv": 0.0
    },
    {
     "q": "Will Kraken's valuation hit (HIGH) $12.5B by Decem",
     "mid": 0.19,
     "share": 1.0,
-    "earned": 0.0055,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Donald Trump visit Michigan in 2027?",
-    "mid": 0.705,
-    "share": 0.2268,
-    "earned": 0.0004,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Knight's Worlds 2026 skin be Akali?",
-    "mid": 0.432,
+    "mid": 0.433,
     "share": 1.0,
-    "earned": 0.0129,
+    "earned": 0.0048,
     "inv": 0.0
    },
    {
     "q": "Will Knight's Worlds 2026 skin be Ahri?",
-    "mid": 0.585,
+    "mid": 0.58,
     "share": 1.0,
-    "earned": 0.011,
+    "earned": 0.0041,
     "inv": 0.0
    },
    {
     "q": "Will ON's Worlds 2026 skin be Lulu?",
     "mid": 0.265,
     "share": 1.0,
-    "earned": 0.0147,
+    "earned": 0.0055,
     "inv": 0.0
    },
    {
     "q": "Will Marine Le Pen win the second round of the 202",
-    "mid": 0.215,
+    "mid": 0.2,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will the 2027 Big Game national anthem last betwee",
-    "mid": 0.435,
+    "mid": 0.44,
     "share": 1.0,
-    "earned": 0.0422,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Jean-Luc M\u00e9lenchon win the most votes in the ",
-    "mid": 0.283,
+    "mid": 0.299,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -201522,63 +201539,56 @@
     "q": "Will global temperature increase by more than 1.59",
     "mid": 0.375,
     "share": 1.0,
-    "earned": 0.0276,
+    "earned": 0.0104,
     "inv": 0.0
    },
    {
     "q": "Will global temperature increase by between 1.45\u00baC",
-    "mid": 0.365,
+    "mid": 0.323,
     "share": 1.0,
-    "earned": 0.022,
-    "inv": 0.0
-   },
-   {
-    "q": "Will BLS12-381 be broken by December 31, 2027?",
-    "mid": 0.48,
-    "share": 0.0604,
-    "earned": 0.0011,
+    "earned": 0.0083,
     "inv": 0.0
    },
    {
     "q": "Will Viper's Worlds 2026 skin be Ashe?",
     "mid": 0.17,
     "share": 1.0,
-    "earned": 0.0147,
+    "earned": 0.0055,
     "inv": 0.0
    },
    {
     "q": "Israel military action on Damascus by March 31, 20",
-    "mid": 0.275,
-    "share": 1.0,
-    "earned": 0.0,
+    "mid": 0.205,
+    "share": 0.569,
+    "earned": 0.0018,
     "inv": 0.0
    },
    {
     "q": "Rahul Gandhi arrested by December 31, 2027?",
     "mid": 0.58,
     "share": 1.0,
-    "earned": 0.0092,
+    "earned": 0.0035,
     "inv": 0.0
    },
    {
     "q": "Will CCTV broadcast another Real Madrid match by D",
     "mid": 0.495,
     "share": 1.0,
-    "earned": 0.0092,
+    "earned": 0.0035,
     "inv": 0.0
    },
    {
     "q": "Will Knight's Worlds 2026 skin be Orianna?",
-    "mid": 0.36,
+    "mid": 0.395,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0041,
     "inv": 0.0
    },
    {
     "q": "Will Andy Biggs be the 2028 Republican nominee for",
     "mid": 0.25,
     "share": 1.0,
-    "earned": 0.0147,
+    "earned": 0.0055,
     "inv": 0.0
    },
    {
@@ -201590,86 +201600,85 @@
    },
    {
     "q": "Will the 10-year Treasury yield hit 5.30% in 2027?",
-    "mid": 0.68,
-    "share": 0.7622,
-    "earned": 0.056,
+    "mid": 0.675,
+    "share": 0.2277,
+    "earned": 0.0063,
     "inv": 0.0
    },
    {
     "q": "Will at least 8 ships transit the Strait of Hormuz",
-    "mid": 0.36,
+    "mid": 0.42,
     "share": 1.0,
-    "earned": 0.0735,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Navajo Stirling fight Carlos Ulberg next?",
-    "mid": 0.337,
-    "share": 1.0,
-    "earned": 0.0606,
-    "inv": 0.0
-   },
-   {
-    "q": "Will Kim win Luxembourg Song Contest 2027?",
-    "mid": 0.18,
-    "share": 0.9548,
     "earned": 0.0,
     "inv": 0.0
    },
    {
-    "q": "Will OpenAI be the best AI lab on the Vals RSI Ind",
-    "mid": 0.175,
+    "q": "Will Navajo Stirling fight Carlos Ulberg next?",
+    "mid": 0.333,
     "share": 1.0,
-    "earned": 0.0312,
+    "earned": 0.0228,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Kim win Luxembourg Song Contest 2027?",
+    "mid": 0.2,
+    "share": 0.0396,
+    "earned": 0.0008,
+    "inv": 0.0
+   },
+   {
+    "q": "Will OpenAI be the best AI lab on the Vals RSI Ind",
+    "mid": 0.13,
+    "share": 0.3269,
+    "earned": 0.0038,
     "inv": 0.0
    },
    {
     "q": "Will Andrea Hunley win the 2027 Indianapolis mayor",
-    "mid": 0.45,
+    "mid": 0.445,
     "share": 1.0,
-    "earned": 0.0294,
+    "earned": 0.0111,
     "inv": 0.0
    },
    {
     "q": "Will Trump meet with Andy Burnham by January 31, 2",
-    "mid": 0.405,
+    "mid": 0.18,
+    "share": 0.0582,
+    "earned": 0.0006,
+    "inv": 0.0
+   },
+   {
+    "q": "Frontier AI lab pulls a model over safety concerns",
+    "mid": 0.17,
+    "share": 0.0314,
+    "earned": 0.0043,
+    "inv": 0.0
+   },
+   {
+    "q": "Will SpaceX have less than 100 launches in 2027?",
+    "mid": 0.315,
     "share": 1.0,
-    "earned": 0.0276,
+    "earned": 0.0173,
+    "inv": 0.0
+   },
+   {
+    "q": "Will Nvidia\u2019s market capitalization be between $3.",
+    "mid": 0.195,
+    "share": 0.0334,
+    "earned": 0.0005,
     "inv": 0.0
    }
   ],
-  "reward_tick": 0.4938,
-  "reward_total": 86653.43,
+  "reward_tick": 0.138,
+  "reward_total": 86655.63,
   "mm_value": -688.26,
-  "net": 85965.18,
-  "avg_share": 0.9461,
+  "net": 85967.37,
+  "avg_share": 0.8456,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-12-10T19:42:06.989208+00:00",
-   "swapped": 7,
-   "out": [
-    "Will the 7-day average ship traffic through the St",
-    "Will Simeon Barclay win the Turner Prize 2026?",
-    "Will the Reserve Bank of New Zealand increase the ",
-    "Will December 2026 Core CPI YoY be 3.0%?",
-    "Will Marine Le Pen win the most votes in the first",
-    "Any candidate's Democratic nomination odds hit 40%",
-    "Will December 2026 Core CPI YoY be 2.9%?"
-   ],
-   "in": [
-    "Will the Bank of Russia make no change to the key ",
-    "Robert Downey Jr. as Iron Man?",
-    "Will December 2026 Core CPI YoY be 2.8%?",
-    "Will December 2026 Core CPI MoM be 0.3%?",
-    "Will December 2026 CPI MoM be 0.0%?",
-    "Will Connor Storrie be named People's Sexiest Man ",
-    "Youlin Chen leaves China by June 30, 2027?"
-   ]
-  },
   {
    "ts": "2026-12-10T20:43:07.053993+00:00",
    "swapped": 3,
@@ -211923,7 +211932,21 @@
     "Will Andrea Hunley win the 2027 Indianapolis mayor",
     "Will Trump meet with Andy Burnham by January 31, 2"
    ]
+  },
+  {
+   "ts": "2026-12-31T20:10:15.434141+00:00",
+   "swapped": 3,
+   "out": [
+    "Will Donald Trump visit Michigan in 2027?",
+    "Will BLS12-381 be broken by December 31, 2027?",
+    "Will ByteDance's valuation hit (HIGH) $650B by Jun"
+   ],
+   "in": [
+    "Frontier AI lab pulls a model over safety concerns",
+    "Will SpaceX have less than 100 launches in 2027?",
+    "Will Nvidia\u2019s market capitalization be between $3."
+   ]
   }
  ],
- "reviewed_at": 1798744172.4729955
+ "reviewed_at": 1798747815.4341414
 }

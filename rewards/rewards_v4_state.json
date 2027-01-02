@@ -694,36 +694,6 @@
    "rate0": 14.0
   },
   {
-   "cond": "0x02c66dfad5c1bd5d76635c3a6a96012768008000000000000000000000000b00",
-   "question": "Will LI Choir win Eurovizija.LT 2027?",
-   "yes": "1255220468842337851374043982960199192681759611696714944129352674046222797568",
-   "no": "1255220468842337851374043982960199192681759611696714944129352674046222797569",
-   "rate": 29.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 48.0,
-   "end": "2027-02-21T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 48.0
-  },
-  {
-   "cond": "0x01480bf803636bb66a316d6db1630494aa000000000000000000000000000000",
-   "question": "Will the 5-year Treasury yield dip below 4.50% in 2027?",
-   "yes": "579608442880734409870122048910890857951963546278863746279438438205734518784",
-   "no": "579608442880734409870122048910890857951963546278863746279438438205734518785",
-   "rate": 3.0,
-   "v": 6.5,
-   "min_size": 20.0,
-   "d": 0.0325,
-   "collateral": 18.700000000000003,
-   "est_reward_day": 40.0,
-   "end": "2028-01-01T04:59:00Z",
-   "share0": 1.0,
-   "rate0": 40.0
-  },
-  {
    "cond": "0x0174582237045084a7c824106f175559a8000000000000000000000000000000",
    "question": "Will an open-weights model rank in the top 5 on the Vals Index by March 31, 2027?",
    "yes": "657875384208214157402967984834122506783585896556442307488638910835573391360",
@@ -797,6 +767,36 @@
    "end": "2028-09-01T03:59:00Z",
    "share0": 0.9101123595505621,
    "rate0": 14.0
+  },
+  {
+   "cond": "0x01f66bb9be209be3bc37df16fcf73820ea000000000000000000000000000000",
+   "question": "Will the 2-year Treasury yield hit 5.20% in 2027?",
+   "yes": "887700720990738905042920083007914238064741883831879102783874630845277929472",
+   "no": "887700720990738905042920083007914238064741883831879102783874630845277929473",
+   "rate": 40.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.7,
+   "est_reward_day": 40.0,
+   "end": "2028-01-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 40.0
+  },
+  {
+   "cond": "0x01e087e9c8e106753b5ecc84494953b526000000000000000000000000000000",
+   "question": "Will the 2-year Treasury yield hit 5.75% in 2027?",
+   "yes": "849024629673042992976038144128750584137378907549087943623556995310187184128",
+   "no": "849024629673042992976038144128750584137378907549087943623556995310187184129",
+   "rate": 40.0,
+   "v": 6.5,
+   "min_size": 20.0,
+   "d": 0.0325,
+   "collateral": 18.7,
+   "est_reward_day": 40.0,
+   "end": "2028-01-01T04:59:00Z",
+   "share0": 1.0,
+   "rate0": 40.0
   }
  ],
  "positions": {
@@ -2167,9 +2167,9 @@
   "0xbf5b7f2b593071f08c23ef0a3e2dd4460186970152a966c5237de938d374e520": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.745,
-   "share": 0.28888888888888975,
-   "reward": 69.7321377776789,
+   "mid": 0.755,
+   "share": 0.09266583712160555,
+   "reward": 69.73403182482728,
    "fills": 0,
    "q": "Will Chris Minns be the next Premier of New South Wales?"
   },
@@ -4523,7 +4523,7 @@
   "0x5d15579a3a31d6220eb8d33d167788db82976f14c856768a5e37e51afdaeb279": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.483,
+   "mid": 0.4825,
    "share": 1.0,
    "reward": 17.59805527737572,
    "fills": 0,
@@ -8336,9 +8336,9 @@
   "0xd5137800eeb19473b1cc6cfe2b5377e807519fe71b4cdd387f0c68e148b99763": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.735,
+   "mid": 0.74,
    "share": 1.0,
-   "reward": 20.389676074743313,
+   "reward": 20.533082447895342,
    "fills": 0,
    "q": "Will Cristiano Ronaldo join the Saudi Pro League next?"
   },
@@ -30822,7 +30822,7 @@
    "cash": 0.0,
    "mid": 0.5,
    "share": 1.0,
-   "reward": 20.650491447774744,
+   "reward": 20.657551487516315,
    "fills": 0,
    "q": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $85?"
   },
@@ -35583,7 +35583,7 @@
    "cash": 0.0,
    "mid": 0.5775,
    "share": 1.0,
-   "reward": 82.39313123831242,
+   "reward": 82.50609187417759,
    "fills": 0,
    "q": "Will ON's Worlds 2026 skin be Lulu?"
   },
@@ -36032,8 +36032,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.625,
-   "share": 1.0,
-   "reward": 2.6035877758523367,
+   "share": 0.29365133073598837,
+   "reward": 2.6451292639980437,
    "fills": 0,
    "q": "Will Alon Asor be the next Israel Police Commissioner?"
   },
@@ -36166,9 +36166,9 @@
   "0x02cc05be0b6d8628a5c481d25fabfa7e3c008000000000000000000000000c00": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.31000000000000005,
-   "share": 0.32964349666286913,
-   "reward": 18.962828953925694,
+   "mid": 0.30500000000000005,
+   "share": 0.29939381992016295,
+   "reward": 19.009917804614137,
    "fills": 0,
    "q": "Will Bernie Sanders first endorse Ro Khanna for the 2028 Democratic presidential"
   },
@@ -36832,9 +36832,9 @@
   "0x01f66bb9be209be3bc37df16fcf73820ea000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.5549999999999999,
-   "share": null,
-   "reward": 22.797234758881032,
+   "mid": 0.625,
+   "share": 0.308976027848064,
+   "reward": 22.98652345304515,
    "fills": 0,
    "q": "Will the 2-year Treasury yield hit 5.20% in 2027?"
   },
@@ -37111,9 +37111,9 @@
   "0x018f8e9919b494d7f48199293db7389e34000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.75,
-   "share": 1.0,
-   "reward": 19.367714164640347,
+   "mid": 0.755,
+   "share": 0.03128123496094476,
+   "reward": 19.460762483620652,
    "fills": 0,
    "q": "Will the 10-year Treasury yield hit 5.30% in 2027?"
   },
@@ -37345,9 +37345,9 @@
   "0x01e087e9c8e106753b5ecc84494953b526000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.41500000000000004,
-   "share": null,
-   "reward": 8.641347844855117,
+   "mid": 0.185,
+   "share": 1.0,
+   "reward": 8.863729782469312,
    "fills": 0,
    "q": "Will the 2-year Treasury yield hit 5.75% in 2027?"
   },
@@ -37921,9 +37921,9 @@
   "0x021973020898bec2b94c02638c925665a4008000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.245,
+   "mid": 0.24,
    "share": 1.0,
-   "reward": 1.9834473476899195,
+   "reward": 2.05147812135609,
    "fills": 0,
    "q": "Will Dave Boliek be the 2028 Republican nominee for Governor of North Carolina?"
   },
@@ -38056,9 +38056,9 @@
   "0x02572b1c0cc8a809aa8a38cf1b170c47e1008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.4,
-   "share": 0.8855943321962755,
-   "reward": 10.118075897624694,
+   "mid": 0.41000000000000003,
+   "share": 0.8484873879158654,
+   "reward": 10.205007059176728,
    "fills": 0,
    "q": "Will Andrea Hunley win the 2027 Indianapolis mayoral election?"
   },
@@ -38679,7 +38679,7 @@
    "cash": 0.0,
    "mid": 0.36,
    "share": 1.0,
-   "reward": 22.2286129579733,
+   "reward": 22.24273303745645,
    "fills": 0,
    "q": "Jeremy Renner as Hawkeye?"
   },
@@ -38695,9 +38695,9 @@
   "0x010622afb5bb5de3fe6a7cf55094fd3361000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.425,
+   "mid": 0.43,
    "share": 1.0,
-   "reward": 10.765595226675984,
+   "reward": 10.77971530615913,
    "fills": 0,
    "q": "Tobey Maguire as Spider-Man?"
   },
@@ -38830,9 +38830,9 @@
   "0x010f979e252eb3d076212ee9b066ab4214000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.195,
+   "mid": 0.19,
    "share": 1.0,
-   "reward": 16.544283830761835,
+   "reward": 16.56546394998655,
    "fills": 0,
    "q": "Will Kraken's valuation hit (HIGH) $12.5B by December 31, 2027?"
   },
@@ -38931,7 +38931,7 @@
    "cash": 0.0,
    "mid": 0.5,
    "share": 1.0,
-   "reward": 8.147030468274043,
+   "reward": 8.161150547757188,
    "fills": 0,
    "q": "Zendaya as MJ?"
   },
@@ -39082,9 +39082,9 @@
   "0x0187e7fa302c5fab7d69bca88db33a0416000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.52,
+   "mid": 0.535,
    "share": 1.0,
-   "reward": 18.771017632946688,
+   "reward": 18.806317831654553,
    "fills": 0,
    "q": "Will ByteDance's valuation hit (HIGH) $575B by June 30, 2027?"
   },
@@ -39246,7 +39246,7 @@
    "cash": 0.0,
    "mid": 0.695,
    "share": 1.0,
-   "reward": 39.55707183814715,
+   "reward": 39.69827263297862,
    "fills": 0,
    "q": "Will the Democrats win the MN-03 special election?"
   },
@@ -40749,7 +40749,7 @@
    "cash": 0.0,
    "mid": 0.491,
    "share": 1.0,
-   "reward": 14.8051008449505,
+   "reward": 14.86158116288309,
    "fills": 0,
    "q": "Will Knight's Worlds 2026 skin be Akali?"
   },
@@ -40776,7 +40776,7 @@
    "cash": 0.0,
    "mid": 0.44,
    "share": 1.0,
-   "reward": 15.274106277310182,
+   "reward": 15.330586595242771,
    "fills": 0,
    "q": "Will Knight's Worlds 2026 skin be Ahri?"
   },
@@ -40945,9 +40945,9 @@
   "0x02a9f55df4c5636349914df82683bf867d008000000000000000000000000100": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.33,
+   "mid": 0.325,
    "share": 1.0,
-   "reward": 11.241730801480987,
+   "reward": 11.333511318121442,
    "fills": 0,
    "q": "Will Alex Falconer win the Democratic nomination for the MN-03 special election?"
   },
@@ -41108,8 +41108,8 @@
    "inv": 0.0,
    "cash": 0.0,
    "mid": 0.61,
-   "share": 0.05243984932076433,
-   "reward": 0.4079122749886804,
+   "share": null,
+   "reward": 0.4080178425316712,
    "fills": 0,
    "q": "Will the 5-year Treasury yield dip below 4.50% in 2027?"
   },
@@ -41305,9 +41305,9 @@
   "0x02558891f275f53f4d8d89c128e3aa8e1a008000000000000000000000000500": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.38,
+   "mid": 0.385,
    "share": 1.0,
-   "reward": 19.581075388477718,
+   "reward": 19.67285590511818,
    "fills": 0,
    "q": "Will global temperature increase by more than 1.59\u00baC in January 2027?"
   },
@@ -41397,16 +41397,16 @@
    "cash": 0.0,
    "mid": 0.1905,
    "share": 1.0,
-   "reward": 9.326223445512664,
+   "reward": 9.375643723703677,
    "fills": 0,
    "q": "Will the 2027 Big Game national anthem last between 90 and 100 seconds?"
   },
   "0x79499b5eb0c094f0dbb7b4592846f7d10ce42e4fc8cf2e3882a841ccfbbc0b08": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.39,
+   "mid": 0.4,
    "share": 1.0,
-   "reward": 8.505155564673514,
+   "reward": 8.547515803122955,
    "fills": 0,
    "q": "Will Knight's Worlds 2026 skin be Orianna?"
   },
@@ -41676,7 +41676,7 @@
    "cash": 0.0,
    "mid": 0.285,
    "share": 1.0,
-   "reward": 16.853571642966223,
+   "reward": 16.917112000640387,
    "fills": 0,
    "q": "Will global temperature increase by between 1.50\u00baC and 1.54\u00baC in January 2027?"
   },
@@ -41811,7 +41811,7 @@
    "cash": 0.0,
    "mid": 0.275,
    "share": 1.0,
-   "reward": 13.595469211883717,
+   "reward": 13.65900956955788,
    "fills": 0,
    "q": "Will global temperature increase by between 1.55\u00baC and 1.59\u00baC in January 2027?"
   },
@@ -42133,16 +42133,16 @@
   "0x024a647dfb8208c27af6186774ca480f7d008000000000000000000000000300": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.18150000000000002,
+   "mid": 0.17950000000000002,
    "share": 1.0,
-   "reward": 0.4114147593884801,
+   "reward": 0.4184747991300536,
    "fills": 0,
    "q": "Will Camila represent Israel at Eurovision 2027?"
   },
   "0x023a0242cf33b1078e08791eb12cbd08a4008000000000000000000000000600": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.19899999999999998,
+   "mid": 0.218,
    "share": 1.0,
    "reward": 5.626105489247926,
    "fills": 0,
@@ -42169,9 +42169,9 @@
   "0x02f948d021aa27311ac1f394b32ca83f38008000000000000000000000000a00": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.1505,
+   "mid": 0.1945,
    "share": 1.0,
-   "reward": 2.898442152338368,
+   "reward": 2.974864303590995,
    "fills": 0,
    "q": "Will Rahm Emanuel win the Texas Democratic primary?"
   },
@@ -42216,7 +42216,7 @@
    "cash": 0.0,
    "mid": 0.28500000000000003,
    "share": 1.0,
-   "reward": 2.085990701486116,
+   "reward": 2.213319145675611,
    "fills": 0,
    "q": "Will the Republicans win the MN-03 special election?"
   },
@@ -42225,25 +42225,25 @@
    "cash": 0.0,
    "mid": 0.308,
    "share": 1.0,
-   "reward": 1.5775672927471218,
+   "reward": 1.676407849129151,
    "fills": 0,
    "q": "Will Unai Sim\u00f3n (Athletic Club) record the most clean sheets in the 2026-27 La L"
   },
   "0x02c66dfad5c1bd5d76635c3a6a96012768008000000000000000000000000b00": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.33299999999999996,
-   "share": 0.04662315907490831,
-   "reward": 0.2554796782785559,
+   "mid": 0.362,
+   "share": null,
+   "reward": 0.2565405704614534,
    "fills": 0,
    "q": "Will LI Choir win Eurovizija.LT 2027?"
   },
   "0x0174582237045084a7c824106f175559a8000000000000000000000000000000": {
    "inv": 0.0,
    "cash": 0.0,
-   "mid": 0.435,
+   "mid": 0.405,
    "share": 1.0,
-   "reward": 0.5884075234256602,
+   "reward": 0.7296083182571304,
    "fills": 0,
    "q": "Will an open-weights model rank in the top 5 on the Vals Index by March 31, 2027"
   }
@@ -199576,17 +199576,30 @@
    "w": 2998177
   },
   {
-   "ts": "2027-01-02T16:27:33.118152+00:00",
-   "dt_h": 0.141,
-   "reward_tick": 1.6713,
-   "reward_total": 87166.69,
+   "ts": "2027-01-02T16:29:42.760600+00:00",
+   "dt_h": 0.178,
+   "reward_tick": 2.1258,
+   "reward_total": 87167.15,
    "mm_value": -688.26,
-   "net": 86478.44,
-   "avg_share": 0.9082,
+   "net": 86478.89,
+   "avg_share": 0.9606,
    "n_markets": 53,
    "fills_total": 659,
    "rebalanced": false,
    "w": 2998178
+  },
+  {
+   "ts": "2027-01-02T16:37:43.105586+00:00",
+   "dt_h": 0.136,
+   "reward_tick": 1.7665,
+   "reward_total": 87168.91,
+   "mm_value": -688.26,
+   "net": 86480.66,
+   "avg_share": 0.8885,
+   "n_markets": 53,
+   "fills_total": 659,
+   "rebalanced": false,
+   "w": 2998179
   }
  ],
  "fills": [
@@ -205522,8 +205535,8 @@
    "ledger": "v4"
   }
  ],
- "reward_total": 87166.69325660604,
- "last_ts": 1798907253.118152,
+ "reward_total": 87168.91433162526,
+ "last_ts": 1798907863.1055856,
  "chosen_at": 1791639880.921448,
  "rebalances": [
   {
@@ -205534,12 +205547,12 @@
   }
  ],
  "last_tick": {
-  "ts": "2027-01-02T16:27:33.118152+00:00",
-  "dt_h": 0.039,
+  "ts": "2027-01-02T16:37:43.105586+00:00",
+  "dt_h": 0.017,
   "markets": [
    {
     "q": "Will Denver Broncos finish the 2026-27 NFL regular",
-    "mid": 0.483,
+    "mid": 0.482,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -205629,7 +205642,7 @@
     "q": "Will Anglo American (AAL) Q4 2026 De Beers price p",
     "mid": 0.5,
     "share": 1.0,
-    "earned": 0.0016,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
@@ -205647,110 +205660,110 @@
     "q": "Zendaya as MJ?",
     "mid": 0.5,
     "share": 1.0,
-    "earned": 0.0032,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Jeremy Renner as Hawkeye?",
     "mid": 0.36,
     "share": 1.0,
-    "earned": 0.0032,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Tobey Maguire as Spider-Man?",
-    "mid": 0.425,
+    "mid": 0.43,
     "share": 1.0,
-    "earned": 0.0032,
+    "earned": 0.0014,
     "inv": 0.0
    },
    {
     "q": "Will ByteDance's valuation hit (HIGH) $575B by Jun",
-    "mid": 0.52,
+    "mid": 0.535,
     "share": 1.0,
-    "earned": 0.0081,
+    "earned": 0.0035,
     "inv": 0.0
    },
    {
     "q": "Will Kraken's valuation hit (HIGH) $12.5B by Decem",
-    "mid": 0.195,
+    "mid": 0.19,
     "share": 1.0,
-    "earned": 0.0049,
+    "earned": 0.0021,
     "inv": 0.0
    },
    {
     "q": "Will Knight's Worlds 2026 skin be Akali?",
     "mid": 0.491,
     "share": 1.0,
-    "earned": 0.013,
+    "earned": 0.0056,
     "inv": 0.0
    },
    {
     "q": "Will Knight's Worlds 2026 skin be Ahri?",
     "mid": 0.44,
     "share": 1.0,
-    "earned": 0.013,
+    "earned": 0.0056,
     "inv": 0.0
    },
    {
     "q": "Will global temperature increase by more than 1.59",
-    "mid": 0.38,
+    "mid": 0.385,
     "share": 1.0,
-    "earned": 0.0211,
+    "earned": 0.009,
     "inv": 0.0
    },
    {
     "q": "Will Knight's Worlds 2026 skin be Orianna?",
-    "mid": 0.39,
+    "mid": 0.4,
     "share": 1.0,
-    "earned": 0.0,
+    "earned": 0.0042,
     "inv": 0.0
    },
    {
     "q": "Will the 2027 Big Game national anthem last betwee",
     "mid": 0.191,
     "share": 1.0,
-    "earned": 0.0114,
+    "earned": 0.0049,
     "inv": 0.0
    },
    {
     "q": "Will global temperature increase by between 1.55\u00baC",
     "mid": 0.275,
     "share": 1.0,
-    "earned": 0.0146,
+    "earned": 0.0063,
     "inv": 0.0
    },
    {
     "q": "Will ON's Worlds 2026 skin be Lulu?",
     "mid": 0.578,
     "share": 1.0,
-    "earned": 0.026,
+    "earned": 0.0111,
     "inv": 0.0
    },
    {
     "q": "Will global temperature increase by between 1.50\u00baC",
     "mid": 0.285,
     "share": 1.0,
-    "earned": 0.0146,
+    "earned": 0.0063,
     "inv": 0.0
    },
    {
     "q": "Will Cristiano Ronaldo join the Saudi Pro League n",
-    "mid": 0.735,
+    "mid": 0.74,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will Camila represent Israel at Eurovision 2027?",
-    "mid": 0.182,
+    "mid": 0.18,
     "share": 1.0,
-    "earned": 0.0016,
+    "earned": 0.0007,
     "inv": 0.0
    },
    {
     "q": "Will SpaceX have 200 or more launches in 2027?",
-    "mid": 0.199,
+    "mid": 0.218,
     "share": 1.0,
     "earned": 0.0,
     "inv": 0.0
@@ -205764,131 +205777,113 @@
    },
    {
     "q": "Will the 10-year Treasury yield hit 5.30% in 2027?",
-    "mid": 0.75,
-    "share": 1.0,
-    "earned": 0.0649,
+    "mid": 0.755,
+    "share": 0.0313,
+    "earned": 0.0008,
     "inv": 0.0
    },
    {
     "q": "Will Rahm Emanuel win the Texas Democratic primary",
-    "mid": 0.15,
+    "mid": 0.195,
     "share": 1.0,
-    "earned": 0.0179,
+    "earned": 0.0077,
     "inv": 0.0
    },
    {
     "q": "Will Chris Minns be the next Premier of New South ",
-    "mid": 0.745,
-    "share": 0.2889,
-    "earned": 0.0005,
+    "mid": 0.755,
+    "share": 0.0927,
+    "earned": 0.0001,
     "inv": 0.0
    },
    {
     "q": "Will the Democrats win the MN-03 special election?",
     "mid": 0.695,
     "share": 1.0,
-    "earned": 0.0325,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will the Republicans win the MN-03 special electio",
     "mid": 0.285,
     "share": 1.0,
-    "earned": 0.0325,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will Unai Sim\u00f3n (Athletic Club) record the most cl",
     "mid": 0.308,
     "share": 1.0,
-    "earned": 0.0227,
+    "earned": 0.0097,
     "inv": 0.0
    },
    {
     "q": "Will Dave Boliek be the 2028 Republican nominee fo",
-    "mid": 0.245,
+    "mid": 0.24,
     "share": 1.0,
-    "earned": 0.0195,
-    "inv": 0.0
-   },
-   {
-    "q": "Will LI Choir win Eurovizija.LT 2027?",
-    "mid": 0.333,
-    "share": 0.0466,
-    "earned": 0.0015,
-    "inv": 0.0
-   },
-   {
-    "q": "Will the 5-year Treasury yield dip below 4.50% in ",
-    "mid": 0.61,
-    "share": 0.0524,
-    "earned": 0.0001,
+    "earned": 0.0,
     "inv": 0.0
    },
    {
     "q": "Will an open-weights model rank in the top 5 on th",
-    "mid": 0.435,
+    "mid": 0.405,
     "share": 1.0,
-    "earned": 0.0325,
+    "earned": 0.0139,
     "inv": 0.0
    },
    {
     "q": "Will Andrea Hunley win the 2027 Indianapolis mayor",
-    "mid": 0.4,
-    "share": 0.8856,
-    "earned": 0.0,
+    "mid": 0.41,
+    "share": 0.8485,
+    "earned": 0.0086,
     "inv": 0.0
    },
    {
     "q": "Will Alon Asor be the next Israel Police Commissio",
     "mid": 0.625,
-    "share": 1.0,
-    "earned": 0.0211,
+    "share": 0.2937,
+    "earned": 0.0027,
     "inv": 0.0
    },
    {
     "q": "Will Alex Falconer win the Democratic nomination f",
-    "mid": 0.33,
+    "mid": 0.325,
     "share": 1.0,
-    "earned": 0.0211,
+    "earned": 0.009,
     "inv": 0.0
    },
    {
     "q": "Will Bernie Sanders first endorse Ro Khanna for th",
-    "mid": 0.31,
-    "share": 0.3296,
+    "mid": 0.305,
+    "share": 0.2994,
+    "earned": 0.0033,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the 2-year Treasury yield hit 5.20% in 2027?",
+    "mid": 0.625,
+    "share": 0.309,
     "earned": 0.0086,
+    "inv": 0.0
+   },
+   {
+    "q": "Will the 2-year Treasury yield hit 5.75% in 2027?",
+    "mid": 0.185,
+    "share": 1.0,
+    "earned": 0.0278,
     "inv": 0.0
    }
   ],
-  "reward_tick": 0.4148,
-  "reward_total": 87166.69,
+  "reward_tick": 0.1842,
+  "reward_total": 87168.91,
   "mm_value": -688.26,
-  "net": 86478.44,
-  "avg_share": 0.9082,
+  "net": 86480.66,
+  "avg_share": 0.8885,
   "n_markets": 53,
   "fills_total": 659,
   "rebalanced": false
  },
  "reviews": [
-  {
-   "ts": "2026-12-12T16:04:16.887768+00:00",
-   "swapped": 5,
-   "out": [
-    "Will There be 0-169 HE Grenade Kills at PGL Major ",
-    "Will the South African Reserve Bank make no change",
-    "Will Mark Carney be the Financial Times Person of ",
-    "Will There be 20-24 Knife Kills at PGL Major Singa",
-    "OpenAI reports another AI sandbox escape by Januar"
-   ],
-   "in": [
-    "Will Partido Popular (PP) win the La Rioja regiona",
-    "Will the Central Bank of Colombia make no change t",
-    "Will Gregor Kobel (Dortmund) record the most clean",
-    "Will There be 15-19 Knife Kills at PGL Major Singa",
-    "Will There be 25-29 Knife Kills at PGL Major Singa"
-   ]
-  },
   {
    "ts": "2026-12-12T17:04:19.769962+00:00",
    "swapped": 3,
@@ -216308,7 +216303,19 @@
     "Will Alex Falconer win the Democratic nomination f",
     "Will Bernie Sanders first endorse Ro Khanna for th"
    ]
+  },
+  {
+   "ts": "2027-01-02T16:29:42.760600+00:00",
+   "swapped": 2,
+   "out": [
+    "Will the 5-year Treasury yield dip below 4.50% in ",
+    "Will LI Choir win Eurovizija.LT 2027?"
+   ],
+   "in": [
+    "Will the 2-year Treasury yield hit 5.20% in 2027?",
+    "Will the 2-year Treasury yield hit 5.75% in 2027?"
+   ]
   }
  ],
- "reviewed_at": 1798903738.729195
+ "reviewed_at": 1798907382.7606003
 }

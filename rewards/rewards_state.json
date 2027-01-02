@@ -366,26 +366,26 @@
   "0xcee7afac20d34bfca0ddafe231f402b105a5ffbaf841fa9c12b1eee4b9031874": {
    "inv": -12.010403000000004,
    "cash": -2.3995519775000007,
-   "mid": 0.2145,
-   "reward": 163.875185540696,
+   "mid": 0.215,
+   "reward": 163.87575608875872,
    "fills": 11,
    "r_inv": -12.010403000000004,
    "r_cash": -2.3995519775000007,
    "r_fills": 11,
-   "r_reward": 155.57253649210787,
-   "share": 0.013565253602594772
+   "r_reward": 155.57309206975359,
+   "share": 0.013869796008017493
   },
   "0xe1779ab59d1c8472852a843d3b6f69e7921c4c34d4f778b6be0e9b468986f45f": {
    "inv": -52.44,
    "cash": 11.486050000000006,
    "mid": 0.45,
-   "reward": 235.63861376218279,
+   "reward": 235.63925872223047,
    "fills": 14,
    "r_inv": -52.44,
    "r_cash": 11.486050000000006,
    "r_fills": 14,
-   "r_reward": 215.72559190294794,
-   "share": 0.012557490568962848
+   "r_reward": 215.72617273630013,
+   "share": 0.022610961198474
   },
   "0x06522df051bb603ccbe68d5f21cf1b03f5a4591538bbab73c2cad479625800df": {
    "inv": 0.0,
@@ -414,13 +414,13 @@
   "0xcbeff66b19af9a6d861778d309ab0eb641743cbde146e278642a36e4f1de60da": {
    "inv": 24.92,
    "cash": -9.6771,
-   "mid": 0.405,
-   "reward": 239.74237415750835,
+   "mid": 0.395,
+   "reward": 239.76529086497936,
    "fills": 2,
    "r_inv": 24.92,
    "r_cash": -9.6771,
    "r_fills": 2,
-   "r_reward": 238.14763156993322,
+   "r_reward": 238.17054827740424,
    "share": 1.0
   },
   "0xea72fce6a5607df8d70f9ff5d875ad608eed5cca842c799cbc4e637f5b400898": {
@@ -451,12 +451,12 @@
    "inv": 30.0,
    "cash": -18.075000000000003,
    "mid": 0.41000000000000003,
-   "reward": 242.05097182896017,
+   "reward": 242.07388853643118,
    "fills": 1,
    "r_inv": 30.0,
    "r_cash": -18.075000000000003,
    "r_fills": 1,
-   "r_reward": 240.8403566972591,
+   "r_reward": 240.8632734047301,
    "share": 1.0
   },
   "0x68e2344a2ce725ca99f3b93df06f27a71f3a893a38e8a6a78f8d85bd2698eb20": {
@@ -481,7 +481,7 @@
    "r_cash": -5.025,
    "r_fills": 1,
    "r_reward": 0.159152951218179,
-   "share": 0.0006183211445305002
+   "share": 0.0006199134107995493
   },
   "0xe98dcebda874fe4bddc1d55a86e2d44c59faad0a58b2d87f4e5c0962fdd6c953": {
    "inv": -14.41,
@@ -517,7 +517,7 @@
    "r_cash": -8.67,
    "r_fills": 2,
    "r_reward": 5.250272375808823,
-   "share": 6.06190866074739e-05
+   "share": 6.058409581644032e-05
   },
   "0x9c1e35fe68023147db17a2e5ca11aee3ab755891fe3c8e8891f02be08ee47097": {
    "inv": -60.0,
@@ -541,7 +541,7 @@
    "r_cash": -4.275,
    "r_fills": 1,
    "r_reward": 0.09853276234654192,
-   "share": 0.00016663202135051858
+   "share": 0.00016613568286130784
   },
   "0x9027a12cbbf78e9bff760402ab106732fa5a4af2002e4f48e5cc406ac1447800": {
    "inv": 10.0,
@@ -559,12 +559,12 @@
    "inv": 18.3,
    "cash": -7.18275,
    "mid": 0.27,
-   "reward": 10.646358679237517,
+   "reward": 10.647148160371303,
    "fills": 1,
    "r_inv": 18.3,
    "r_cash": -7.18275,
    "r_fills": 1,
-   "r_reward": 9.999273173858866,
+   "r_reward": 10.000062654992652,
    "share": 0.020670014698677113
   },
   "0xcc664a6b93592034b9317937012e0e2b126412c7a7924eaa8626a8e4645872b3": {
@@ -577,7 +577,7 @@
    "r_cash": -7.455,
    "r_fills": 2,
    "r_reward": 0.11989887222477874,
-   "share": 0.00046052338721848347
+   "share": 0.00045571655145003337
   },
   "0xd008c45c5320e7453b4e7725bda285cd822a3a61adef14759f2aadf0778c64b6": {
    "inv": 0.0,
@@ -601,7 +601,7 @@
    "r_cash": -12.524999999999999,
    "r_fills": 7,
    "r_reward": 2.7907820120445783,
-   "share": 0.0027782183546821095
+   "share": 0.0032261015073535783
   },
   "0xa0192d11031455f486dd13d43438c815e5ba135e2595039991a7d09a6b438989": {
    "inv": 0.0,
@@ -186666,23 +186666,38 @@
    "w": 2998161
   },
   {
-   "ts": "2027-01-02T13:47:20.867121+00:00",
-   "dt_h": 0.136,
-   "reward_tick": 0.035,
+   "ts": "2027-01-02T13:49:20.867341+00:00",
+   "dt_h": 0.17,
+   "reward_tick": 0.0438,
    "reward_total": 1739.24,
    "mm_value": -138.14,
    "net": 1601.1,
-   "avg_share": 0.0855,
+   "avg_share": 0.0859,
    "fills_total": 120,
-   "real_reward_total": 1666.22,
-   "real_mm_value": -147.44,
+   "real_reward_total": 1666.23,
+   "real_mm_value": -147.45,
    "real_net": 1518.78,
    "real_fills_total": 122,
    "w": 2998162
+  },
+  {
+   "ts": "2027-01-02T13:58:20.868297+00:00",
+   "dt_h": 0.153,
+   "reward_tick": 0.0388,
+   "reward_total": 1739.28,
+   "mm_value": -138.39,
+   "net": 1600.89,
+   "avg_share": 0.086,
+   "fills_total": 120,
+   "real_reward_total": 1666.26,
+   "real_mm_value": -147.7,
+   "real_net": 1518.57,
+   "real_fills_total": 122,
+   "w": 2998163
   }
  ],
- "reward_total": 1739.235620275293,
- "last_ts": 1798897640.8671215,
+ "reward_total": 1739.2834586794793,
+ "last_ts": 1798898300.8682966,
  "tokens": {
   "0xc011a7e12a19f7b1f670d46f03b03f3342e82dfb": {
    "address": "0xC011a7E12a19f7B1f670d46F03B03f3342E82DFB",
@@ -186692,17 +186707,17 @@
   }
  },
  "last_tick": {
-  "ts": "2027-01-02T13:47:20.867121+00:00",
+  "ts": "2027-01-02T13:58:20.868297+00:00",
   "dt_h": 0.017,
   "markets": [
    {
     "q": "Kraken IPO by June 30, 2027?",
-    "mid": 0.214,
+    "mid": 0.215,
     "rest_q": [
-     1090.8,
-     54.0
+     1066.5,
+     64.2
     ],
-    "share": 0.0136,
+    "share": 0.0139,
     "earned": 0.0,
     "inv": -12.010403000000004,
     "mm_value": -4.98
@@ -186711,11 +186726,11 @@
     "q": "Kraken IPO by December 31, 2027?",
     "mid": 0.45,
     "rest_q": [
-     1179.5,
+     648.4,
      59.6
     ],
-    "share": 0.0126,
-    "earned": 0.0,
+    "share": 0.0226,
+    "earned": 0.0001,
     "inv": -52.44,
     "mm_value": -12.11
    },
@@ -186737,7 +186752,7 @@
    },
    {
     "q": "Will Unit launch a token by December 31, 2027?",
-    "mid": 0.405,
+    "mid": 0.395,
     "rest_q": [
      0.0,
      0.0
@@ -186745,7 +186760,7 @@
     "share": 1.0,
     "earned": 0.0021,
     "inv": 24.92,
-    "mm_value": 0.42
+    "mm_value": 0.17
    },
    {
     "q": "Will Felix Protocol launch a token by December 31,",
@@ -186756,7 +186771,7 @@
     "mid": 0.022,
     "rest_q": [
      143003.1,
-     313.0
+     294.7
     ],
     "share": 0.0001,
     "earned": 0.0,
@@ -186783,8 +186798,8 @@
     "q": "Will Abstract launch a token by June 30, 2027?",
     "mid": 0.036,
     "rest_q": [
-     36366.4,
-     4113.4
+     36272.9,
+     4179.7
     ],
     "share": 0.0006,
     "earned": 0.0,
@@ -186803,8 +186818,8 @@
     "q": "Will Abstract launch a token by December 31, 2027?",
     "mid": 0.024,
     "rest_q": [
-     371147.7,
-     12022.2
+     371362.1,
+     12263.8
     ],
     "share": 0.0001,
     "earned": 0.0,
@@ -186827,8 +186842,8 @@
     "q": "Will Abstract launch a token by March 31, 2027?",
     "mid": 0.022,
     "rest_q": [
-     135005.6,
-     6346.6
+     135409.0,
+     7271.5
     ],
     "share": 0.0002,
     "earned": 0.0,
@@ -186843,7 +186858,7 @@
     "q": "Will Base launch a token by December 31, 2027?",
     "mid": 0.27,
     "rest_q": [
-     732.2,
+     723.8,
      355.3
     ],
     "share": 0.0207,
@@ -186855,8 +186870,8 @@
     "q": "Will Abstract launch a token by September 30, 2027",
     "mid": 0.03,
     "rest_q": [
-     48835.0,
-     10970.3
+     49350.3,
+     11485.6
     ],
     "share": 0.0005,
     "earned": 0.0,
@@ -186871,10 +186886,10 @@
     "q": "Will Base launch a token by June 30, 2027?",
     "mid": 0.049,
     "rest_q": [
-     5836.5,
-     2692.1
+     5754.8,
+     2317.3
     ],
-    "share": 0.0028,
+    "share": 0.0032,
     "earned": 0.0,
     "inv": 30.0,
     "mm_value": -11.07
@@ -186896,18 +186911,18 @@
     "status": "no book"
    }
   ],
-  "reward_tick": 0.0043,
-  "reward_total": 1739.24,
-  "mm_value": -138.14,
-  "net": 1601.1,
-  "avg_share": 0.0855,
+  "reward_tick": 0.0044,
+  "reward_total": 1739.28,
+  "mm_value": -138.39,
+  "net": 1600.89,
+  "avg_share": 0.086,
   "fills_total": 120,
-  "real_reward_total": 1666.22,
-  "real_mm_value": -147.44,
-  "real_net": 1518.78,
+  "real_reward_total": 1666.26,
+  "real_mm_value": -147.7,
+  "real_net": 1518.57,
   "real_fills_total": 122
  },
- "real_reward_total": 1666.2168050545718,
+ "real_reward_total": 1666.2645643616454,
  "real_started": "2026-10-04T18:20:30.884318+00:00",
  "fills": [
   {
